@@ -1,34 +1,34 @@
 {
- "updated_at": "2026-12-25T10:54+09:00",
- "new_count": 47,
- "total": 1755,
+ "updated_at": "2026-12-26T10:50+09:00",
+ "new_count": 50,
+ "total": 1723,
  "sources": [
   {
    "name": "岩手日報",
    "ok": true,
    "fetched": 100,
    "kept": 12,
-   "seconds": 0.5
+   "seconds": 0.7
   },
   {
    "name": "朝日新聞",
    "ok": true,
-   "fetched": 51,
+   "fetched": 53,
    "kept": 3,
    "seconds": 0.3
   },
   {
    "name": "朝日新聞（水産全般）",
    "ok": true,
-   "fetched": 99,
-   "kept": 4,
+   "fetched": 100,
+   "kept": 5,
    "seconds": 0.4
   },
   {
    "name": "Yahoo!ニュース",
    "ok": true,
    "fetched": 100,
-   "kept": 11,
+   "kept": 10,
    "seconds": 0.4
   },
   {
@@ -36,7 +36,7 @@
    "ok": true,
    "fetched": 100,
    "kept": 56,
-   "seconds": 0.5
+   "seconds": 0.4
   },
   {
    "name": "水産経済新聞",
@@ -49,7 +49,7 @@
    "name": "みなと新聞",
    "ok": true,
    "fetched": 100,
-   "kept": 98,
+   "kept": 97,
    "seconds": 0.4
   },
   {
@@ -62,77 +62,77 @@
   {
    "name": "キーワード:岩手 漁業",
    "ok": true,
-   "fetched": 29,
-   "kept": 12,
+   "fetched": 21,
+   "kept": 8,
    "seconds": 0.3
   },
   {
    "name": "キーワード:県漁連・漁協",
    "ok": true,
-   "fetched": 4,
-   "kept": 0,
-   "seconds": 0.2
+   "fetched": 7,
+   "kept": 4,
+   "seconds": 0.3
   },
   {
    "name": "キーワード:三陸 漁業",
    "ok": true,
-   "fetched": 20,
-   "kept": 10,
-   "seconds": 0.3
+   "fetched": 17,
+   "kept": 9,
+   "seconds": 0.4
   },
   {
    "name": "キーワード:秋サケ",
    "ok": true,
-   "fetched": 2,
-   "kept": 2,
+   "fetched": 0,
+   "kept": 0,
    "seconds": 0.2
   },
   {
    "name": "キーワード:サンマ・スルメイカ",
    "ok": true,
-   "fetched": 51,
-   "kept": 28,
+   "fetched": 33,
+   "kept": 21,
    "seconds": 0.3
   },
   {
    "name": "キーワード:養殖（ワカメ・カキ・ホタテ・サーモン）",
    "ok": true,
-   "fetched": 19,
-   "kept": 11,
+   "fetched": 13,
+   "kept": 7,
    "seconds": 0.3
   },
   {
    "name": "キーワード:アワビ・ウニ・密漁",
    "ok": true,
-   "fetched": 22,
-   "kept": 7,
-   "seconds": 0.4
+   "fetched": 16,
+   "kept": 6,
+   "seconds": 0.3
   },
   {
    "name": "キーワード:水産政策",
    "ok": true,
    "fetched": 100,
-   "kept": 10,
+   "kept": 11,
    "seconds": 0.4
   },
   {
    "name": "キーワード:処理水・輸出",
    "ok": true,
    "fetched": 51,
-   "kept": 18,
-   "seconds": 0.3
+   "kept": 20,
+   "seconds": 0.4
   },
   {
    "name": "キーワード:海洋環境・貝毒",
    "ok": true,
-   "fetched": 11,
-   "kept": 1,
+   "fetched": 7,
+   "kept": 2,
    "seconds": 0.3
   },
   {
    "name": "キーワード:NHK岩手",
    "ok": true,
-   "fetched": 5,
+   "fetched": 3,
    "kept": 0,
    "seconds": 0.3
   },
@@ -140,7 +140,7 @@
    "name": "朝日新聞（速報RSS）",
    "ok": true,
    "fetched": 40,
-   "kept": 1,
+   "kept": 0,
    "seconds": 0.1
   },
   {
@@ -148,21 +148,21 @@
    "ok": true,
    "fetched": 8,
    "kept": 0,
-   "seconds": 0.8
+   "seconds": 0.7
   },
   {
    "name": "Yahoo!ニュース（地域トピックス）",
    "ok": true,
    "fetched": 8,
    "kept": 0,
-   "seconds": 0.6
+   "seconds": 0.3
   },
   {
    "name": "Yahoo!ニュース（経済トピックス）",
    "ok": true,
    "fetched": 8,
    "kept": 0,
-   "seconds": 0.6
+   "seconds": 0.3
   }
  ],
  "category_labels": {
@@ -181,6 +181,816 @@
   "labor": "担い手・経営"
  },
  "articles": [
+  {
+   "id": "697ed88c31bba4e0",
+   "title": "ベトナムは水産物輸出量で世界第3位にランクされている。",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPWXU5MGJNdEJGbS1zNzF4NkJ3ZVBpM3BOMEJfdTBlM2podGp6anZLblg5OVNNUjNiZlZFbGJrMTVwNWdaeEkxVURDc2ExOTVSMkhyZDMxNHFxNlBQZTk3NGNVM3llMTc5bjFLX3k4ZHY3VENLcWRzWkd2UVVtZWVfMw?oc=5",
+   "source": "Vietnam.vn",
+   "major": false,
+   "summary": "",
+   "published": "2026-12-26T10:17+09:00",
+   "via": [
+    "キーワード:処理水・輸出"
+   ],
+   "score": 7.5,
+   "areas": [],
+   "categories": [
+    "market"
+   ],
+   "keywords": [
+    "輸出"
+   ],
+   "first_seen": "2026-12-26T10:50+09:00"
+  },
+  {
+   "id": "3cd5db308c2213e1",
+   "title": "ふるさと納税返礼品「アワビ」韓国産と表示せず「オリーブアワビ」として販売…農林水産省が香川県三豊市の水産業者に不適正表示の改善指導",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5pVUs1Zzhsencyd3F3VU1vNE1LUDJWTjBWNVdwR0szY1gzQnJtbU53eHFPRm9LNGNrdVRaMERJb19hVzZ6dm94cEd4RWlkMXhvZFpTaEJuUQ?oc=5",
+   "source": "TBS NEWS DIG",
+   "major": false,
+   "summary": "",
+   "published": "2026-12-26T10:00+09:00",
+   "via": [
+    "キーワード:アワビ・ウニ・密漁"
+   ],
+   "score": 25.5,
+   "areas": [],
+   "categories": [
+    "isone",
+    "market",
+    "policy"
+   ],
+   "keywords": [
+    "アワビ",
+    "販売",
+    "ふるさと納税",
+    "農林水産省"
+   ],
+   "first_seen": "2026-12-26T10:50+09:00"
+  },
+  {
+   "id": "acfc7e4c285cdf2c",
+   "title": "八戸水産高が陸上養殖ウニ初出荷",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBGQXNYOV9CZi13enJUX05qUFhINDJXdFJfblNrMUtlWTM0SVRPTGJ2bTdSM3lFWUpwRUdPUGJKeFRlVU1pU1lseVhaSQ?oc=5",
+   "source": "47NEWS",
+   "major": false,
+   "summary": "",
+   "published": "2026-12-26T09:00+09:00",
+   "via": [
+    "キーワード:アワビ・ウニ・密漁"
+   ],
+   "score": 22.5,
+   "areas": [
+    "tohoku"
+   ],
+   "categories": [
+    "aquaculture",
+    "isone"
+   ],
+   "keywords": [
+    "八戸",
+    "養殖",
+    "ウニ"
+   ],
+   "first_seen": "2026-12-26T10:50+09:00"
+  },
+  {
+   "id": "28b8b18ec08cdb99",
+   "title": "周防大島町2026年のニュースと話題まとめ",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBnVERNZDcwU3VNeWZxQUNQZHJXRFFISHh6bmVRODBrR0ZqeTZlSmtBUnFoWG5hR1FHSG9jc2llUVJhUnd0T0pIenhDSjNJUnFZdkE1d2NnZHFGRl9jb1NpMm9kVnhJcGFwM3c?oc=5",
+   "source": "みなと新聞",
+   "major": true,
+   "summary": "",
+   "published": "2026-12-26T06:00+09:00",
+   "via": [
+    "みなと新聞"
+   ],
+   "score": 0.0,
+   "areas": [],
+   "categories": [],
+   "keywords": [],
+   "first_seen": "2026-12-26T10:50+09:00"
+  },
+  {
+   "id": "b960269f990fc3fd",
+   "title": "柳井市2026年のニュースと話題まとめ",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9oVjhYMzExZ2JPLTUyUXJZY0swanl0TXFLYURxc1hmckdzZUJrbFRLOWM2TEpTRXhzbTk3ME9udzVxMFgwLWxaMmV2U195NDYwWUxXdWV4Z3dDSm9VU01VaEI1X3RrVjZfbXc?oc=5",
+   "source": "みなと新聞",
+   "major": true,
+   "summary": "",
+   "published": "2026-12-26T06:00+09:00",
+   "via": [
+    "みなと新聞"
+   ],
+   "score": 0.0,
+   "areas": [],
+   "categories": [],
+   "keywords": [],
+   "first_seen": "2026-12-26T10:50+09:00"
+  },
+  {
+   "id": "4a2de04b60f0bc73",
+   "title": "【山口県】今日のイベント 2026年12月26日（土）/声の架け橋発表会、市農業公園朝市（下松市）など",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5SY2kzTHBPRDR2RjBVMUMwaDhNeVhFMmNjT3duMVdqSlNVYUdIX0RQLUs2Nkwyc3l6NUlzSUFaS1hsNWcwMDZlNUlkdC1BZE5tY1JUeEtTZVFBSnBnY1pHVGVsUGlicEppU3c?oc=5",
+   "source": "みなと新聞",
+   "major": true,
+   "summary": "",
+   "published": "2026-12-26T06:00+09:00",
+   "via": [
+    "みなと新聞"
+   ],
+   "score": 0.0,
+   "areas": [],
+   "categories": [],
+   "keywords": [],
+   "first_seen": "2026-12-26T10:50+09:00"
+  },
+  {
+   "id": "fb88edf7eaeb1ad8",
+   "title": "手作り正月飾り周南市の農家などから２千点/市地方卸売市場で競り",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1GQ1owVlZHNDZfd1o1QVJyYmdkRVpEMVZyaDFrOVFlak9lM2VDbjZCYjU1NDBjZmFaenV4NlpRU1RMU1hQZVdLN0pUMGpDcmZ4bkJsSjNNSW1OZkk1OVp0UjlkWDMxMHV0d0E?oc=5",
+   "source": "みなと新聞",
+   "major": true,
+   "summary": "",
+   "published": "2026-12-26T06:00+09:00",
+   "via": [
+    "みなと新聞"
+   ],
+   "score": 0.0,
+   "areas": [],
+   "categories": [],
+   "keywords": [],
+   "first_seen": "2026-12-26T10:50+09:00"
+  },
+  {
+   "id": "c0de82269dfaa70a",
+   "title": "山口新聞本社来訪/2026年12月26日",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0zblNqcjBITlZtRmpSQ3N6dUEyNU1wVFVDMzFHRFhLbEo1U2padm81OWZKeTV6ZVVnSGU4bjQydEZ5aDhVaVhXSldQOVNzUld4X01rTmRzdlJGTDF6Ymw4WWFuOFczWUtaQmc?oc=5",
+   "source": "みなと新聞",
+   "major": true,
+   "summary": "",
+   "published": "2026-12-26T06:00+09:00",
+   "via": [
+    "みなと新聞"
+   ],
+   "score": 0.0,
+   "areas": [],
+   "categories": [],
+   "keywords": [],
+   "first_seen": "2026-12-26T10:50+09:00"
+  },
+  {
+   "id": "c60dad1acb6284cf",
+   "title": "「小さなサバ」まで獲り尽くしてしまう日本人が知らない…ノルウェー漁業の“驚くべき常識”（東洋経済オンライン）",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE10d1VWSE9lel9OM3BQeFM0cWNKdnRfUWc0dEVYTkE4YlFaVzRCbGhuUjYzMkNGVm9uaEdWekdkTThPZ0JDUXJOdGxhRkJfNEVKRThGc1lrLTBWNnY0X0lzR3FNLUJQOXFleUZneTJuR1pNc0NtVUNGSTdiSm1rYnM?oc=5",
+   "source": "Yahoo!ニュース",
+   "major": true,
+   "summary": "",
+   "published": "2026-12-26T05:40+09:00",
+   "via": [
+    "Yahoo!ニュース（水産全般）",
+    "キーワード:処理水・輸出"
+   ],
+   "score": 9.0,
+   "areas": [],
+   "categories": [
+    "migratory"
+   ],
+   "keywords": [
+    "サバ"
+   ],
+   "first_seen": "2026-12-26T10:50+09:00"
+  },
+  {
+   "id": "6b9e4209c5ff65f5",
+   "title": "｢小さなサバ｣まで獲り尽くしてしまう日本人が知らない…ノルウェー漁業の\"驚くべき常識\" 2ページ目 | ライフ",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE53NXBDOXA4VXE2TmR3RE5TY3REQXViZHBqVDl4M0JOLVotcXdrb25jTlBjd0dPOXNxOGI3RVVCR0h2WHBzR0RjeTNxOHQwSHktWWo3b2pYdHlKbzg?oc=5",
+   "source": "東洋経済オンライン",
+   "major": false,
+   "summary": "",
+   "published": "2026-12-26T05:30+09:00",
+   "via": [
+    "キーワード:処理水・輸出"
+   ],
+   "score": 9.0,
+   "areas": [],
+   "categories": [
+    "migratory"
+   ],
+   "keywords": [
+    "サバ"
+   ],
+   "first_seen": "2026-12-26T10:50+09:00"
+  },
+  {
+   "id": "1d2c6fb81a834787",
+   "title": "130億ドルの輸出を目指す漁業部門は、生産性、品質、技術面で競争しなければならない。",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQWXg1ZElaSmxadkhmbmFoVXl3bXQ1dDZVVkRHRGJoamFmdXQ3ZlBqVThQblVOd3lmZlg5Q21oYTkzMkFTc1hpSWpDTlZ5ZEx6YU44V2NGM1JCejQ5RFdwUzRVcU92MjZBZGRxTW9Xb2hVaF9BX0syd1V1MXZJQTJqWm9MUkZyV0dOT1NJTkpIdXhHVkRLZ2dVclFyLU11UVdwaDNpRUNjTDhPN3NLSXJSeTc4bHVHckxNMmlVWGhaVVhubWM?oc=5",
+   "source": "Vietnam.vn",
+   "major": false,
+   "summary": "",
+   "published": "2026-12-26T00:05+09:00",
+   "via": [
+    "キーワード:処理水・輸出"
+   ],
+   "score": 7.5,
+   "areas": [],
+   "categories": [
+    "market"
+   ],
+   "keywords": [
+    "輸出"
+   ],
+   "first_seen": "2026-12-26T10:50+09:00"
+  },
+  {
+   "id": "054c965e59dced95",
+   "title": "副首相：漁業部門は技術と品質で競争しなければならない。",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNNy1GNHF2NEJOdkxicmd1ODRpSUJteF9wTDFPUjZIYXA4dFJabG1INXFkUkNXRUxuaUFVZDJpQmRKT3NOUWhrbDR3cDBVQjJuV0hOSEhMT0I0TzhxZWQwTEFzWGJuYm9wOTRjLTVCMDJGUW5CMTZZaE9TZW43aTRzUmpyb3ZLejVzTmFmdl9lWlBFTFJzc1RkUnF2SnI?oc=5",
+   "source": "Vietnam.vn",
+   "major": false,
+   "summary": "",
+   "published": "2026-12-25T23:50+09:00",
+   "via": [
+    "キーワード:処理水・輸出"
+   ],
+   "score": 0.0,
+   "areas": [],
+   "categories": [],
+   "keywords": [],
+   "first_seen": "2026-12-26T10:50+09:00"
+  },
+  {
+   "id": "50b972a220928b7c",
+   "title": "網走ホテル重油漏れ 北海道と漁業者ら確認書 モニタリング継続、指導助言",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE4zZ2wxUFZ6OHJNR1BQVzF3Sk5jenM3VmNLdkMwODAyVTRlbE53aDFoVXBmS0FtWE83ak0wdlJFcmRTVU5iM1l1NGcxNA?oc=5",
+   "source": "47NEWS",
+   "major": false,
+   "summary": "",
+   "published": "2026-12-25T22:16+09:00",
+   "via": [
+    "キーワード:岩手 漁業"
+   ],
+   "score": 0.0,
+   "areas": [],
+   "categories": [],
+   "keywords": [],
+   "first_seen": "2026-12-26T10:50+09:00"
+  },
+  {
+   "id": "5fceb9759a541890",
+   "title": "日ロ地先漁業交渉、年内妥結できず 3年連続は初 「資源状況の見解に差」",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPd0dpNExjZG1fSUJ2M3haOTBFLV9iaUVKYktnanJUY1pYc0hRVnZ1TUtqcFRaS0V6bmM3YWczNEZZN3R6SXBhWFVWSnoyYWNnVF93ZWZfZkJtV3h6STExYVF5QnUwNnlxN0ZGZlA2dmFsXzA2aWFnRlN3ZjN5ZmVZMU05bnFDMzdH?oc=5",
+   "source": "北海道新聞デジタル",
+   "major": false,
+   "summary": "",
+   "published": "2026-12-25T22:07+09:00",
+   "via": [
+    "キーワード:水産政策"
+   ],
+   "score": 7.5,
+   "areas": [],
+   "categories": [
+    "environment"
+   ],
+   "keywords": [
+    "資源"
+   ],
+   "first_seen": "2026-12-26T10:50+09:00"
+  },
+  {
+   "id": "2e069444ccd5bb4a",
+   "title": "水産業は、生産性、品質、技術力において競争する方向へと大きく転換する必要がある。",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPU1JmU0lRLWZwc2JpdlVEMXI0ZVg2dXdBRzhLVS1Vc1paQTllNElYcnhFczJDaDU4OFBQVkd6MGpHSXR0X1BZN0J6Y20tR2xrR2xZeWZSOFVleUxma3ZPRVNMdWlWZFNMSkdPVjF5YlJWM0s2S2lacXM3ZHNpNnFYRHkzeFgxaWZma2FZclB0czVzdFZHcGZKeXVZVGtxLS1kWXByWnpTcDlnSm45cEQ3YWV3?oc=5",
+   "source": "Vietnam.vn",
+   "major": false,
+   "summary": "",
+   "published": "2026-12-25T21:55+09:00",
+   "via": [
+    "キーワード:処理水・輸出"
+   ],
+   "score": 0.0,
+   "areas": [],
+   "categories": [],
+   "keywords": [],
+   "first_seen": "2026-12-26T10:50+09:00"
+  },
+  {
+   "id": "6b6ad15649d14b32",
+   "title": "「何年か前は何十箱も…」深浦町のハタハタ漁、去年を下回るペースで不漁続く（青森放送）",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1ScGlhZ3lIS0ZnMk1YY1lpZjZiaWxrUS15X0s1b2cwOU5TcThrNVlNdmk1MjlDSWVWQ0pyeGVpNm8tb3FSaUx1S2tBYVZpTVNmb0w5eHVfMTJGN2g1ckJjWUZmNVRoT283N3BxUnl0bDE2amJFN09aeFI0Um1nU1U?oc=5",
+   "source": "Yahoo!ニュース",
+   "major": true,
+   "summary": "",
+   "published": "2026-12-25T21:30+09:00",
+   "via": [
+    "Yahoo!ニュース（水産全般）"
+   ],
+   "score": 12.0,
+   "areas": [
+    "tohoku"
+   ],
+   "categories": [
+    "environment"
+   ],
+   "keywords": [
+    "青森",
+    "不漁"
+   ],
+   "first_seen": "2026-12-26T10:50+09:00"
+  },
+  {
+   "id": "0d55e757ea80541d",
+   "title": "年越しそばが物価高でピンチ 「つゆ」も「エビ」も値上がりで何重苦 こんぶは歴史的不漁で高騰 そば店では最大200円値上げも",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE45QVllLVc3ZDJlVDB0aHJiR2RaLVlPOEZqd1B4eENsUmZtbW40MnpXUFZMY085N0Nlck94M2c3T0hUR0gtek41a0FvMWRkNkN1MHd5SG5JemZiQjFOOHhfWmhnX1F5NjRRT0dlS2NRMjdtRmlCMkhkdVhMSGtBejQ?oc=5",
+   "source": "Yahoo!ニュース",
+   "major": true,
+   "summary": "",
+   "published": "2026-12-25T20:45+09:00",
+   "via": [
+    "Yahoo!ニュース（水産全般）"
+   ],
+   "score": 7.5,
+   "areas": [],
+   "categories": [
+    "environment"
+   ],
+   "keywords": [
+    "不漁"
+   ],
+   "first_seen": "2026-12-26T10:50+09:00"
+  },
+  {
+   "id": "9b85bce690bd51ce",
+   "title": "水産物輸出額が初めて125億ドルに達し、約11％増加した。",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPbXJqM0NFMlBDSGRhRWhITElXTEZBV3l2ZHZJRlN3WUo5VmFSU0FHOU5xRGVKZDlpWkk2dWlLSDdPc0kzdTRVbjZjRUtYb25tb3ZPeUI3VmdKY1ZVMUlqbnJvQ1M2OFZwODVQcXJRNDIyQ1dOT0YwSlRIazR0QzFnaVpaMDFTX05GMzhNYw?oc=5",
+   "source": "Vietnam.vn",
+   "major": false,
+   "summary": "",
+   "published": "2026-12-25T20:14+09:00",
+   "via": [
+    "キーワード:処理水・輸出"
+   ],
+   "score": 7.5,
+   "areas": [],
+   "categories": [
+    "market"
+   ],
+   "keywords": [
+    "輸出"
+   ],
+   "first_seen": "2026-12-26T10:50+09:00"
+  },
+  {
+   "id": "17301ce1c4da3fa9",
+   "title": "神戸市の局長級職員がサザエやアワビを密漁 減給3カ月の処分 [兵庫県]",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9naXJ5blhRYjBHeDNMNnR6aHR1RlI4dHBhcWxxTnlaaTNNOHF0V3RySW56c1g4UXMzSExVTzZVSFBTa2FzeDBrY3R6bVRSdktWeXB2UzNsMVp3X1owdjFSSEFQNndWWEk?oc=5",
+   "source": "朝日新聞",
+   "major": true,
+   "summary": "",
+   "published": "2026-12-25T18:45+09:00",
+   "via": [
+    "朝日新聞（水産全般）"
+   ],
+   "score": 19.5,
+   "areas": [],
+   "categories": [
+    "isone",
+    "safety"
+   ],
+   "keywords": [
+    "アワビ",
+    "密漁"
+   ],
+   "first_seen": "2026-12-26T10:50+09:00"
+  },
+  {
+   "id": "5ef2a01d1b1c9e39",
+   "title": "神戸市の局長級職員がサザエやアワビを密漁 減給3カ月の処分",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1wQkc0YVExdzBoaENWbjNsXzBsTlpjazFtWHBDeWlZYTdYOU50MndfcjNXU25TSGFQOTNxaGJFSVIyWmVHRzZIUTJlbmxVd3h2a1BEZURmUXBpWVVjNFA2cVhRTXpPTkltS3c?oc=5",
+   "source": "朝日新聞",
+   "major": true,
+   "summary": "",
+   "published": "2026-12-25T18:45+09:00",
+   "via": [
+    "朝日新聞（水産全般）"
+   ],
+   "score": 19.5,
+   "areas": [],
+   "categories": [
+    "isone",
+    "safety"
+   ],
+   "keywords": [
+    "アワビ",
+    "密漁"
+   ],
+   "first_seen": "2026-12-26T10:50+09:00"
+  },
+  {
+   "id": "21395b68c84f03fe",
+   "title": "神戸市の局長級職員がサザエやアワビを密漁 減給3カ月の処分（朝日新聞）",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1zRW15cnpfNEdyZ0pDV1RNLUh1Tmx5U05pV0FodmJ6UzNsbnl6RUFYSkwwMXltYUpKNUhnRFlvaHB5ODVIV1JPQWxZOUNKSG1SODdXTDVwYXJiME82eW45dWFlZ0FIQm44RmtXMG9EdU1sXzZIZTg1NkVvenVvdWs?oc=5",
+   "source": "Yahoo!ニュース",
+   "major": true,
+   "summary": "",
+   "published": "2026-12-25T18:45+09:00",
+   "via": [
+    "Yahoo!ニュース（水産全般）"
+   ],
+   "score": 19.5,
+   "areas": [],
+   "categories": [
+    "isone",
+    "safety"
+   ],
+   "keywords": [
+    "アワビ",
+    "密漁"
+   ],
+   "first_seen": "2026-12-26T10:50+09:00"
+  },
+  {
+   "id": "697ff5b477490061",
+   "title": "数量減も風味豊か 三重県漁協連が黒のり初市 松阪漁協など196万枚出品（夕刊三重）",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE54Q3kySU1UWEZ2UkVsdWEweUwtUXlvZHVYZmxZYTh2OG8zV2NjZHhwZlVPcDlFLS0zV28wamZ6Y2t2dmZ5cnB6SmdOWllFdEtXOUx0b29LbFEyeG1abGgxWTFGelJEUFpMRVAzU3lwdGFuSHU2dVlZc1NfNXIxVEU?oc=5",
+   "source": "Yahoo!ニュース",
+   "major": true,
+   "summary": "",
+   "published": "2026-12-25T18:42+09:00",
+   "via": [
+    "Yahoo!ニュース（水産全般）"
+   ],
+   "score": 18.0,
+   "areas": [],
+   "categories": [
+    "org"
+   ],
+   "keywords": [
+    "漁協"
+   ],
+   "first_seen": "2026-12-26T10:50+09:00"
+  },
+  {
+   "id": "32c1a7c392d9281a",
+   "title": "「緊急通報装置」や「引率教師増員」など再発防止策 共同実習船「りあす丸」水産高校生逮捕で協議",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4zMU8wLW04NGtoQlFBWkZ6RVZPUGY2U1lTOWpET1p2RDJ4OFNiZC1NaFBLZ2NxRU9wRzlkWDZzWDY4eXdQekw2TjNDVFBNLVhoTnRFZ2NSTXRuQkZWVXcxc090bGNfaTJtOC12M2drUVQyWllnN2FvdUQ1dEVTdDg?oc=5",
+   "source": "Yahoo!ニュース",
+   "major": true,
+   "summary": "",
+   "published": "2026-12-25T18:40+09:00",
+   "via": [
+    "Yahoo!ニュース"
+   ],
+   "score": 10.5,
+   "areas": [],
+   "categories": [
+    "safety"
+   ],
+   "keywords": [
+    "逮捕"
+   ],
+   "first_seen": "2026-12-26T10:50+09:00"
+  },
+  {
+   "id": "7c3cec80850cac96",
+   "title": "千葉・銚子港水揚げ量、過去最低見通し 昭和46年以来 全国首位も明け渡し5位に転落へ（産経新聞）",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBROHR5dGZZYmNBYldITHlPejlXNV9rTUxCSWRxOEtHMFltMGpYZWRNQTJBS2FvRlo3NHFvSlZNdFd6SXJyVk81RWRMMGhoM0xmajR0MS05SXY0eFRadFNyMV9LVjNpYTdnRlNVc1Vpa1MtYVV5a01pSHBhRWNtZU0?oc=5",
+   "source": "Yahoo!ニュース",
+   "major": true,
+   "summary": "",
+   "published": "2026-12-25T17:49+09:00",
+   "via": [
+    "Yahoo!ニュース（水産全般）"
+   ],
+   "score": 7.5,
+   "areas": [],
+   "categories": [
+    "market"
+   ],
+   "keywords": [
+    "水揚げ"
+   ],
+   "first_seen": "2026-12-26T10:50+09:00"
+  },
+  {
+   "id": "6331bc5c44c0eb06",
+   "title": "千葉・銚子港水揚げ量、過去最低見通し　昭和46年以来　全国首位も明け渡し、5位に転落へ",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPeUlMSjFYSzUwRFVXa2xSVzk2emxLbjRRcU45SWc1Sk5qQndNS1NtVmNKOHZtZEZCY2tvakItQU0ybGNNb3M0WWwxYjJsWEtVMTBiWFIwU25IRG9FSE1aZlV1V01iWFVnb3BMY0FyQ1NPamZSZVo1dW5fZFBPU280dWFNaFpGTUdJMFVB0gGQAUFVX3lxTE9TZmlGUlRsYnhVc3JqSkYzeUV0eXZMWHhWb1pPMHJBcktuVGF0N0N5bmlOLTRKTVZRanh3MGpib1oyRVdSOUxKdTVyS1ZWNmpkblB3QjRPd2J1MklwWlpmREozc1g5bExCRnVybTFtY19lU0dqMHBJUHlsSEhLYnpRUVAzLTJGSDJhQ08xT1A2Xw?oc=5",
+   "source": "Infoseek",
+   "major": false,
+   "summary": "",
+   "published": "2026-12-25T17:38+09:00",
+   "via": [
+    "キーワード:サンマ・スルメイカ"
+   ],
+   "score": 7.5,
+   "areas": [],
+   "categories": [
+    "market"
+   ],
+   "keywords": [
+    "水揚げ"
+   ],
+   "first_seen": "2026-12-26T10:50+09:00"
+  },
+  {
+   "id": "5e001f081cf7a0c6",
+   "title": "【先行】防府ＴＳが１０年半ぶり再開/国道２号沿い、駐車スペース拡大、簡易型トイレも",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA1bl9TQzhXYWhtWkJ5UzJxSEp5Z05WVmhMS0JjX3VRRU1tSWNVWVo1bW1LUGtmX1dlLWpEcjJwZ3l4Vm1oTWcxOG94VjJ4REZfOWJVM1pyMWo0V05rNDRfR3hGQjdaa05PaHc?oc=5",
+   "source": "みなと新聞",
+   "major": true,
+   "summary": "",
+   "published": "2026-12-25T17:00+09:00",
+   "via": [
+    "みなと新聞"
+   ],
+   "score": 0.0,
+   "areas": [],
+   "categories": [],
+   "keywords": [],
+   "first_seen": "2026-12-26T10:50+09:00"
+  },
+  {
+   "id": "6deea4320ede7799",
+   "title": "【先行】ＳＮＳの架空料金請求詐欺が発生/周南署、会社員女性が４０万円被害",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB2STJFbmtxRFFBbTZncjJiWm9qTjJDTzhLVUhZRi0xZGc2NmE2ZnFyTGpUeUNIUUlxS21VWTM5c0hjVkdZWlJDT001RzBQMW1LYk1BVllucEI0QVhWVjBpeXFnQ045bDFkWGc?oc=5",
+   "source": "みなと新聞",
+   "major": true,
+   "summary": "",
+   "published": "2026-12-25T17:00+09:00",
+   "via": [
+    "みなと新聞"
+   ],
+   "score": 0.0,
+   "areas": [],
+   "categories": [],
+   "keywords": [],
+   "first_seen": "2026-12-26T10:50+09:00"
+  },
+  {
+   "id": "03bed8e7119d8679",
+   "title": "【先行】山口大生、刑法への理解深める/山口地検を訪問、取調室で弁解録取を体験",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9BaEg1WU1UbG80eHpQU2dBRXFUeS11aFF0bmZHaFZxTTNTX01GWTVfQmNxN1dLdFVwN3BFNU9uSDYxcFhBNk5RTkNOZTJPTGZwalVMOUU1OWppVERTb2hENW1sOXVvUXVlUkE?oc=5",
+   "source": "みなと新聞",
+   "major": true,
+   "summary": "",
+   "published": "2026-12-25T17:00+09:00",
+   "via": [
+    "みなと新聞"
+   ],
+   "score": 0.0,
+   "areas": [],
+   "categories": [],
+   "keywords": [],
+   "first_seen": "2026-12-26T10:50+09:00"
+  },
+  {
+   "id": "d47226aaee44015c",
+   "title": "冬の味覚ハタハタ、ことしも深刻な不漁 深浦町で水揚げ始まるも価格は数倍（青森放送）",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9fcEt0NklxNVp0Q2h5aEp0eHJnTDJnNGMtOTIxZ2liNWs3ZTBzOUJaNUZkaFhaNFVtZk40bGxHa2NnNmJLVVNLZGpnREJWaVZ5blY1WXgzV0E3XzJ5ZjE3bEVyR1BPbHFhM04wSUt1Y29BeGVKZHozem12LWpVMzQ?oc=5",
+   "source": "Yahoo!ニュース",
+   "major": true,
+   "summary": "",
+   "published": "2026-12-25T16:15+09:00",
+   "via": [
+    "Yahoo!ニュース（水産全般）"
+   ],
+   "score": 21.0,
+   "areas": [
+    "tohoku"
+   ],
+   "categories": [
+    "market",
+    "environment"
+   ],
+   "keywords": [
+    "青森",
+    "水揚げ",
+    "価格",
+    "不漁"
+   ],
+   "first_seen": "2026-12-26T10:50+09:00"
+  },
+  {
+   "id": "d001cdd37356c818",
+   "title": "ハタハタはどこへ…漁師からは「来年の漁は厳しい」秋田・男鹿市北浦の季節ハタハタ漁今季終了（秋田朝日放送）",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5KcFVXcVVPRmVmRHZ4X2lHRmRTdVY5WWlRUnRpRFVPVkkwYTRIWHhqSnRZRERzM3NiRk1ydFRBWWN5eUNGblhzMks1bTA5TFUtOHBaekFnX0wyS1NxeFJMRGZ3LTN6eWZNWFJ5Sm9ZTVF3LTZHM012QkViaHMxN0U?oc=5",
+   "source": "Yahoo!ニュース",
+   "major": true,
+   "summary": "",
+   "published": "2026-12-25T15:40+09:00",
+   "via": [
+    "Yahoo!ニュース（水産全般）"
+   ],
+   "score": 0.0,
+   "areas": [],
+   "categories": [],
+   "keywords": [],
+   "first_seen": "2026-12-26T10:50+09:00"
+  },
+  {
+   "id": "a31aa6d36e1c456b",
+   "title": "【叡啓大学】叡啓バレーボール部が全国ミックスバレーボール大会に初出場します",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9RT2VHOF9rdXpGaElHM1VpVFlENUJTY3h2bFBKcEI1a0VhTWlsVm02Ri03QU9rSUhKRUlVWm9FZkZacGVsdUdnTU94SjJaR2dpMTdpRmxEWlNUWE5qSUVHNFV5NXN5X0ZYRnR3UG1sVHpQR2VMQ2tn?oc=5",
+   "source": "みなと新聞",
+   "major": true,
+   "summary": "",
+   "published": "2026-12-25T13:29+09:00",
+   "via": [
+    "みなと新聞"
+   ],
+   "score": 0.0,
+   "areas": [],
+   "categories": [],
+   "keywords": [],
+   "first_seen": "2026-12-26T10:50+09:00"
+  },
+  {
+   "id": "02f481fe07b8876d",
+   "title": "仙台朝市 年末年始に向けにぎわう ナメタガレイは値下がりも、サケ不漁でイクラや筋子などは高騰（tbc東北放送）",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9XYWtFQld1enk4UjJUOFRnMEpyNXVYRnFpdWNKVUVCUFlKTlQyUHhDU1BObFpfWWtyd2tyTjBSYUVDeDJhNEZsbENlQlFkRVdrcUtVZmItVFlNdF9DaUZjMThWZUlVNHIyTjB0cUpwOE5MX1VHbXYzVkxRM3kwMGs?oc=5",
+   "source": "Yahoo!ニュース",
+   "major": true,
+   "summary": "",
+   "published": "2026-12-25T12:08+09:00",
+   "via": [
+    "Yahoo!ニュース",
+    "Yahoo!ニュース（水産全般）"
+   ],
+   "score": 24.0,
+   "areas": [
+    "tohoku"
+   ],
+   "categories": [
+    "salmon",
+    "environment"
+   ],
+   "keywords": [
+    "東北",
+    "サケ",
+    "不漁"
+   ],
+   "first_seen": "2026-12-26T10:50+09:00"
+  },
+  {
+   "id": "1e00706e4262351c",
+   "title": "全国高校ラグビー大会 高川学園 花園へ挑む/４年連続４回目 初戦は明和県央（群馬）と",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9TS01yQVh0cVZuSXNkTXc1NHM2Tm9vYlFseUJvejVpc19EcmdSMUVtTE01MWo1VUlEenBqOHJaUUtWNHZEWWtVZXc1MENpNmM2ZVktaTQtcFFHeGlqS0ZybEt3U1JHbHpFMXc?oc=5",
+   "source": "みなと新聞",
+   "major": true,
+   "summary": "",
+   "published": "2026-12-25T12:00+09:00",
+   "via": [
+    "みなと新聞"
+   ],
+   "score": 0.0,
+   "areas": [],
+   "categories": [],
+   "keywords": [],
+   "first_seen": "2026-12-26T10:50+09:00"
+  },
+  {
+   "id": "25dc83203742fd23",
+   "title": "佐賀県産ノリ激減、養殖場ごみ流入や「アカグサレ病」被害…がらんとした入札会場にごみ付着を懸念する業者",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE11a3JJMklqbzVrQzNfY1JVMTRteHIza0w5TkdQbmVNTG5LVnhGMFlJdVpESUxwTFViM19Bb2UxSmcwelRiMGNrVVJkUEQyNm40WVdzcU42MF9DYmdJOUFsVUhocUxXb1F3NURWeEdIR3YxWG1Ic1VVRERtVzBYa0U?oc=5",
+   "source": "Yahoo!ニュース",
+   "major": true,
+   "summary": "",
+   "published": "2026-12-25T11:52+09:00",
+   "via": [
+    "Yahoo!ニュース（水産全般）"
+   ],
+   "score": 16.5,
+   "areas": [],
+   "categories": [
+    "aquaculture",
+    "market"
+   ],
+   "keywords": [
+    "養殖",
+    "入札"
+   ],
+   "first_seen": "2026-12-26T10:50+09:00"
+  },
+  {
+   "id": "d4c9ebfa6fd8bd79",
+   "title": "岡山県漁連で県産ノリ初入札 色つやの確認、味見 全国の商社など４９社",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9CY3lNeFJvZjM4OXFiU25XcC1VQzM4NC02WWc2MUlPUTE4dEEtVXNETnBkWVNKLU9DMDE4bko0U3k3bXJnbFdvWUc2WE15eHVyeE8tcXRUbVEyTWtlZW1kbXF5RXA3VF9hUV9GMg?oc=5",
+   "source": "山陽新聞",
+   "major": false,
+   "summary": "",
+   "published": "2026-12-25T11:45+09:00",
+   "via": [
+    "キーワード:県漁連・漁協"
+   ],
+   "score": 25.5,
+   "areas": [],
+   "categories": [
+    "org",
+    "market"
+   ],
+   "keywords": [
+    "漁連",
+    "入札"
+   ],
+   "first_seen": "2026-12-26T10:50+09:00"
+  },
+  {
+   "id": "3b2d51d2e7c089d0",
+   "title": "岡山県県産 ２６年度ノリ初入札 前年度から６割減少 平均単価も下回る 岡山県漁連",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9IbmNZdUIxUTE5eEtkQlludGRUVGFqb0I2UFVwMnZVQmxURjd0QnVVNVFObHc5VHRweFdDYXVra3FhOEFycmY1RlRZUmw4Qno2YWo0QjFISzgtdw?oc=5",
+   "source": "山陽新聞",
+   "major": false,
+   "summary": "",
+   "published": "2026-12-25T11:41+09:00",
+   "via": [
+    "キーワード:県漁連・漁協"
+   ],
+   "score": 27.0,
+   "areas": [],
+   "categories": [
+    "org",
+    "market"
+   ],
+   "keywords": [
+    "漁連",
+    "入札",
+    "単価"
+   ],
+   "first_seen": "2026-12-26T10:50+09:00"
+  },
+  {
+   "id": "db8f1939770c6004",
+   "title": "漁業振興や合併推進に尽力 洋野の吹切組合長が功労者表彰／全漁連",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBaVnJxQU1mMWtSRkxwZ1FfdU42bHB5alhBRFkyeVRFZUNtMEpvWjd1ZVJ2bEwzV0lRWDZQT0h3Wm11ckhWVndyREVBRWlYSm5NZnpyb3BPTlpVX3ZxbjJKQWF1VDU1VEU?oc=5",
+   "source": "デーリー東北",
+   "major": false,
+   "summary": "",
+   "published": "2026-12-25T11:02+09:00",
+   "via": [
+    "キーワード:県漁連・漁協"
+   ],
+   "score": 44.5,
+   "areas": [
+    "iwate"
+   ],
+   "categories": [
+    "org"
+   ],
+   "keywords": [
+    "洋野",
+    "漁連",
+    "全漁連"
+   ],
+   "first_seen": "2026-12-26T10:50+09:00"
+  },
+  {
+   "id": "5f4513365bc18211",
+   "title": "【ナマコがピンチ】長崎の正月に欠かせないコリコリ触感 価格はキロ9000円に急騰…何が起きているのか（NBC長崎放送）",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE94QW5HZ0hwX3RSaUh4QXZ3dTd2b2lRbFNub2FkQ0NLVzNLS1ZDc0FPQl9DY2ZmMFJ5VVhjSkNzcDIwbmZ4TUJpaGpSYVNpOC1vYVhMQWlfYlh1bi13Y2c0ZE9VWVcyYi11MWRDbXprVFpDQUk2Vk5LcE5qeER0OGM?oc=5",
+   "source": "Yahoo!ニュース",
+   "major": true,
+   "summary": "",
+   "published": "2026-12-25T10:30+09:00",
+   "via": [
+    "Yahoo!ニュース（水産全般）"
+   ],
+   "score": 16.5,
+   "areas": [],
+   "categories": [
+    "isone",
+    "market"
+   ],
+   "keywords": [
+    "ナマコ",
+    "価格"
+   ],
+   "first_seen": "2026-12-26T10:50+09:00"
+  },
+  {
+   "id": "2f0b709810bc019d",
+   "title": "【ナマコがピンチ】長崎の正月に欠かせないコリコリ触感 価格はキロ9000円に急騰…何が起きているのか",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5mSDBQNGNBZzU2bzAxV1VjdXZ1d0hrNlBjSllqYkhQQUtVczVKTVdaR2JsamtOU3JuZXJMZGREdnJ6QVcxNUpaZmtDQ1ZGUUlSbEZBUDBtcVdIZzA4al9FNQ?oc=5",
+   "source": "TBS NEWS DIG",
+   "major": false,
+   "summary": "",
+   "published": "2026-12-25T10:30+09:00",
+   "via": [
+    "キーワード:アワビ・ウニ・密漁"
+   ],
+   "score": 16.5,
+   "areas": [],
+   "categories": [
+    "isone",
+    "market"
+   ],
+   "keywords": [
+    "ナマコ",
+    "価格"
+   ],
+   "first_seen": "2026-12-26T10:50+09:00"
+  },
   {
    "id": "327b4baf1f1a9850",
    "title": "【ナマコが買えない?】漁獲量は8〜10分の1、価格はキロ9000円に…正月食材に何が起きているのか（NBC長崎放送）",
@@ -252,6 +1062,23 @@
    "first_seen": "2026-12-25T10:54+09:00"
   },
   {
+   "id": "7269b35fa4dfb8b4",
+   "title": "【おわび】メール配信の停止につきまして",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1aMmFXUXBScE5iWGdEOG5MX0V2RzFtTnA1NjZfcjd5ZHRmZFQwSng4OVBIbVdSUjNZdV9sVFB0bWYydVBpQkMzVURneldkbzFPQmZ6d3BrX3JRbGJEd0JyenZsaW5meHZ0OHhqZk5vNDFSME9W?oc=5",
+   "source": "みなと新聞",
+   "major": true,
+   "summary": "",
+   "published": "2026-12-25T09:20+09:00",
+   "via": [
+    "みなと新聞"
+   ],
+   "score": 0.0,
+   "areas": [],
+   "categories": [],
+   "keywords": [],
+   "first_seen": "2026-12-23T10:48+09:00"
+  },
+  {
    "id": "229591a8b387b93d",
    "title": "カツオ水揚げ終了気仙沼５倍差付け日本一奪還",
    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE8wOVRNUV9FRDAtTWM1YldhOUpmY1M4LTNfVHNRb3Zyd1RZNlpJVHZFN1hkVEJOOGprV2V1MEpKS3FPeEtIbVg2UlVaU0hiOFhaQ2taZVk2Ylk?oc=5",
@@ -275,24 +1102,6 @@
     "カツオ",
     "水揚げ"
    ],
-   "first_seen": "2026-12-25T10:54+09:00"
-  },
-  {
-   "id": "5192a8476b99cf41",
-   "title": "世界では魚の生産量が増えているのに……日本の水産業が「ひとり負け」に陥った根本原因（東洋経済オンライン）",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOdWNFNDV4bm5tOFByQ2xZSVVyVFBod2h4X1Buck5aTTdaMDhaYkdadGx3VnI2UWRrWWJHVGJCYTI1UFcxdldzU2w5d0dnSTFBM0luMHBQTHNBMUJYUFJfQ19TSUtmQ0R0Wko5NERoQzBxeElOMjdGUi1iTmJFRUNNUmtRZFlQQ0w4?oc=5",
-   "source": "Yahoo!ニュース",
-   "major": true,
-   "summary": "",
-   "published": "2026-12-25T06:50+09:00",
-   "via": [
-    "Yahoo!ニュース（水産全般）",
-    "キーワード:サンマ・スルメイカ"
-   ],
-   "score": 0.0,
-   "areas": [],
-   "categories": [],
-   "keywords": [],
    "first_seen": "2026-12-25T10:54+09:00"
   },
   {
@@ -325,9 +1134,27 @@
    "first_seen": "2026-12-23T10:48+09:00"
   },
   {
-   "id": "10d9bc27fa6d28ee",
-   "title": "【山口県】今日のイベント 2026年12月25日（金）",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAyV0Z2MTdpNFpqcTEyLWxWNlpINFhoejVPMmZsdW0td1lhRk5zeVVRMmVXRDd5cnlTbnRNOTdPejg3UzZsaEVkVG0ycURsX3Vac0t4OE5GMmlGMnBxVlVETTAxV1hrS09YaEE?oc=5",
+   "id": "5192a8476b99cf41",
+   "title": "世界では魚の生産量が増えているのに……日本の水産業が「ひとり負け」に陥った根本原因（東洋経済オンライン）",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5jMEhYdnhwUnQ1Z2dGZlpkbG1NYjI4SmMzZW9MdkNoUzVOd0xUQktFZlVncC1ZdV81YVpxTVprMUYzT1ZXRUxNeGQ1VjNTcmpGZVVoeHhUNDdiNVQ4blZVSzJsNl9qbHZWNlV5RndBOUNPRUJsVzBKT0lGTlJfckE?oc=5",
+   "source": "Yahoo!ニュース",
+   "major": true,
+   "summary": "",
+   "published": "2026-12-25T06:06+09:00",
+   "via": [
+    "Yahoo!ニュース（水産全般）",
+    "キーワード:サンマ・スルメイカ"
+   ],
+   "score": 0.0,
+   "areas": [],
+   "categories": [],
+   "keywords": [],
+   "first_seen": "2026-12-25T10:54+09:00"
+  },
+  {
+   "id": "9d64990c16816d95",
+   "title": "トクヤマが完全子会社２社合併/周南システム産業とトミテック 来年４月１日",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1SM1BNZHY2aVB5UHA4WmRHbTBiQlZSaU4taW53cUFDajZwVXoyc0FpWV8tb0RFT0ptc19mMElIS19hZ1ZBRVV0OXp4Rmo2b2hmMHJ6MXVxLVU3UE1vVk5Qakh5U0dsWkVhcGc?oc=5",
    "source": "みなと新聞",
    "major": true,
    "summary": "",
@@ -339,7 +1166,24 @@
    "areas": [],
    "categories": [],
    "keywords": [],
-   "first_seen": "2026-12-25T10:54+09:00"
+   "first_seen": "2026-12-26T10:50+09:00"
+  },
+  {
+   "id": "70de3855948e9bac",
+   "title": "下関市の象徴、閉店に衝撃 市、官民複合型施設で活用模索/２０２６回顧やまぐち＜４＞ 大丸下関店",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9pYkw2LVNJTzk4QkwyVW1hc1B5VTFXWlA0N2VJbmF0c2Z4MkxmVjlRc2o1UnRUUVBYUE5YaE15NDNGWXROT0hMTW5JYktYOFYwS2ZDZThLWEtOUk1lS2RMbk9mNkwwYVNYSXc?oc=5",
+   "source": "みなと新聞",
+   "major": true,
+   "summary": "",
+   "published": "2026-12-25T06:00+09:00",
+   "via": [
+    "みなと新聞"
+   ],
+   "score": 0.0,
+   "areas": [],
+   "categories": [],
+   "keywords": [],
+   "first_seen": "2026-12-26T10:50+09:00"
   },
   {
    "id": "71c8a9a7e1db05c9",
@@ -357,6 +1201,99 @@
    "categories": [],
    "keywords": [],
    "first_seen": "2026-12-25T10:54+09:00"
+  },
+  {
+   "id": "6fbfc7b1916a2894",
+   "title": "下関市「長州出島」に造船新工場建設へ/三菱重工と三菱造船が県、市と協定",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5yRXdmeVFfQXpmNkRGMHA2akZjZXo0Uk5EWWZ3cjNwM28ydkY4RHZTWkE4djBkV25DYVVlM1hPbTh0RnVWWG1ZNEFac0ljcmVtYkZvRi1NRGdSUFJyd2tRN1BBM3RMMUd2dUE?oc=5",
+   "source": "みなと新聞",
+   "major": true,
+   "summary": "",
+   "published": "2026-12-25T06:00+09:00",
+   "via": [
+    "みなと新聞"
+   ],
+   "score": 0.0,
+   "areas": [],
+   "categories": [],
+   "keywords": [],
+   "first_seen": "2026-12-26T10:50+09:00"
+  },
+  {
+   "id": "e7c3d00e4bcf6cd9",
+   "title": "今年の漢字は「福」/村岡山口県知事「恵まれた年」",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1VZld0aUV0bkI5MjF3ZzhOMGVkcU1XeGNES2xyalFuZ2pYZHd0MVk3WkFSRTJ3MDczNTNyVnFwYkRmMERGUFZQeFQxNm16Z1lyYmtwSkkycENMRG1aZTZ1YXphMEwyWHZ0X2c?oc=5",
+   "source": "みなと新聞",
+   "major": true,
+   "summary": "",
+   "published": "2026-12-25T06:00+09:00",
+   "via": [
+    "みなと新聞"
+   ],
+   "score": 7.5,
+   "areas": [],
+   "categories": [
+    "policy"
+   ],
+   "keywords": [
+    "知事"
+   ],
+   "first_seen": "2026-12-26T10:50+09:00"
+  },
+  {
+   "id": "10d9bc27fa6d28ee",
+   "title": "【山口県】今日のイベント 2026年12月25日（金）",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAyV0Z2MTdpNFpqcTEyLWxWNlpINFhoejVPMmZsdW0td1lhRk5zeVVRMmVXRDd5cnlTbnRNOTdPejg3UzZsaEVkVG0ycURsX3Vac0t4OE5GMmlGMnBxVlVETTAxV1hrS09YaEE?oc=5",
+   "source": "みなと新聞",
+   "major": true,
+   "summary": "",
+   "published": "2026-12-25T06:00+09:00",
+   "via": [
+    "みなと新聞"
+   ],
+   "score": 0.0,
+   "areas": [],
+   "categories": [],
+   "keywords": [],
+   "first_seen": "2026-12-25T10:54+09:00"
+  },
+  {
+   "id": "c0813afca9460b9a",
+   "title": "銀魂コラボ、反響に感謝/萩市、ＤＣ終了前に２７日餅まき",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAzY1pQdE5GZ1l4SWJQREh3R0toNUVwTjRycVdtSXhQZDdYSkpiMjMtZTQxY2tabUEzQUp6OC1fOTk5clJpUGpQUC1EZXNxeV8xZFZnZ1hWcHpyd0ZhVExLTno0N3o3eUFpN0E?oc=5",
+   "source": "みなと新聞",
+   "major": true,
+   "summary": "",
+   "published": "2026-12-25T06:00+09:00",
+   "via": [
+    "みなと新聞"
+   ],
+   "score": 0.0,
+   "areas": [],
+   "categories": [],
+   "keywords": [],
+   "first_seen": "2026-12-26T10:50+09:00"
+  },
+  {
+   "id": "cc5d2948f222151e",
+   "title": "【山口県】知事の予定/2026年12月25日",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5GbzVRQ1JaRFl2dDZVeTRwVWZOcUQ0eTZQSVN4T0RNZXRNZXVSSmJ5QzJhQWp6THMzMk5NSkJFdUFuejQwNFZlZ2I4NGd4a1gwSU9menp2TWs4cU1BUjRDeXF6WjlTSDVyMXc?oc=5",
+   "source": "みなと新聞",
+   "major": true,
+   "summary": "",
+   "published": "2026-12-25T06:00+09:00",
+   "via": [
+    "みなと新聞"
+   ],
+   "score": 7.5,
+   "areas": [],
+   "categories": [
+    "policy"
+   ],
+   "keywords": [
+    "知事"
+   ],
+   "first_seen": "2026-12-26T10:50+09:00"
   },
   {
    "id": "cbbfe1c09f1616fd",
@@ -440,6 +1377,27 @@
     "水揚げ"
    ],
    "first_seen": "2026-12-25T10:54+09:00"
+  },
+  {
+   "id": "b62bf6eddc787856",
+   "title": "水産物の輸出額、過去最高 ２５年、１７％増の４千億円",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFByODBndHhtWm9KdERGVGlZbEU0Z0IyUTRBcHJrSGRfUnhVbzFQSUFXbC1saG1Bd3RiR3FZMlhlREFxTDRZT1hhX2g2em02bGZnMFJnRHdsU2Zxa21CM2FJWXk2SQ?oc=5",
+   "source": "山陽新聞",
+   "major": false,
+   "summary": "",
+   "published": "2026-12-25T04:38+09:00",
+   "via": [
+    "キーワード:処理水・輸出"
+   ],
+   "score": 7.5,
+   "areas": [],
+   "categories": [
+    "market"
+   ],
+   "keywords": [
+    "輸出"
+   ],
+   "first_seen": "2026-12-26T10:50+09:00"
   },
   {
    "id": "6ee2058eda832493",
@@ -567,6 +1525,33 @@
    "categories": [],
    "keywords": [],
    "first_seen": "2026-12-25T10:54+09:00"
+  },
+  {
+   "id": "e505092a885fdef8",
+   "title": "大船渡は元気です！東京タワーで今年も三陸産サンマ3333匹が無料配布される",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9kVG9TVGRBZTBhR1lyX1hyZEdtZXBldWVMUFpsTjNTcF9HNWRQUDNsUFduWEt0Nk5DTWwyYUxNVTNpaldFdnV6YkZ6Z19qX3JOVXpN0gFYQVVfeXFMTUlHTTNEc1Q2RENOeDJzcUhEdHJxOHZTU19OVTNMWVYtVmVSa1I2dTU4MTc1OEZpU1NfbFk4bWdMZWRaUDFBOFNhbm5hb2xFMDlYaDE4VnlwQg?oc=5",
+   "source": "ウォーカープラス",
+   "major": false,
+   "summary": "",
+   "published": "2026-12-24T17:53+09:00",
+   "via": [
+    "キーワード:サンマ・スルメイカ",
+    "キーワード:三陸 漁業",
+    "キーワード:岩手 漁業"
+   ],
+   "score": 35.5,
+   "areas": [
+    "iwate"
+   ],
+   "categories": [
+    "migratory"
+   ],
+   "keywords": [
+    "三陸",
+    "大船渡",
+    "サンマ"
+   ],
+   "first_seen": "2026-11-17T22:31+09:00"
   },
   {
    "id": "448e1b3651cbea14",
@@ -702,9 +1687,9 @@
   },
   {
    "id": "b18fc38305eff1d2",
-   "title": "「県と一緒に対策を…」養殖カキ2年連続の大量死 広島県内12市町が初の合同要望 迅速な原因究明や資金繰り支援を横田知事に求める",
-   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBZWWxWaE96X2pBYS1Icjk3eDd1N2tKYjNxMzQ0bW5BdEY4UTNFRVUtS09jTGliT1N2NHViZG1LWUVkSkVFVG1UWVF5bTFHejdhR3I4Y2ZDRQ?oc=5",
-   "source": "TBS NEWS DIG",
+   "title": "「県と一緒に対策を…」養殖カキ2年連続の大量死　広島県内12市町が初の合同要望 迅速な原因究明や資金繰り支援を横田知事に求める",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA4YWdsczJfb2VuelJjNTB3Ui1rR2Y0bk44VlpxWFRibGZoYnVDUWVvUUJFWThUUlBvc0dPYTlBZU0td2xRRjhBQzVXZlJnQUdFb3lXQldrNkVhYkU3YU93X3pJX2RPRGFfV0F2SFVvWdIBdEFVX3lxTFA5S3h1NUFmbG1HSjJfdnpZY3JUTzRXRTBnOVc2aHoweW5HWVdoZDY5TGZkdHBpU3JlQTZ6Ui12Q0twXzE1S1B4aFlpdFpsZ2RWLWNRNWZkdjZSQm5KZURhSWRobUFqWkYxN0YwNGNtRTNpcWxR?oc=5",
+   "source": "ｄメニューニュース",
    "major": false,
    "summary": "",
    "published": "2026-12-24T12:07+09:00",
@@ -839,6 +1824,31 @@
    "keywords": [
     "サケ",
     "養殖"
+   ],
+   "first_seen": "2026-12-24T10:58+09:00"
+  },
+  {
+   "id": "ed5c3e125676e96f",
+   "title": "いとう漁協が海業展開へ 水産庁、県熱海土木、市職員が視察 地魚提供施設などを計画",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1QbFdIcjhSYk1QWHRhYnJTbndwQnlXdkZLc0lYMEQ4TFlIb2kxYk1pZXNkQ1RuWEE3WTZOVkFpbjZnMGprSHNjVFoxOEt1MnhEMjAtWFpMelpGWFJpdnc?oc=5",
+   "source": "伊豆新聞デジタル",
+   "major": false,
+   "summary": "",
+   "published": "2026-12-24T10:29+09:00",
+   "via": [
+    "キーワード:水産政策"
+   ],
+   "score": 31.5,
+   "areas": [],
+   "categories": [
+    "org",
+    "policy",
+    "labor"
+   ],
+   "keywords": [
+    "漁協",
+    "水産庁",
+    "海業"
    ],
    "first_seen": "2026-12-24T10:58+09:00"
   },
@@ -984,9 +1994,43 @@
    "first_seen": "2026-12-24T10:58+09:00"
   },
   {
+   "id": "9c6a3a12761cb4e2",
+   "title": "認定後入洞者１３％増 初挑戦から７年がかり/２０２６回顧やまぐち＜３＞ 「Ｍｉｎｅ秋吉台」世界ジオパーク",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBzZGxwRHNLcGwyYTV4UU9jSnE1S0szaDNacE92QzVneDBSTXdmVTEwNHE5LTRzN3Z4X3FtdHhjdGJQWV9ldmlILWhPQWV6cWJrUUlSYlQxNF82V1JIeHNPd1FlVFBkOXZrLXc?oc=5",
+   "source": "みなと新聞",
+   "major": true,
+   "summary": "",
+   "published": "2026-12-24T06:00+09:00",
+   "via": [
+    "みなと新聞"
+   ],
+   "score": 0.0,
+   "areas": [],
+   "categories": [],
+   "keywords": [],
+   "first_seen": "2026-12-26T10:50+09:00"
+  },
+  {
    "id": "e22c4e70aaa3fb08",
    "title": "美祢線ＢＲＴ事業費４７．３億円/法定協議会が計画最終案",
    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5SUjBIWkJrUjlrR1REYUVSbmRRa3Y3a2VUZTBLdVBGZHhsY3FvQzREOEZ6ejBwclQ3Q18zbGtsa2dpY1hSZEdUMThneFFGMXhfRmpxY2g2VUtmUDJ5a2NNdlp0LWZPbWFEZlE?oc=5",
+   "source": "みなと新聞",
+   "major": true,
+   "summary": "",
+   "published": "2026-12-24T06:00+09:00",
+   "via": [
+    "みなと新聞"
+   ],
+   "score": 0.0,
+   "areas": [],
+   "categories": [],
+   "keywords": [],
+   "first_seen": "2026-12-25T10:54+09:00"
+  },
+  {
+   "id": "27ac2fe4aef60435",
+   "title": "レノファ山口にＤＦイ・ジフン１月加入",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1lRXZnemhDZElvQ3huRklwRG83VV9pMFNPYy1lUFNtTlZzRHp6RXpza292WjFsZUdRbzlBcldOVjBnd3ZNbUs2aDhBY3Bya3Vzaklpa1V6SjZqdFlUTWpGTjRjcjJiYmZkcXc?oc=5",
    "source": "みなと新聞",
    "major": true,
    "summary": "",
@@ -1035,26 +2079,9 @@
    "first_seen": "2026-12-24T10:58+09:00"
   },
   {
-   "id": "54dabb93289c0727",
-   "title": "認定後入洞者１３％増 初挑戦から７年がかり/２６回顧やまぐち＜３＞ 「Ｍｉｎｅ秋吉台」世界ジオパーク",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBzZGxwRHNLcGwyYTV4UU9jSnE1S0szaDNacE92QzVneDBSTXdmVTEwNHE5LTRzN3Z4X3FtdHhjdGJQWV9ldmlILWhPQWV6cWJrUUlSYlQxNF82V1JIeHNPd1FlVFBkOXZrLXc?oc=5",
-   "source": "みなと新聞",
-   "major": true,
-   "summary": "",
-   "published": "2026-12-24T06:00+09:00",
-   "via": [
-    "みなと新聞"
-   ],
-   "score": 0.0,
-   "areas": [],
-   "categories": [],
-   "keywords": [],
-   "first_seen": "2026-12-25T10:54+09:00"
-  },
-  {
-   "id": "27ac2fe4aef60435",
-   "title": "レノファ山口にＤＦイ・ジフン１月加入",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1lRXZnemhDZElvQ3huRklwRG83VV9pMFNPYy1lUFNtTlZzRHp6RXpza292WjFsZUdRbzlBcldOVjBnd3ZNbUs2aDhBY3Bya3Vzaklpa1V6SjZqdFlUTWpGTjRjcjJiYmZkcXc?oc=5",
+   "id": "07116d9f839362d9",
+   "title": "全国高校ラグビー、４連覇狙う桐蔭学園中心/１２月２７日開幕 高川学園は明和県央（群馬）と初戦",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE8tcmJyN0YyRUQtLVJLQkVYV29tRzVhWU5wY2cxcFU0eGRHQmJkOTg2ZEN4Rndla2RzazBzT3BtVXZyWUVMN2VMSXRXM19zSHp6Mk50VXgyM25NeVdPQnNzLUtvVUkwVFhsZmc?oc=5",
    "source": "みなと新聞",
    "major": true,
    "summary": "",
@@ -1084,57 +2111,6 @@
    "categories": [],
    "keywords": [],
    "first_seen": "2026-12-25T10:54+09:00"
-  },
-  {
-   "id": "191ce9bae1fc31a4",
-   "title": "アルコール検出の４０代職員停職１カ月/周南市上下水道局",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBGM2pCcGtlbWl4Q1c3LVhWWXduWWZuLWJkRTBmVFh0aHp0bnZEcGcwdmk3a2dTTmFDcHNULXBVNEtoZE5SS190c3l3ZlZqdmVMYVJQank2ZE14UkxtZkc5bjJjVlRXQ1hJaFE?oc=5",
-   "source": "みなと新聞",
-   "major": true,
-   "summary": "",
-   "published": "2026-12-24T06:00+09:00",
-   "via": [
-    "みなと新聞"
-   ],
-   "score": 0.0,
-   "areas": [],
-   "categories": [],
-   "keywords": [],
-   "first_seen": "2026-12-25T10:54+09:00"
-  },
-  {
-   "id": "07116d9f839362d9",
-   "title": "全国高校ラグビー、４連覇狙う桐蔭学園中心/１２月２７日開幕 高川学園は明和県央（群馬）と初戦",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE8tcmJyN0YyRUQtLVJLQkVYV29tRzVhWU5wY2cxcFU0eGRHQmJkOTg2ZEN4Rndla2RzazBzT3BtVXZyWUVMN2VMSXRXM19zSHp6Mk50VXgyM25NeVdPQnNzLUtvVUkwVFhsZmc?oc=5",
-   "source": "みなと新聞",
-   "major": true,
-   "summary": "",
-   "published": "2026-12-24T06:00+09:00",
-   "via": [
-    "みなと新聞"
-   ],
-   "score": 0.0,
-   "areas": [],
-   "categories": [],
-   "keywords": [],
-   "first_seen": "2026-12-25T10:54+09:00"
-  },
-  {
-   "id": "7e9adcae592ac4b8",
-   "title": "人事・下松市",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5mWC1IV29KUWtXNExVODJpdW96eUpLaVR1TG5sSFBYbFoxWlVGRUpBVm1PckFxYVoyNXVEYXlXWHZtVVhKTjFiOE5QUnJuOEVETU9SUnFNMEtfOGg4emRqb2cweWVWSi13YlE?oc=5",
-   "source": "みなと新聞",
-   "major": true,
-   "summary": "",
-   "published": "2026-12-24T06:00+09:00",
-   "via": [
-    "みなと新聞"
-   ],
-   "score": 0.0,
-   "areas": [],
-   "categories": [],
-   "keywords": [],
-   "first_seen": "2026-12-24T10:58+09:00"
   },
   {
    "id": "6d97fd02d4132963",
@@ -1179,30 +2155,54 @@
    "first_seen": "2026-12-25T10:54+09:00"
   },
   {
-   "id": "5164c9ae055a5209",
-   "title": "スルメイカ漁獲枠11％減 水産庁方針 27年期 6万900トン 資源好転で増枠も",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5RdXhRMV9lUk9FQlZnbDdOSF9fRkkzU2wtRWhBcjJ6YndpcWlHN3pOUlktUzJWWGlqZkt5dWFHU0JLOGx2Y2w4SWJvT2xYZWlxaVF4OExwZHVuUQ?oc=5",
-   "source": "北海道新聞デジタル",
-   "major": false,
+   "id": "54dabb93289c0727",
+   "title": "認定後入洞者１３％増 初挑戦から７年がかり/２６回顧やまぐち＜３＞ 「Ｍｉｎｅ秋吉台」世界ジオパーク",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBzZGxwRHNLcGwyYTV4UU9jSnE1S0szaDNacE92QzVneDBSTXdmVTEwNHE5LTRzN3Z4X3FtdHhjdGJQWV9ldmlILWhPQWV6cWJrUUlSYlQxNF82V1JIeHNPd1FlVFBkOXZrLXc?oc=5",
+   "source": "みなと新聞",
+   "major": true,
    "summary": "",
-   "published": "2026-12-24T05:00+09:00",
+   "published": "2026-12-24T06:00+09:00",
    "via": [
-    "キーワード:サンマ・スルメイカ",
-    "キーワード:水産政策"
+    "みなと新聞"
    ],
-   "score": 25.5,
+   "score": 0.0,
    "areas": [],
-   "categories": [
-    "migratory",
-    "policy",
-    "environment"
+   "categories": [],
+   "keywords": [],
+   "first_seen": "2026-12-25T10:54+09:00"
+  },
+  {
+   "id": "191ce9bae1fc31a4",
+   "title": "アルコール検出の４０代職員停職１カ月/周南市上下水道局",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBGM2pCcGtlbWl4Q1c3LVhWWXduWWZuLWJkRTBmVFh0aHp0bnZEcGcwdmk3a2dTTmFDcHNULXBVNEtoZE5SS190c3l3ZlZqdmVMYVJQank2ZE14UkxtZkc5bjJjVlRXQ1hJaFE?oc=5",
+   "source": "みなと新聞",
+   "major": true,
+   "summary": "",
+   "published": "2026-12-24T06:00+09:00",
+   "via": [
+    "みなと新聞"
    ],
-   "keywords": [
-    "スルメイカ",
-    "イカ",
-    "水産庁",
-    "資源"
+   "score": 0.0,
+   "areas": [],
+   "categories": [],
+   "keywords": [],
+   "first_seen": "2026-12-25T10:54+09:00"
+  },
+  {
+   "id": "7e9adcae592ac4b8",
+   "title": "人事・下松市",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5mWC1IV29KUWtXNExVODJpdW96eUpLaVR1TG5sSFBYbFoxWlVGRUpBVm1PckFxYVoyNXVEYXlXWHZtVVhKTjFiOE5QUnJuOEVETU9SUnFNMEtfOGg4emRqb2cweWVWSi13YlE?oc=5",
+   "source": "みなと新聞",
+   "major": true,
+   "summary": "",
+   "published": "2026-12-24T06:00+09:00",
+   "via": [
+    "みなと新聞"
    ],
+   "score": 0.0,
+   "areas": [],
+   "categories": [],
+   "keywords": [],
    "first_seen": "2026-12-24T10:58+09:00"
   },
   {
@@ -1230,6 +2230,33 @@
    "first_seen": "2026-12-24T10:58+09:00"
   },
   {
+   "id": "5164c9ae055a5209",
+   "title": "スルメイカ漁獲枠11％減 水産庁方針 27年期 6万900トン 資源好転で増枠も",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5RdXhRMV9lUk9FQlZnbDdOSF9fRkkzU2wtRWhBcjJ6YndpcWlHN3pOUlktUzJWWGlqZkt5dWFHU0JLOGx2Y2w4SWJvT2xYZWlxaVF4OExwZHVuUQ?oc=5",
+   "source": "北海道新聞デジタル",
+   "major": false,
+   "summary": "",
+   "published": "2026-12-24T05:00+09:00",
+   "via": [
+    "キーワード:サンマ・スルメイカ",
+    "キーワード:水産政策"
+   ],
+   "score": 25.5,
+   "areas": [],
+   "categories": [
+    "migratory",
+    "policy",
+    "environment"
+   ],
+   "keywords": [
+    "スルメイカ",
+    "イカ",
+    "水産庁",
+    "資源"
+   ],
+   "first_seen": "2026-12-24T10:58+09:00"
+  },
+  {
    "id": "acf8edcc87c64eb3",
    "title": "スルメイカ漁 漁獲枠11％減 水産庁 27年度案",
    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5MZnFyN0pxNlN5YlFsSmwzQ09Qa3ozWlYzc2JHSUI5WHVfOF9SQm4zQUxBc21HYU9LYlZ5WnVDWDBXX1NhUHM4RW1jSVdOZ0pRdUd6WlRZR2NXRWpOSEE?oc=5",
@@ -1251,31 +2278,6 @@
     "スルメイカ",
     "イカ",
     "水産庁"
-   ],
-   "first_seen": "2026-12-24T10:58+09:00"
-  },
-  {
-   "id": "ed5c3e125676e96f",
-   "title": "いとう漁協が海業展開へ 水産庁、県熱海土木、市職員が視察 地魚提供施設などを計画",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1QbFdIcjhSYk1QWHRhYnJTbndwQnlXdkZLc0lYMEQ4TFlIb2kxYk1pZXNkQ1RuWEE3WTZOVkFpbjZnMGprSHNjVFoxOEt1MnhEMjAtWFpMelpGWFJpdnc?oc=5",
-   "source": "伊豆新聞デジタル",
-   "major": false,
-   "summary": "",
-   "published": "2026-12-24T03:01+09:00",
-   "via": [
-    "キーワード:水産政策"
-   ],
-   "score": 31.5,
-   "areas": [],
-   "categories": [
-    "org",
-    "policy",
-    "labor"
-   ],
-   "keywords": [
-    "漁協",
-    "水産庁",
-    "海業"
    ],
    "first_seen": "2026-12-24T10:58+09:00"
   },
@@ -1403,8 +2405,8 @@
   {
    "id": "84d908b5c5587a13",
    "title": "スルメイカ漁獲枠11％減6万900トン 27年期、水産庁方針 資源好転なら増",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9xcHd2dmprNFIyWHdvbEt2ZmZmaDBBcUIxU1RPODRBaGptZ3dHWXlZcEVMN1NsRmhLRS1QRGZqT3RJenZjcjNwUUt0YlJTeW9vZk1KS3MzMk9IZw?oc=5",
-   "source": "北海道新聞デジタル",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE84dGNsdTVaWjdOWjNudjFLeVlnYmg0YmdQT3VqRXY5SDJtTmtqaUhOVXJGTzE1QVhRNWFRYjZOV0Q5SDZUeEt0blhyRQ?oc=5",
+   "source": "47NEWS",
    "major": false,
    "summary": "",
    "published": "2026-12-23T21:35+09:00",
@@ -1559,7 +2561,8 @@
    "summary": "",
    "published": "2026-12-23T19:34+09:00",
    "via": [
-    "キーワード:サンマ・スルメイカ"
+    "キーワード:サンマ・スルメイカ",
+    "キーワード:水産政策"
    ],
    "score": 25.5,
    "areas": [],
@@ -1798,9 +2801,9 @@
   },
   {
    "id": "88d2c54a6ed7b32e",
-   "title": "スルメイカ枠、６万９００トン軸 水産庁、２７年度 | 全国のニュース",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1lZkxoZU1JQnFSbkI3RUNJU1c0Nk5qZjNQbDZuV1hqUXphSVhVWHNXd0RLWTZVcGFsX0d1MTVQVE5oWGIwaTQ1Mm5UTi1MUm53M08yMXVSUmlfeGFvN1E?oc=5",
-   "source": "福井新聞社",
+   "title": "スルメイカ枠、６万９００トン軸 水産庁、２７年度 | | 全国のニュース",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBXemRHRnptNUVWdU5zT1ZnM2hmOXVCbkpGTnRENDNFcHhZUFluNEhmbjZNRWdiSGFnYlRyMDN6QVhpa1JCbzZEdkFnNXpsaDRNZ2h3UW5B?oc=5",
+   "source": "佐賀新聞",
    "major": false,
    "summary": "",
    "published": "2026-12-23T18:35+09:00",
@@ -1850,7 +2853,7 @@
   {
    "id": "7c558f33cb4a3e1f",
    "title": "定置網にマグロ200匹、その場で他の魚も放流 漁師「カオスだ」 動画",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOZ2xZNHBJZEtXVGppTW0zN3R3UzFkNlVsX3JXS2swNXY1eTdVWkpUTzB0bDlOZU90NmtOT09lYjZXUlQtQWIyQXdSTzRHZTBYbklPRkoxR2c5Vnk3WFhfOThOaUdJVmlQbzJ1RjhialVkUGRIQzlyWm5sY01VWEhoMkppSUxsc1B6cVZGTkZCRTQxQQ?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNVjJ0X2ttTE1yTzZLc2l5SGdmaUdYUkVaZWxGVjRnSHpUcFl2bEF6cEZ1Wm9kT1pfRmxoYnE0a09GeGFkZE1ybHpSY2s2UzN2V182UzNPcXJpNDdQOTl5dUszRFpxNmVBVjdGVVk3ckt6cHBlcEFlT0M5dVdENGNXRFNXR1BBbXlHaFpRSnlSOVc?oc=5",
    "source": "朝日新聞",
    "major": true,
    "summary": "",
@@ -1897,10 +2900,10 @@
    "first_seen": "2026-12-24T10:58+09:00"
   },
   {
-   "id": "0eee054f82955d4d",
-   "title": "スルメイカ漁獲枠１１％減で調整 来季方針を議論、期中増枠も―水産庁",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBFVW1pemoxbjA5cDdHTmZxSXZSUXg5aHhXNmx5dkloT1EzVGRHUGVaUDdLVlhMeWVycEVHQm52eEJtb3oySkhvQzlHMmFkMDVxLWZRM2o1b1NObzlYaEpUcVV3bw?oc=5",
-   "source": "時事ドットコム",
+   "id": "8183f7d945ea8163",
+   "title": "スルメイカ漁獲枠１１％減で調整＝来季方針を議論、期中増枠も―水産庁",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1hdXhTSFBVSDduR19jalp1QzYwRjRaWjhGa2k2VDZBQjF4dEtoVjl1VExDdFY1RnRYNHlyVFVKVE5KN19LOWVVS3J1cDBYam5qaHBPTw?oc=5",
+   "source": "時事通信ニュース",
    "major": false,
    "summary": "",
    "published": "2026-12-23T18:12+09:00",
@@ -1922,10 +2925,10 @@
    "first_seen": "2026-12-24T10:58+09:00"
   },
   {
-   "id": "8183f7d945ea8163",
-   "title": "スルメイカ漁獲枠１１％減で調整＝来季方針を議論、期中増枠も―水産庁",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1hdXhTSFBVSDduR19jalp1QzYwRjRaWjhGa2k2VDZBQjF4dEtoVjl1VExDdFY1RnRYNHlyVFVKVE5KN19LOWVVS3J1cDBYam5qaHBPTw?oc=5",
-   "source": "時事通信ニュース",
+   "id": "0eee054f82955d4d",
+   "title": "スルメイカ漁獲枠１１％減で調整 来季方針を議論、期中増枠も―水産庁",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPWkV4dGFVeWFwY2dLRlRXemFwb1U2STFLSi1aRmRQRTZfb2pTV3IxbUphaGNHSmtEQWpHWFhRWkJMamZuSXNaU0RWMjBtaEV0aVlyN1gyQmdIOW51Si1mWnZWUUxEVTdGYmR0ZE5ZcHhfRXRXY0N4cjFMQ2tqTGItcg?oc=5",
+   "source": "時事ドットコム",
    "major": false,
    "summary": "",
    "published": "2026-12-23T18:12+09:00",
@@ -2031,6 +3034,23 @@
     "魚市場"
    ],
    "first_seen": "2026-12-22T11:53+09:00"
+  },
+  {
+   "id": "a8fea65063c30dc4",
+   "title": "【「ふくおか伝統工芸びびび！展」「第５０回福岡県伝統的工芸品展」の概要】",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB6MTZsaEppZ1Z2RW02SHlaZXNiWFU3bmh0bzFLWXNCd0VNTFhhRDlhY1lhMUJ0T3RtcXc1dGs5RDVPUEhlblcxWWw3WGhxVXdTb1k2V1J4dUlPY2dGcWZxSFFSWXBCd3d6SUdjaFZCaFJZV2pZNUZkaQ?oc=5",
+   "source": "みなと新聞",
+   "major": true,
+   "summary": "",
+   "published": "2026-12-23T17:33+09:00",
+   "via": [
+    "みなと新聞"
+   ],
+   "score": 0.0,
+   "areas": [],
+   "categories": [],
+   "keywords": [],
+   "first_seen": "2026-12-26T10:50+09:00"
   },
   {
    "id": "748c58f25df1639e",
@@ -2197,23 +3217,6 @@
    "first_seen": "2026-12-24T10:58+09:00"
   },
   {
-   "id": "7269b35fa4dfb8b4",
-   "title": "【おわび】メール配信の停止につきまして",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBsVTQ1Q3VaR0dGYTBOcVJSNV92b0Q1UW9JREFqUnpNczNnYTE1Z3FjY3RwN3RvZjZpNERodG9yWFZTX3pmd3UtWmdiOUkwdmxMN09HYWtFejJ4MnNSLWFaTkQyMjctV0NUeXl4dllNTGFTU2Zm?oc=5",
-   "source": "みなと新聞",
-   "major": true,
-   "summary": "",
-   "published": "2026-12-23T15:50+09:00",
-   "via": [
-    "みなと新聞"
-   ],
-   "score": 0.0,
-   "areas": [],
-   "categories": [],
-   "keywords": [],
-   "first_seen": "2026-12-23T10:48+09:00"
-  },
-  {
    "id": "9c90a3a9db5ed31b",
    "title": "広島魚市場株式会社（広島県）「地域特産の水産物を高付加価値化。台湾等へ輸出」：中国四国農政局",
    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5EeDF6MEg3YjROYm83ejJZTlNxcEc1azA0ejRBQjBuS3NjVlc3MFVxRmlFdFpTYVVHN0ZPSXlYT2d1Yjd1OV9sd21zdG9UenB2aGhmZ1pXZHItdGYwcU5EM0NTMk0?oc=5",
@@ -2255,6 +3258,23 @@
     "岩手"
    ],
    "first_seen": "2026-12-23T10:48+09:00"
+  },
+  {
+   "id": "59cefb389affd4f2",
+   "title": "【VITAS×高校バスケ】冬の頂点へ、日々の一食から。VITASがサポートする東山・福大大濠で、管理栄養士による栄養セミナーを開催！",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9oSDJsaXVfV2h5eVoxanBZbjdDTUNVRWVrbFl2MnNhRXJyYngzYWE1NUJrWWlHSUlLMkNYSGJZaVFCSmdieVBzb2lCSVlDcjBIX3FUdUEybWlsMkxadGhmcjlxTFhjMmh5X0VSdEZFZ2ZNcDFyWlRJ?oc=5",
+   "source": "みなと新聞",
+   "major": true,
+   "summary": "",
+   "published": "2026-12-23T14:00+09:00",
+   "via": [
+    "みなと新聞"
+   ],
+   "score": 0.0,
+   "areas": [],
+   "categories": [],
+   "keywords": [],
+   "first_seen": "2026-12-26T10:50+09:00"
   },
   {
    "id": "fe9bc4377e406a53",
@@ -2384,8 +3404,8 @@
   {
    "id": "ebc2fa55230ddca3",
    "title": "ムール貝養殖に取り組む漁師【岩手】",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE0zc3NqdHBwVVh4empBSzNGWTdTVVBHQ3FxNlZqT1VFOWNqNFBsd3NGbFI3RWtjUHpNUHAwOFFFZ0NRODctM1RfeHhDeHhhTXdtT1hFWF9KYWhqdFpwQkZZelJObHBRa21veGU1dERnc21jcksy0gF0QVVfeXFMTTNzc2p0cHBVWHh6akFLM0ZZN1NVUEdDcXE2VmpPVUU5Y2o0UGx3c0ZsUjdFa2NQek1QcDA4UUVnQ1E4Ny0zVF94eEN4eGFNd21PWEVYX0phaGp0WnBCRll6Uk5scFFrbW94ZTV0RGdzbWNySzI?oc=5",
-   "source": "ｄメニューニュース",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5VOEtXd2JaZVhNb0FuRlYyNDE5Tk4wb1pqMjYxUnlKZ0FtMFJiUGdxaXdDcFFDdHpDZVJ2aVp4Nm9Lak8wTVVCYXo3ZElSdXlpRVVQaGlBZw?oc=5",
+   "source": "IAT岩手朝日テレビ",
    "major": false,
    "summary": "",
    "published": "2026-12-23T12:47+09:00",
@@ -2563,27 +3583,6 @@
    "first_seen": "2026-12-23T10:48+09:00"
   },
   {
-   "id": "18bfdf2a5da78f90",
-   "title": "駅弁「ふく物語」金賞 惣菜・べんとうグランプリで/ＪＲ新山口駅などで販売 「春帆楼」監修、広島駅弁当が製造",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBZdFJ2cHZzaHBETXNIY0hOWU51QlRmZF9sUklmYXljNXJpaDRsM0dZYUZIemFYRk4yV1RySHRHd3BoZldsa2RMdFJUdHRaRUx3Q1JDZ2MyV1JpMG5WTGpGbTE4SDRvQkpFdXc?oc=5",
-   "source": "みなと新聞",
-   "major": true,
-   "summary": "",
-   "published": "2026-12-23T06:00+09:00",
-   "via": [
-    "みなと新聞"
-   ],
-   "score": 7.5,
-   "areas": [],
-   "categories": [
-    "market"
-   ],
-   "keywords": [
-    "販売"
-   ],
-   "first_seen": "2026-12-24T10:58+09:00"
-  },
-  {
    "id": "7d5b2e94cd64cf15",
    "title": "光市2026年のニュースと話題まとめ",
    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE95T3RHZVdDbXBsdl9EUnM4V2tNRThYbnpwRGZ0bUlkVG5XX3FEOUt2MElqdy1rMHQycFF2OUNfOUxEWEFnU001ZEZFWXM5UjAyVE5GTnJUTC1SZ0dKekRYejdsVUthV0I1YUE?oc=5",
@@ -2652,23 +3651,6 @@
    "first_seen": "2026-12-24T10:58+09:00"
   },
   {
-   "id": "e553283e28f7829a",
-   "title": "【山口県】今日のイベント 2026年12月23日（水）/クリスマスギフト２０２６展（山口市）など開催中",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE56QmxxOFZxbE5lYTdoLUFKT08xaElpTkRNV2pvS3BSbHhMOUFHUlJKZ2k1c1cyY0N0c09KYVJVcHY5dDM4TF9MYUUzZ0tka1dUMmdsN2pPWUJZLWtlSzVXRkJaeWZvR21kWXc?oc=5",
-   "source": "みなと新聞",
-   "major": true,
-   "summary": "",
-   "published": "2026-12-23T06:00+09:00",
-   "via": [
-    "みなと新聞"
-   ],
-   "score": 0.0,
-   "areas": [],
-   "categories": [],
-   "keywords": [],
-   "first_seen": "2026-12-24T10:58+09:00"
-  },
-  {
    "id": "f9604b3e01f89ca9",
    "title": "村岡氏 保守分裂制す/２０２６回顧やまぐち＜２＞山口県内の選挙 平生に友田新町長誕生",
    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE54aTlidXZDdzFKeXktd2NBX3Bnd3JEZVJLMUFheG1nRjdGa1R4NEpDWVNfaTU5eXJKbi1XaHdXcmtEdV9lM1AtY0ZKV2ZMRXJmZzRaWWNFdnZhRms3cDBmYlVoYUNGRlgtVkE?oc=5",
@@ -2686,6 +3668,23 @@
    "first_seen": "2026-12-25T10:54+09:00"
   },
   {
+   "id": "e553283e28f7829a",
+   "title": "【山口県】今日のイベント 2026年12月23日（水）/クリスマスギフト２０２６展（山口市）など開催中",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE56QmxxOFZxbE5lYTdoLUFKT08xaElpTkRNV2pvS3BSbHhMOUFHUlJKZ2k1c1cyY0N0c09KYVJVcHY5dDM4TF9MYUUzZ0tka1dUMmdsN2pPWUJZLWtlSzVXRkJaeWZvR21kWXc?oc=5",
+   "source": "みなと新聞",
+   "major": true,
+   "summary": "",
+   "published": "2026-12-23T06:00+09:00",
+   "via": [
+    "みなと新聞"
+   ],
+   "score": 0.0,
+   "areas": [],
+   "categories": [],
+   "keywords": [],
+   "first_seen": "2026-12-24T10:58+09:00"
+  },
+  {
    "id": "57868bb8d8356ab4",
    "title": "情報あっちこっち/山口県内のイベント",
    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5oLW5zcXBfdjVwUVlGQW0wZWY5M2NuWmhGbHpsUFhjUGxhbzV6cTF1S0FoWm91OWhjN3VTaW5PSkZOUU1yMGpMQnh0OFNHX0tlSWRaU1ROSVViV2tCSUhzM09nWFF1RHpDblE?oc=5",
@@ -2701,23 +3700,6 @@
    "categories": [],
    "keywords": [],
    "first_seen": "2026-11-19T07:38+09:00"
-  },
-  {
-   "id": "d16b98f715eaecb9",
-   "title": "１２団体認定、目標１０６５万円/山口県共同募金会、「赤い羽根テーマ募金」活動団体",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAxbmFtblhpd1VaemNkd09hTkc1YUVvNVYzM1NCbl9oVzBsV0hZQXIzcHhYdy04eFlsTzBvN1o0UC1Kb2k2ZTM2ME56QzdZM1lURC14NHQtaFQwYVcwNUxIc2JPUm5GSGZrSUE?oc=5",
-   "source": "みなと新聞",
-   "major": true,
-   "summary": "",
-   "published": "2026-12-23T06:00+09:00",
-   "via": [
-    "みなと新聞"
-   ],
-   "score": 0.0,
-   "areas": [],
-   "categories": [],
-   "keywords": [],
-   "first_seen": "2026-12-23T10:48+09:00"
   },
   {
    "id": "d030667b53a7baea",
@@ -2739,6 +3721,44 @@
     "知事"
    ],
    "first_seen": "2026-12-24T10:58+09:00"
+  },
+  {
+   "id": "18bfdf2a5da78f90",
+   "title": "駅弁「ふく物語」金賞 惣菜・べんとうグランプリで/ＪＲ新山口駅などで販売 「春帆楼」監修、広島駅弁当が製造",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBZdFJ2cHZzaHBETXNIY0hOWU51QlRmZF9sUklmYXljNXJpaDRsM0dZYUZIemFYRk4yV1RySHRHd3BoZldsa2RMdFJUdHRaRUx3Q1JDZ2MyV1JpMG5WTGpGbTE4SDRvQkpFdXc?oc=5",
+   "source": "みなと新聞",
+   "major": true,
+   "summary": "",
+   "published": "2026-12-23T06:00+09:00",
+   "via": [
+    "みなと新聞"
+   ],
+   "score": 7.5,
+   "areas": [],
+   "categories": [
+    "market"
+   ],
+   "keywords": [
+    "販売"
+   ],
+   "first_seen": "2026-12-24T10:58+09:00"
+  },
+  {
+   "id": "d16b98f715eaecb9",
+   "title": "１２団体認定、目標１０６５万円/山口県共同募金会、「赤い羽根テーマ募金」活動団体",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAxbmFtblhpd1VaemNkd09hTkc1YUVvNVYzM1NCbl9oVzBsV0hZQXIzcHhYdy04eFlsTzBvN1o0UC1Kb2k2ZTM2ME56QzdZM1lURC14NHQtaFQwYVcwNUxIc2JPUm5GSGZrSUE?oc=5",
+   "source": "みなと新聞",
+   "major": true,
+   "summary": "",
+   "published": "2026-12-23T06:00+09:00",
+   "via": [
+    "みなと新聞"
+   ],
+   "score": 0.0,
+   "areas": [],
+   "categories": [],
+   "keywords": [],
+   "first_seen": "2026-12-23T10:48+09:00"
   },
   {
    "id": "fb5ec8ab28fcaa5a",
@@ -3043,33 +4063,6 @@
    "first_seen": "2026-12-23T10:48+09:00"
   },
   {
-   "id": "4713b49c92c8151d",
-   "title": "厚岸漁協、ツブの取扱高最高を更新 サンマ不漁で50億円割れ",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNTFFQUXc4Sm85SXVtal9kUTBGdU9NZDBqQjRHbm5ZclFFQmxpV2c1M18yLUNmdlZCbWJuMVZpeEFkam1GUVRhVjQ5NTBwMEFGS2xGenp0cFZjNXAxY1c3UGxpLTNjd0Z5SHNjbDFlR09hV3V3WGJzdHRmSkpUUmh3R3NPZDAwby1NY21zZjBn?oc=5",
-   "source": "北海道新聞デジタル",
-   "major": false,
-   "summary": "",
-   "published": "2026-12-22T15:17+09:00",
-   "via": [
-    "キーワード:サンマ・スルメイカ"
-   ],
-   "score": 42.0,
-   "areas": [],
-   "categories": [
-    "org",
-    "migratory",
-    "market",
-    "environment"
-   ],
-   "keywords": [
-    "漁協",
-    "サンマ",
-    "取扱高",
-    "不漁"
-   ],
-   "first_seen": "2026-12-23T10:48+09:00"
-  },
-  {
    "id": "af0028831bd51b0b",
    "title": "広島のカキ大量死、昨季と同程度 知事「身入りは回復傾向」",
    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1DU1hNTzNJaUNiS1BvVEVROWlibjBWTDl6eFIybEl3c1c5Vjd3dUJfeEYzdEhKRVo2Rm9NV0hFNUZGUGsxM0JYc2FtcXpCa2YtbHM4X1BjLURUeW9wMUhyUkt2dUdxWE1mVElj?oc=5",
@@ -3119,6 +4112,33 @@
     "不漁"
    ],
    "first_seen": "2026-12-25T10:54+09:00"
+  },
+  {
+   "id": "4713b49c92c8151d",
+   "title": "厚岸漁協、ツブの取扱高最高を更新　サンマ不漁で50億円割れ",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE96RGx2Wng5U2kxRExBOVo0dXFLTm1faGN4YUJqSVdBN0tKVjRLZkVvdUVQU1RLT0ZJaGZZcEhIZzFwdmVPWHpVZm1hRnBCbGVfVG1WTmZxVlZkNHVZdXd5Y3g1NXV1aTJ0THN0ZUx6cW44QUtXRUpSM25OaWLSAYIBQVVfeXFMUER4dnF1XzZuckd1MmJsV082SjNGLUNkaTNZdWhhNlhVVHVRVGVHNFA5dHFRd0ItZ3V1YUlmWFFuWkQtU2tSUXltREhEVnJKV3VGRXJrdjc0VUhVTEkyUmpMODNiZ3RkODRIeE5SdERIZjhGQVlVeE43R2h5eXF6U21GUQ?oc=5",
+   "source": "ｄメニューニュース",
+   "major": false,
+   "summary": "",
+   "published": "2026-12-22T14:10+09:00",
+   "via": [
+    "キーワード:サンマ・スルメイカ"
+   ],
+   "score": 42.0,
+   "areas": [],
+   "categories": [
+    "org",
+    "migratory",
+    "market",
+    "environment"
+   ],
+   "keywords": [
+    "漁協",
+    "サンマ",
+    "取扱高",
+    "不漁"
+   ],
+   "first_seen": "2026-12-23T10:48+09:00"
   },
   {
    "id": "803e4bfc22a74c0b",
@@ -3212,11 +4232,11 @@
   {
    "id": "b646630d548af574",
    "title": "世界の水産業界が集う国際会議「Responsible Seafood Summit 2027」、ベトナム・ホーチミン市で開催",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9YeWN4aEk0cXBBal92blZRQlY0a1Rlam12LUJGZHZiU0pQYXVoSldPQzB5NUdHaFB4aWh3TFY1S01JS1BodVdLLXNpQzhZNHZubDlDUWlOZ09RUEFEajBpNlJCUjRiR1EwYnlWU3pfVzNIZw?oc=5",
-   "source": "Infoseek",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB1UzlnVU9ydEtBSGZjbk9kV0FXQlgzTWhTb290WlBiWFpCTFBNX0Q0czhzZzB4RmxKa2EyQTJyTlVjblZwWTFsNDRHU2loQUlXTmhWWQ?oc=5",
+   "source": "ニコニコニュース",
    "major": false,
    "summary": "",
-   "published": "2026-12-22T10:45+09:00",
+   "published": "2026-12-22T11:00+09:00",
    "via": [
     "キーワード:処理水・輸出"
    ],
@@ -3372,9 +4392,9 @@
    "first_seen": "2026-12-22T11:53+09:00"
   },
   {
-   "id": "972573ccc6f40e92",
-   "title": "高市旋風 自民が圧勝/２０２６回顧やまぐち＜１＞解散総選挙 ３小選挙区、組織力で独占",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1fQUxGUHN3ZHd5VjY5bzFZdUlkQ3ptRzRkV3FpNHRuY1dBQXU0MTktZG5QM1k0emJ3LUVEUUFILXFjN2hIYUVhS1M0cURZM3FubmVzUVdtUjkxYjRtRDdra0dKVFE4UlNKUFE?oc=5",
+   "id": "d0dca701d83683ac",
+   "title": "防府市のトンネルでトラック火災３９人搬送/煙が充満、約６０人体調不良",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE43MlhTTVJjcnFyTDV0Qy0ydHhqRDFJUmRQY0NodmNVWnNaakw4bDVxSGZ3RnB4TjBGbE1aeDlaUFE5aGpyQm05OUF4WlNPTVliNjQ3WHYwUVpsNnlaYlBRdzFsbHpic2tncXc?oc=5",
    "source": "みなと新聞",
    "major": true,
    "summary": "",
@@ -3389,9 +4409,9 @@
    "first_seen": "2026-12-23T10:48+09:00"
   },
   {
-   "id": "5eef129211515d10",
-   "title": "「地福のトイトイ」へ縁起物のわら馬作り/山口市阿東の伝統行事、２０２７年１月１４日開催",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE51Q0p5TjVCSmhob09DOVA5OXhHRjFhdEVfbDdyV0lCZ2JzME1TYkc1N0pTZ1Y2c1NOeUg0VXpIeEZ5cm1VWFpjYUk2djdSblB5b1dpa3Fha09SaEFHQnNrelVQSm9pQ0hyQ0E?oc=5",
+   "id": "972573ccc6f40e92",
+   "title": "高市旋風 自民が圧勝/２０２６回顧やまぐち＜１＞解散総選挙 ３小選挙区、組織力で独占",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1fQUxGUHN3ZHd5VjY5bzFZdUlkQ3ptRzRkV3FpNHRuY1dBQXU0MTktZG5QM1k0emJ3LUVEUUFILXFjN2hIYUVhS1M0cURZM3FubmVzUVdtUjkxYjRtRDdra0dKVFE4UlNKUFE?oc=5",
    "source": "みなと新聞",
    "major": true,
    "summary": "",
@@ -3421,57 +4441,6 @@
    "categories": [],
    "keywords": [],
    "first_seen": "2026-12-23T10:48+09:00"
-  },
-  {
-   "id": "de5be607a5507c81",
-   "title": "【山口県】今日のイベント 2026年12月22日（火）/藍窯「干支展」（下関市）など開催中",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9fRHU2M2lNc244ZWlpZHdFZ0xhTWxlRkNXdGpLa0Mwd2pILWJETGQ5V3ZlOGRWdW5BQnZjeXhZR1haM1Z4bTVaNWVVclRkaUFHa09XY3hUZkRGb1FoYmZ1bWQwb014X0dPUFE?oc=5",
-   "source": "みなと新聞",
-   "major": true,
-   "summary": "",
-   "published": "2026-12-22T06:00+09:00",
-   "via": [
-    "みなと新聞"
-   ],
-   "score": 0.0,
-   "areas": [],
-   "categories": [],
-   "keywords": [],
-   "first_seen": "2026-12-22T11:53+09:00"
-  },
-  {
-   "id": "d0dca701d83683ac",
-   "title": "防府市のトンネルでトラック火災３９人搬送/煙が充満、約６０人体調不良",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE43MlhTTVJjcnFyTDV0Qy0ydHhqRDFJUmRQY0NodmNVWnNaakw4bDVxSGZ3RnB4TjBGbE1aeDlaUFE5aGpyQm05OUF4WlNPTVliNjQ3WHYwUVpsNnlaYlBRdzFsbHpic2tncXc?oc=5",
-   "source": "みなと新聞",
-   "major": true,
-   "summary": "",
-   "published": "2026-12-22T06:00+09:00",
-   "via": [
-    "みなと新聞"
-   ],
-   "score": 0.0,
-   "areas": [],
-   "categories": [],
-   "keywords": [],
-   "first_seen": "2026-12-23T10:48+09:00"
-  },
-  {
-   "id": "28f02fab1aba48ee",
-   "title": "総合格闘技プロフェッショナル修斗公式戦山口大会「ＴОＲＡО４１」 「ＲＩＺＩＮ」で活躍する摩嶋さんセコンドで後押し",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1GVjUxRHFIZTlEU3ZQb210MjByalRPOVlGRl9nM2JXZnNDQlNxYm96YXhpa040a2wtNmYzUzVZYzRQdkNiTG5kajNkUklZQUJ2Vzc0M2czelB0TDN5dFR4b2pvOU1iNjVIZWc?oc=5",
-   "source": "みなと新聞",
-   "major": true,
-   "summary": "",
-   "published": "2026-12-22T06:00+09:00",
-   "via": [
-    "みなと新聞"
-   ],
-   "score": 0.0,
-   "areas": [],
-   "categories": [],
-   "keywords": [],
-   "first_seen": "2026-12-22T11:53+09:00"
   },
   {
    "id": "a32b2e7e28032c14",
@@ -3509,6 +4478,57 @@
    "keywords": [
     "知事"
    ],
+   "first_seen": "2026-12-22T11:53+09:00"
+  },
+  {
+   "id": "5eef129211515d10",
+   "title": "「地福のトイトイ」へ縁起物のわら馬作り/山口市阿東の伝統行事、２０２７年１月１４日開催",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE51Q0p5TjVCSmhob09DOVA5OXhHRjFhdEVfbDdyV0lCZ2JzME1TYkc1N0pTZ1Y2c1NOeUg0VXpIeEZ5cm1VWFpjYUk2djdSblB5b1dpa3Fha09SaEFHQnNrelVQSm9pQ0hyQ0E?oc=5",
+   "source": "みなと新聞",
+   "major": true,
+   "summary": "",
+   "published": "2026-12-22T06:00+09:00",
+   "via": [
+    "みなと新聞"
+   ],
+   "score": 0.0,
+   "areas": [],
+   "categories": [],
+   "keywords": [],
+   "first_seen": "2026-12-23T10:48+09:00"
+  },
+  {
+   "id": "de5be607a5507c81",
+   "title": "【山口県】今日のイベント 2026年12月22日（火）/藍窯「干支展」（下関市）など開催中",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9fRHU2M2lNc244ZWlpZHdFZ0xhTWxlRkNXdGpLa0Mwd2pILWJETGQ5V3ZlOGRWdW5BQnZjeXhZR1haM1Z4bTVaNWVVclRkaUFHa09XY3hUZkRGb1FoYmZ1bWQwb014X0dPUFE?oc=5",
+   "source": "みなと新聞",
+   "major": true,
+   "summary": "",
+   "published": "2026-12-22T06:00+09:00",
+   "via": [
+    "みなと新聞"
+   ],
+   "score": 0.0,
+   "areas": [],
+   "categories": [],
+   "keywords": [],
+   "first_seen": "2026-12-22T11:53+09:00"
+  },
+  {
+   "id": "28f02fab1aba48ee",
+   "title": "総合格闘技プロフェッショナル修斗公式戦山口大会「ＴОＲＡО４１」 「ＲＩＺＩＮ」で活躍する摩嶋さんセコンドで後押し",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1GVjUxRHFIZTlEU3ZQb210MjByalRPOVlGRl9nM2JXZnNDQlNxYm96YXhpa040a2wtNmYzUzVZYzRQdkNiTG5kajNkUklZQUJ2Vzc0M2czelB0TDN5dFR4b2pvOU1iNjVIZWc?oc=5",
+   "source": "みなと新聞",
+   "major": true,
+   "summary": "",
+   "published": "2026-12-22T06:00+09:00",
+   "via": [
+    "みなと新聞"
+   ],
+   "score": 0.0,
+   "areas": [],
+   "categories": [],
+   "keywords": [],
    "first_seen": "2026-12-22T11:53+09:00"
   },
   {
@@ -4148,7 +5168,7 @@
   {
    "id": "9465a9ef561c9588",
    "title": "【解説】日本で爆増中のムール貝をなぜ食べない？外来種ムラサキイガイの脅威と貝毒リスク",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9YcjZaVVl6YlVpazZpRTNIVE5DaWN4MDBncVVzd3BzakhmZVA1dEgxSUx3UjZGMkxGWGdOWjNqTnhNWDUycHk4azdXNmNhVG5KRUJvb1VrbVpvOGxGTHhHckR1Y2R4N1hPU2pwWHVaTUZYUnJCbWJqX0FR?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNbkE3QThXWWFvUzRQXzAzeEtCWmVUQm55d3NSYmN3b3Q4S2hvWDZSVER2R0NNeEo1ajFpYVNZcXNXSXpEdUFsMllIc3cxS0VVVTRiMHp0T1BJMzVta3lYSmlmOHViRG5WbmpyYW94c1JKNEdiRXdUQkViZHR1b2ZtV2xqdFZEaEJ0c3dkVFJSdnJKbHpV?oc=5",
    "source": "ライブドアニュース",
    "major": false,
    "summary": "",
@@ -4166,6 +5186,23 @@
     "貝毒"
    ],
    "first_seen": "2026-12-22T11:53+09:00"
+  },
+  {
+   "id": "f13e7ae9f1663f1a",
+   "title": "イベントカレンダー",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9kVVZXcjdIbzlqaTc1bk9OR0tHckFuYmdqRy0xbW95VnVRMnN2T2o4b0Vnb1JadTYxeHNWbUszWVMtS2lGN2o3eGNKSnJySEdaUnpoczdLbjZ6cTNPaXpNaXUzSHlwYjBzTUlNRzhra09fUEFQS212TUtRYVc?oc=5",
+   "source": "みなと新聞",
+   "major": true,
+   "summary": "",
+   "published": "2026-12-21T14:04+09:00",
+   "via": [
+    "みなと新聞"
+   ],
+   "score": 0.0,
+   "areas": [],
+   "categories": [],
+   "keywords": [],
+   "first_seen": "2026-11-17T22:31+09:00"
   },
   {
    "id": "5025337b616c3c91",
@@ -4337,33 +5374,6 @@
    "first_seen": "2026-12-22T11:53+09:00"
   },
   {
-   "id": "e505092a885fdef8",
-   "title": "大船渡は元気です！東京タワーで今年も三陸産サンマ3333匹が無料配布される",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9kVG9TVGRBZTBhR1lyX1hyZEdtZXBldWVMUFpsTjNTcF9HNWRQUDNsUFduWEt0Nk5DTWwyYUxNVTNpaldFdnV6YkZ6Z19qX3JOVXpN0gFYQVVfeXFMTUlHTTNEc1Q2RENOeDJzcUhEdHJxOHZTU19OVTNMWVYtVmVSa1I2dTU4MTc1OEZpU1NfbFk4bWdMZWRaUDFBOFNhbm5hb2xFMDlYaDE4VnlwQg?oc=5",
-   "source": "ウォーカープラス",
-   "major": false,
-   "summary": "",
-   "published": "2026-12-21T11:57+09:00",
-   "via": [
-    "キーワード:サンマ・スルメイカ",
-    "キーワード:三陸 漁業",
-    "キーワード:岩手 漁業"
-   ],
-   "score": 35.5,
-   "areas": [
-    "iwate"
-   ],
-   "categories": [
-    "migratory"
-   ],
-   "keywords": [
-    "三陸",
-    "大船渡",
-    "サンマ"
-   ],
-   "first_seen": "2026-11-17T22:31+09:00"
-  },
-  {
    "id": "f53b3e2108699ea5",
    "title": "ヒラメは海底でじっとしていない? 魚の「行動記録」最先端バイオロギング― 洋上風力と漁業の共存に求められる科学データ",
    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBpMlQxcmJLR2U1am5EdVFfZU9fZnJkUVcxc3NxTXJfTm9MbmtyTVNISUZTYVFNQk43SjhJUk1aNDJkakNvSkRMZUJnWGlBTTc0VzFlbnNNY3g4VG9QMDJMaWUyYVMyQVM3MllpTFQyZE05dmI4OVZwMm1uRk9CWU0?oc=5",
@@ -4488,6 +5498,29 @@
    "first_seen": "2026-12-24T10:58+09:00"
   },
   {
+   "id": "e49f3ba173bc7b3b",
+   "title": "資源管理、漁業者と一体で",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9jeGFxdi1DQ0JJY3NiV2NiVldUZHJPcjBUcE50WURfWkhPUTlBUlIyTnE5ai0tREtkLU8wemtsaExjMHptamo2UmQ2ZmQ5MHlXSW1hXw?oc=5",
+   "source": "公明党",
+   "major": false,
+   "summary": "",
+   "published": "2026-12-21T09:58+09:00",
+   "via": [
+    "キーワード:水産政策"
+   ],
+   "score": 15.0,
+   "areas": [],
+   "categories": [
+    "policy",
+    "environment"
+   ],
+   "keywords": [
+    "資源管理",
+    "資源"
+   ],
+   "first_seen": "2026-12-19T10:00+09:00"
+  },
+  {
    "id": "84d1abf5c398ed1c",
    "title": "FFGブルーグルーパーズ（ラグビー部）全国社会人ラグビーフットボールトーナメント大会出場決定について",
    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE53QTBOUW9GbERESlo2WFNKTVk3Rzh3dzZUWjROWV91dTdheDN3T3lsZE9xRXZuYkpsTTJHXzA5ZlNpVlphTkRvRDRBbm1MdkUybHVlcHY3UnZfZ1lLcFJ2UkVUdjJCeEdkbkJxVWU1bzk3TnJ5dWtz?oc=5",
@@ -4565,23 +5598,6 @@
    "first_seen": "2026-12-22T11:53+09:00"
   },
   {
-   "id": "75ffa68b4ee1260d",
-   "title": "巨大な光のツリー、幻想的/山口市阿東",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9HQ3ZJajZCcEJPbXZ1cC14YmlSeG1IT2lha1QzM1IwdVRSaXFhS0hrNnJZSFNobnNHb2RvSU5JT1ZqU3BGamY3UWc4WEJZN1FpcVduZ0w4QkpSTFpsQ1owY3h2OWx3NmtOcmc?oc=5",
-   "source": "みなと新聞",
-   "major": true,
-   "summary": "",
-   "published": "2026-12-21T06:00+09:00",
-   "via": [
-    "みなと新聞"
-   ],
-   "score": 0.0,
-   "areas": [],
-   "categories": [],
-   "keywords": [],
-   "first_seen": "2026-12-23T10:48+09:00"
-  },
-  {
    "id": "ea6e423ca4aa3c4d",
    "title": "西京１６位、中盤まで入賞争い/全国高校駅伝",
    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE12QUl5WmRtVkJYRGpzUUd1elJWWl9mdTBiZnB5RDlYV2pPX0F5VHY1UW5yY0JwYWlnU211dTlMZEQ1NWdxZVNicDVZMnl5YThsUFlhQklPUW9TSW43U19aZ3lKalhCMjhsRkE?oc=5",
@@ -4635,6 +5651,23 @@
     "知事"
    ],
    "first_seen": "2026-12-22T11:53+09:00"
+  },
+  {
+   "id": "75ffa68b4ee1260d",
+   "title": "巨大な光のツリー、幻想的/山口市阿東",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9HQ3ZJajZCcEJPbXZ1cC14YmlSeG1IT2lha1QzM1IwdVRSaXFhS0hrNnJZSFNobnNHb2RvSU5JT1ZqU3BGamY3UWc4WEJZN1FpcVduZ0w4QkpSTFpsQ1owY3h2OWx3NmtOcmc?oc=5",
+   "source": "みなと新聞",
+   "major": true,
+   "summary": "",
+   "published": "2026-12-21T06:00+09:00",
+   "via": [
+    "みなと新聞"
+   ],
+   "score": 0.0,
+   "areas": [],
+   "categories": [],
+   "keywords": [],
+   "first_seen": "2026-12-23T10:48+09:00"
   },
   {
    "id": "90e647d32a30f774",
@@ -5254,8 +6287,8 @@
    "first_seen": "2026-12-21T09:46+09:00"
   },
   {
-   "id": "3fc432ce1525ccd8",
-   "title": "山口県産天然トラフグ 川棚温泉で味わう/漁師、下関市の仲卸、旅館が連携 ２０２７年１月３０日～２月１０日「川棚グランドホテルお多福」で",
+   "id": "f982d728d6861a7d",
+   "title": "山口県産天然トラフグ 川棚温泉で味わう",
    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE8wWjZYSFdheTBHQUJtd3JxNHNzcnpkdzd5UURlR1pyUTBCYjNoa0o3ak9UYkxOeGs1TkFVQzhoVmFWcHhIem43b0hnYkZOT3ozWjNLOW1jNUptS2E0UjNSYmQzWlNSakZTUVE?oc=5",
    "source": "みなと新聞",
    "major": true,
@@ -5268,7 +6301,7 @@
    "areas": [],
    "categories": [],
    "keywords": [],
-   "first_seen": "2026-12-24T10:58+09:00"
+   "first_seen": "2026-12-26T10:50+09:00"
   },
   {
    "id": "28314e97d781ea5c",
@@ -5305,6 +6338,112 @@
    "first_seen": "2026-12-23T10:48+09:00"
   },
   {
+   "id": "ab937c8cc9901195",
+   "title": "川柳",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9HOEVBSFFDN1VLWi03a2FFa2k5YkF2c1owYVREOUUzNlh0RGViYlcwWHdZamRPSXA3TmFMSVQxZlVOUlJ6cXFUcmp6NzZaTHM3VUo5d3hpZWdTMGVSVXQ1Y3ZpNWg1dno3WFE?oc=5",
+   "source": "みなと新聞",
+   "major": true,
+   "summary": "",
+   "published": "2026-12-20T06:00+09:00",
+   "via": [
+    "みなと新聞"
+   ],
+   "score": 0.0,
+   "areas": [],
+   "categories": [],
+   "keywords": [],
+   "first_seen": "2026-11-17T22:31+09:00"
+  },
+  {
+   "id": "318ede5e42fcd50d",
+   "title": "俳句",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5lZTJ3M0pCdzFLdG9ud0x5OFFvZ1IySkN0Vm1Hc1E2Zi1vT1BpbHR2UDJScWgyNldEZWJfTTVFNF9HdlY0VXFxWWU0NTl5Q0U5YTJCVUp4b2F4UG1yRmsydUZUTnJTeU1Wemc?oc=5",
+   "source": "みなと新聞",
+   "major": true,
+   "summary": "",
+   "published": "2026-12-20T06:00+09:00",
+   "via": [
+    "みなと新聞"
+   ],
+   "score": 0.0,
+   "areas": [],
+   "categories": [],
+   "keywords": [],
+   "first_seen": "2026-11-17T22:31+09:00"
+  },
+  {
+   "id": "f6c8f2e529e4bc2f",
+   "title": "山口新聞俳壇/選・杉山久子",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBoRWZwdjZtaG5hLUlNdDl5WTc0NmEyNnM5YUVzdEl3ajRwcUFXVHh3TzEzUmtRT1UtenZ2Y1ZZblBpN29SeTJIYk9MRDY2c1c5dzl1eHBUV3Bvb3gtU0ZtbVRaNEFVMm15dFE?oc=5",
+   "source": "みなと新聞",
+   "major": true,
+   "summary": "",
+   "published": "2026-12-20T06:00+09:00",
+   "via": [
+    "みなと新聞"
+   ],
+   "score": 0.0,
+   "areas": [],
+   "categories": [],
+   "keywords": [],
+   "first_seen": "2026-12-20T09:07+09:00"
+  },
+  {
+   "id": "b8d21d82ae5ed1ce",
+   "title": "東京のＷＯＯＤコレクションに山口県内６者",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5pR21pWlpNMzBabUVqalZWRHhVT3hHYjhOOThEaHJWeVlZWlBLbURqVU5ONUFnV2xpTkVPekhYYVRjNW9aUzdlQjI3TVNVWWtrRnFOWTVXWEoxOWFDSVpKXzc3TWNxOWV3Unc?oc=5",
+   "source": "みなと新聞",
+   "major": true,
+   "summary": "",
+   "published": "2026-12-20T06:00+09:00",
+   "via": [
+    "みなと新聞"
+   ],
+   "score": 0.0,
+   "areas": [],
+   "categories": [],
+   "keywords": [],
+   "first_seen": "2026-12-20T09:07+09:00"
+  },
+  {
+   "id": "5b77c1fe296349b2",
+   "title": "【山口県】知事の予定/2026年12月20日",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBJcTdDRV9GS2tPekh0TEhjVW9vN3RzNG1ZTzhtNG9hVDlqUG5sYkd6RnNWbXN4dGVoX3JXM0lOeFNib1FJUXRVNWpPZjk2Q3A2N2ZGeXRmUTVBdll3LTBGYmpGbGxjaVdwV1E?oc=5",
+   "source": "みなと新聞",
+   "major": true,
+   "summary": "",
+   "published": "2026-12-20T06:00+09:00",
+   "via": [
+    "みなと新聞"
+   ],
+   "score": 7.5,
+   "areas": [],
+   "categories": [
+    "policy"
+   ],
+   "keywords": [
+    "知事"
+   ],
+   "first_seen": "2026-12-21T09:46+09:00"
+  },
+  {
+   "id": "3fc432ce1525ccd8",
+   "title": "山口県産天然トラフグ 川棚温泉で味わう/漁師、下関市の仲卸、旅館が連携 ２０２７年１月３０日～２月１０日「川棚グランドホテルお多福」で",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE8wWjZYSFdheTBHQUJtd3JxNHNzcnpkdzd5UURlR1pyUTBCYjNoa0o3ak9UYkxOeGs1TkFVQzhoVmFWcHhIem43b0hnYkZOT3ozWjNLOW1jNUptS2E0UjNSYmQzWlNSakZTUVE?oc=5",
+   "source": "みなと新聞",
+   "major": true,
+   "summary": "",
+   "published": "2026-12-20T06:00+09:00",
+   "via": [
+    "みなと新聞"
+   ],
+   "score": 0.0,
+   "areas": [],
+   "categories": [],
+   "keywords": [],
+   "first_seen": "2026-12-24T10:58+09:00"
+  },
+  {
    "id": "0ae13c69ae5bb7fd",
    "title": "室積商店会ロゲイニング大会（光市）、カンロ飴食堂のまち ひかり ｉｎ徳山駅（周南市）など",
    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAxdEdQei1OdmVrZUxhM1k3RDZQVEZPUFh1eEpUejUtWXA4bEpjOG1xY0dqMXdpdmhiVDhvR3N0TC1OT3dhWTgtTFlEZFo0OGRZZXpnU1l1N2JkZ2hkWjVkTmQ3Z05kODY3bnc?oc=5",
@@ -5339,44 +6478,6 @@
    "first_seen": "2026-12-20T09:07+09:00"
   },
   {
-   "id": "318ede5e42fcd50d",
-   "title": "俳句",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5lZTJ3M0pCdzFLdG9ud0x5OFFvZ1IySkN0Vm1Hc1E2Zi1vT1BpbHR2UDJScWgyNldEZWJfTTVFNF9HdlY0VXFxWWU0NTl5Q0U5YTJCVUp4b2F4UG1yRmsydUZUTnJTeU1Wemc?oc=5",
-   "source": "みなと新聞",
-   "major": true,
-   "summary": "",
-   "published": "2026-12-20T06:00+09:00",
-   "via": [
-    "みなと新聞"
-   ],
-   "score": 0.0,
-   "areas": [],
-   "categories": [],
-   "keywords": [],
-   "first_seen": "2026-11-17T22:31+09:00"
-  },
-  {
-   "id": "5b77c1fe296349b2",
-   "title": "【山口県】知事の予定/2026年12月20日",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBJcTdDRV9GS2tPekh0TEhjVW9vN3RzNG1ZTzhtNG9hVDlqUG5sYkd6RnNWbXN4dGVoX3JXM0lOeFNib1FJUXRVNWpPZjk2Q3A2N2ZGeXRmUTVBdll3LTBGYmpGbGxjaVdwV1E?oc=5",
-   "source": "みなと新聞",
-   "major": true,
-   "summary": "",
-   "published": "2026-12-20T06:00+09:00",
-   "via": [
-    "みなと新聞"
-   ],
-   "score": 7.5,
-   "areas": [],
-   "categories": [
-    "policy"
-   ],
-   "keywords": [
-    "知事"
-   ],
-   "first_seen": "2026-12-21T09:46+09:00"
-  },
-  {
    "id": "dc4a81fe810116ed",
    "title": "【事故】横断中はねられ６１歳男性重傷/宇部市の市道",
    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5hSEVvMGtmeXpiVzdjU1dKeGZwSjRoam51cXRlYXdmRHNGckF0S0FTZ0NNSlhyeVpxako5VjJId2FuaVhMMkljcWtSbHZLR0l5NXJKVGlIWTB2SmZROTJ5M0JiQWJVUHc4cGc?oc=5",
@@ -5396,40 +6497,6 @@
     "事故"
    ],
    "first_seen": "2026-12-21T09:46+09:00"
-  },
-  {
-   "id": "ab937c8cc9901195",
-   "title": "川柳",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9HOEVBSFFDN1VLWi03a2FFa2k5YkF2c1owYVREOUUzNlh0RGViYlcwWHdZamRPSXA3TmFMSVQxZlVOUlJ6cXFUcmp6NzZaTHM3VUo5d3hpZWdTMGVSVXQ1Y3ZpNWg1dno3WFE?oc=5",
-   "source": "みなと新聞",
-   "major": true,
-   "summary": "",
-   "published": "2026-12-20T06:00+09:00",
-   "via": [
-    "みなと新聞"
-   ],
-   "score": 0.0,
-   "areas": [],
-   "categories": [],
-   "keywords": [],
-   "first_seen": "2026-11-17T22:31+09:00"
-  },
-  {
-   "id": "b8d21d82ae5ed1ce",
-   "title": "東京のＷＯＯＤコレクションに山口県内６者",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5pR21pWlpNMzBabUVqalZWRHhVT3hHYjhOOThEaHJWeVlZWlBLbURqVU5ONUFnV2xpTkVPekhYYVRjNW9aUzdlQjI3TVNVWWtrRnFOWTVXWEoxOWFDSVpKXzc3TWNxOWV3Unc?oc=5",
-   "source": "みなと新聞",
-   "major": true,
-   "summary": "",
-   "published": "2026-12-20T06:00+09:00",
-   "via": [
-    "みなと新聞"
-   ],
-   "score": 0.0,
-   "areas": [],
-   "categories": [],
-   "keywords": [],
-   "first_seen": "2026-12-20T09:07+09:00"
   },
   {
    "id": "76de71fe92e878c5",
@@ -5464,23 +6531,6 @@
    "categories": [],
    "keywords": [],
    "first_seen": "2026-12-21T09:46+09:00"
-  },
-  {
-   "id": "f6c8f2e529e4bc2f",
-   "title": "山口新聞俳壇/選・杉山久子",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBoRWZwdjZtaG5hLUlNdDl5WTc0NmEyNnM5YUVzdEl3ajRwcUFXVHh3TzEzUmtRT1UtenZ2Y1ZZblBpN29SeTJIYk9MRDY2c1c5dzl1eHBUV3Bvb3gtU0ZtbVRaNEFVMm15dFE?oc=5",
-   "source": "みなと新聞",
-   "major": true,
-   "summary": "",
-   "published": "2026-12-20T06:00+09:00",
-   "via": [
-    "みなと新聞"
-   ],
-   "score": 0.0,
-   "areas": [],
-   "categories": [],
-   "keywords": [],
-   "first_seen": "2026-12-20T09:07+09:00"
   },
   {
    "id": "b1e1670e372d342b",
@@ -5662,7 +6712,7 @@
   },
   {
    "id": "b0f946b22d4c24ca",
-   "title": "124億ドル相当の輸出品は、「コード番号付け」という課題に直面している。水産物や畜産物は、バリューチェーン全体にわたってデジタル化する必要がある。",
+   "title": "124億ドル相当の輸出品は「コード番号付け」という課題に直面している。水産物や畜産物は、バリューチェーン全体にわたってデジタル化する必要がある。",
    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOV2JOcjlVbHNmcng3TV9nUThXMUtDRVUyN1liZXJtVXA3N2otQTBmZ1NDTDhHNVJSTVNIbHFFd2p1YU0wbEkya0VuRjZGUWUwamlQQXp0STRVTHR4aklLbllfdTdEa0gwWnVjOVJHTmpHb29ycnJBbGktWENOUGo3RVBMWVRwMmJ5cmJ1VEJrQjdOXzlZYV9Gb1JHajlUdW40NV8waFdkUlI?oc=5",
    "source": "Vietnam.vn",
    "major": false,
@@ -5680,23 +6730,6 @@
     "輸出"
    ],
    "first_seen": "2026-12-20T09:07+09:00"
-  },
-  {
-   "id": "f13e7ae9f1663f1a",
-   "title": "イベントカレンダー",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5WYnJaY3Nwc1JpZ0c5QzdtSG5DWm9ybkVuOXBuSUM0OFI2UERUQmF6Slpmb2R3UlRCX1EwY29YcEJSX1lkZGs5MWp3alcxLUhYZHRzbHU1RlV0dDR3dU9YZUNQeHM1RmhvX2R4eFhuUWQ5LUZYcDVtd2NQel8?oc=5",
-   "source": "みなと新聞",
-   "major": true,
-   "summary": "",
-   "published": "2026-12-19T22:03+09:00",
-   "via": [
-    "みなと新聞"
-   ],
-   "score": 0.0,
-   "areas": [],
-   "categories": [],
-   "keywords": [],
-   "first_seen": "2026-11-17T22:31+09:00"
   },
   {
    "id": "24098ecdfb24118a",
@@ -6005,9 +7038,9 @@
    "first_seen": "2026-12-12T07:47+09:00"
   },
   {
-   "id": "a9947dd3d98f0be7",
-   "title": "【日本蓄電池株式会社】熊本県荒尾市にて系統用蓄電施設「NC荒尾市府本字打越蓄電所」蓄電池設置開始",
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE51YldSU1V3MnBhZ3llOUZVVXNOS2dKcDNOWk5CdzJpUk5zR2JDMDR5WkJJWF91M29zQ09rXzBwelktdFg1ZlZDSTJWR3BBaVRFNDdKTUE4dnBHMFJWT0NPWkNaeG51OTVwMm1WRWZYWDdKaEdwbkpZVw?oc=5",
+   "id": "ca05f1511c7cd9a4",
+   "title": "【JAF山口】道の駅蛍街道西ノ市「22周年祭」にJAFが出展！",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9DN0IxUzl1bF9NUWxPX1drUzNJOGh4Mk5wbzlVYWhGVHRLZ3BLZ0xiY2o0RFFPRk1WUVlpajNhNVpmOWlvd3M4cTI5ZW1tYzY0alY1aHpkVi1CTGg4Z3QzMG9zQnZsZGh4bjRiWi1pNHB5N3pLUjB5RA?oc=5",
    "source": "みなと新聞",
    "major": true,
    "summary": "",
@@ -6022,9 +7055,9 @@
    "first_seen": "2026-12-22T11:53+09:00"
   },
   {
-   "id": "ca05f1511c7cd9a4",
-   "title": "【JAF山口】道の駅蛍街道西ノ市「22周年祭」にJAFが出展！",
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9DN0IxUzl1bF9NUWxPX1drUzNJOGh4Mk5wbzlVYWhGVHRLZ3BLZ0xiY2o0RFFPRk1WUVlpajNhNVpmOWlvd3M4cTI5ZW1tYzY0alY1aHpkVi1CTGg4Z3QzMG9zQnZsZGh4bjRiWi1pNHB5N3pLUjB5RA?oc=5",
+   "id": "a9947dd3d98f0be7",
+   "title": "【日本蓄電池株式会社】熊本県荒尾市にて系統用蓄電施設「NC荒尾市府本字打越蓄電所」蓄電池設置開始",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE51YldSU1V3MnBhZ3llOUZVVXNOS2dKcDNOWk5CdzJpUk5zR2JDMDR5WkJJWF91M29zQ09rXzBwelktdFg1ZlZDSTJWR3BBaVRFNDdKTUE4dnBHMFJWT0NPWkNaeG51OTVwMm1WRWZYWDdKaEdwbkpZVw?oc=5",
    "source": "みなと新聞",
    "major": true,
    "summary": "",
@@ -6465,29 +7498,6 @@
    "areas": [],
    "categories": [],
    "keywords": [],
-   "first_seen": "2026-12-19T10:00+09:00"
-  },
-  {
-   "id": "e49f3ba173bc7b3b",
-   "title": "資源管理、漁業者と一体で",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4xVlpTQXZrajl3UTgtc1h4a3ctN19Dd2JLVUowMENDcmt4Qk1JanlQQ2VRanQ5d3dTYTVCVTJIZE9CRUJTdUkwMzJZQWlyU04yUm4yLU9WOG4tYU9hWjRB?oc=5",
-   "source": "選挙ドットコム",
-   "major": false,
-   "summary": "",
-   "published": "2026-12-19T07:40+09:00",
-   "via": [
-    "キーワード:水産政策"
-   ],
-   "score": 15.0,
-   "areas": [],
-   "categories": [
-    "policy",
-    "environment"
-   ],
-   "keywords": [
-    "資源管理",
-    "資源"
-   ],
    "first_seen": "2026-12-19T10:00+09:00"
   },
   {
@@ -34772,1744 +35782,6 @@
     "ふるさと納税",
     "不漁"
    ],
-   "first_seen": "2026-11-27T07:39+09:00"
-  },
-  {
-   "id": "4f6d1754fe6ec07a",
-   "title": "専門家「ありえないくらい痩せている」 広島の養殖カキ大量死",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9NRU1JVGNOR18waXpvMkk4VjZRZTlxTGRlWjFydDd0ZjRSTk9vLUhMQmczTmlSRG9pdkRXUHUwVUk2dnNBbjlLa2VBa0o5TFpWTDBhWmxEaFpPbjVNajVFNVBqdHN2Nk1z?oc=5",
-   "source": "毎日新聞",
-   "major": false,
-   "summary": "",
-   "published": "2026-11-26T10:45+09:00",
-   "via": [
-    "キーワード:養殖（ワカメ・カキ・ホタテ・サーモン）"
-   ],
-   "score": 10.5,
-   "areas": [],
-   "categories": [
-    "aquaculture"
-   ],
-   "keywords": [
-    "養殖",
-    "カキ"
-   ],
-   "first_seen": "2026-11-27T07:39+09:00"
-  },
-  {
-   "id": "e98ad8da1c0b77e5",
-   "title": "【養殖カキ大量死】原因は生態系の変化か 温暖化でエサ生物が減少…「予想外のスピード」と専門家 【広島発】",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5mVS1vamRxZzczenVBZzY5S1llZkxOeEhsNUh4U2ZhT00tdmc4eDJKZWFsVHdac3A3bFpyVXJ1Z1ZMWmViSGUwcDEyVW1VQQ?oc=5",
-   "source": "FNNプライムオンライン",
-   "major": false,
-   "summary": "",
-   "published": "2026-11-26T10:24+09:00",
-   "via": [
-    "キーワード:養殖（ワカメ・カキ・ホタテ・サーモン）"
-   ],
-   "score": 18.0,
-   "areas": [],
-   "categories": [
-    "aquaculture",
-    "environment"
-   ],
-   "keywords": [
-    "養殖",
-    "カキ",
-    "温暖化"
-   ],
-   "first_seen": "2026-11-27T07:39+09:00"
-  },
-  {
-   "id": "9c7956f5491d1b57",
-   "title": "【山口県・山口市】日本最大級の「山口夜桜ランタンフェス2027」が2027年3月27.28日に開催決定！",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBRM0RwZmRqSTlnZ1ZVUHlsMDdCMEFmZUdla3pLZENGRURNTWYzRHJMdDhBa1hMaUlwaDFnTXVTN2Y5VjVaX1EzTWw2SjI1N2dlbmxyYUtPaUZZSHpTNlIwV1NBMzBYTVFCSmdrb2ZQUmNxQldBTmJN?oc=5",
-   "source": "みなと新聞",
-   "major": true,
-   "summary": "",
-   "published": "2026-11-26T10:20+09:00",
-   "via": [
-    "みなと新聞"
-   ],
-   "score": 0.0,
-   "areas": [],
-   "categories": [],
-   "keywords": [],
-   "first_seen": "2026-11-29T07:27+09:00"
-  },
-  {
-   "id": "7d1538867dc72b02",
-   "title": "「皆無だ。心が折れる」シロサケ記録的不漁「去年から半減」も 一方で最新研究で世界初となる完全養殖の成功も 養殖シロサケは「めちゃくちゃおいしい！」と研究者",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE41ZlV3cF8wczRNLTI0TVhDeUdRLVQtTDU1cW55T1NQLU14STYtZWl6Y04wMHVjek1oUGxOekN6cjljUDlRWENHLUtveG40bnRGZms3TmI3SmhkZGFlNThkQ1hleEstTW9tb0lRdERB?oc=5",
-   "source": "au Webポータル",
-   "major": false,
-   "summary": "",
-   "published": "2026-11-26T10:03+09:00",
-   "via": [
-    "キーワード:岩手 漁業",
-    "キーワード:秋サケ"
-   ],
-   "score": 28.5,
-   "areas": [],
-   "categories": [
-    "salmon",
-    "aquaculture",
-    "environment"
-   ],
-   "keywords": [
-    "サケ",
-    "養殖",
-    "不漁"
-   ],
-   "first_seen": "2026-11-26T07:39+09:00"
-  },
-  {
-   "id": "2f4c11a6878ed1e5",
-   "title": "「皆無だ。心が折れる」シロサケ記録的不漁「去年から半減」も 一方で最新研究で世界初となる完全養殖の成功も 養殖シロサケは「めちゃくちゃおいしい!」と研究者（FNNプライムオンライン）",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB3S2ZQZGRqVFBXZ1dSZlZLOVU5N1JaMlBrN3lCMU1fQkY0VUxDbjhIdVJvNy1jZWJsekQwR3M3YzdES3B4b3pmR0E1enZRclUtcDc0cXBxUWpCRXJzUFBMdmh6LXZod0tWNFZ6eXdTYnNsdHVrTkppeVVUR0VJaGs?oc=5",
-   "source": "Yahoo!ニュース",
-   "major": true,
-   "summary": "",
-   "published": "2026-11-26T10:01+09:00",
-   "via": [
-    "Yahoo!ニュース",
-    "Yahoo!ニュース（水産全般）",
-    "キーワード:岩手 漁業"
-   ],
-   "score": 28.5,
-   "areas": [],
-   "categories": [
-    "salmon",
-    "aquaculture",
-    "environment"
-   ],
-   "keywords": [
-    "サケ",
-    "養殖",
-    "不漁"
-   ],
-   "first_seen": "2026-11-27T07:39+09:00"
-  },
-  {
-   "id": "01ac6e6cfd53656d",
-   "title": "山口県内の交通事故発生状況/2026年11月25日",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9pc0JUQm5KcWtVT28tSnlxWjVVMW54YXVaYnNWb0VCRDJMWXF1MGRsZVYtMVpSMUg5X3NSNXRVS015MmRLNUJJNTE3U0dzSWlVUEJzWS00NWZvYTlNYUpiM21kbGh6OVZKWVE?oc=5",
-   "source": "みなと新聞",
-   "major": true,
-   "summary": "",
-   "published": "2026-11-26T10:00+09:00",
-   "via": [
-    "みなと新聞"
-   ],
-   "score": 10.5,
-   "areas": [],
-   "categories": [
-    "safety"
-   ],
-   "keywords": [
-    "事故"
-   ],
-   "first_seen": "2026-11-27T07:39+09:00"
-  },
-  {
-   "id": "0214ddb42d4307bc",
-   "title": "養殖カキ大量死 有識者会議 温暖化でエサ減少が原因か 広島 最新の社会ニュース【随時更新】",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5fcktfVEtBLS1LRmZ4a096c0g3NUFabXhqQ0tyNjJxeko1alRNa1ppY3c4dnJ6d0drNFlOdWdXVU1DZkM4QlJIa2oxWEpSc243U0VOSC1sZDJWbXc?oc=5",
-   "source": "ABEMA",
-   "major": false,
-   "summary": "",
-   "published": "2026-11-26T09:01+09:00",
-   "via": [
-    "キーワード:養殖（ワカメ・カキ・ホタテ・サーモン）"
-   ],
-   "score": 18.0,
-   "areas": [],
-   "categories": [
-    "aquaculture",
-    "environment"
-   ],
-   "keywords": [
-    "養殖",
-    "カキ",
-    "温暖化"
-   ],
-   "first_seen": "2026-11-29T07:27+09:00"
-  },
-  {
-   "id": "7909d9ddc925ede4",
-   "title": "ソフトバンクがサイバー防御完全自動化/年度内にもＡＩに一任",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9EMm1zR3NSc1l3emk1bzRIajVPQWtua0ZjZkIyd0tmVTc1Rm4wekdSNzUwaVNGMUJxdE5CMVk3YVZ1WmJMU0NKcnRZTG5kMzVwd290V3hYODkzZFZacU5tOC1SRU1vMHRiRVE?oc=5",
-   "source": "みなと新聞",
-   "major": true,
-   "summary": "",
-   "published": "2026-11-26T06:00+09:00",
-   "via": [
-    "みなと新聞"
-   ],
-   "score": 0.0,
-   "areas": [],
-   "categories": [],
-   "keywords": [],
-   "first_seen": "2026-11-27T07:39+09:00"
-  },
-  {
-   "id": "9768619e4f9f80be",
-   "title": "子ども食堂１万３０００カ所超/過去最多も物価高影響で休廃止相次ぐ",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE91bEF6OXBqVG9Sa0hvQ2hfTUJKay1IVXhQd2hoQ0FWZ0Vobl8wMUZSVUNfNEdtcmVnMDRQbURKamw0OFpzbUhWNkdTdGFteElTWW1aNEFsM1A0cXVySWZBNUpDdUFLSHU4QkE?oc=5",
-   "source": "みなと新聞",
-   "major": true,
-   "summary": "",
-   "published": "2026-11-26T06:00+09:00",
-   "via": [
-    "みなと新聞"
-   ],
-   "score": 0.0,
-   "areas": [],
-   "categories": [],
-   "keywords": [],
-   "first_seen": "2026-11-27T07:39+09:00"
-  },
-  {
-   "id": "d1e82e14decd967e",
-   "title": "楽天残高１６８万件流出/証券口座、犯罪悪用の恐れ",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5RTVFxaTdVeGxxOVlNVmlTRDdVdGpULU55RS04YndSSG9ITFd3QTR6bmZrdHRQTVBrc05VMlVIUHg1SEdWSVhUQmYyUnVoVVI1cnNSeWFkN1JhcVc3SVNuOFFjOGtsRm1xN0E?oc=5",
-   "source": "みなと新聞",
-   "major": true,
-   "summary": "",
-   "published": "2026-11-26T06:00+09:00",
-   "via": [
-    "みなと新聞"
-   ],
-   "score": 0.0,
-   "areas": [],
-   "categories": [],
-   "keywords": [],
-   "first_seen": "2026-12-02T08:27+09:00"
-  },
-  {
-   "id": "8bf7016c1eb5cfe8",
-   "title": "レノファ山口、福島に逆転負け６位後退",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9FX3gycHFodnlFUjRORHBSQ24wbl9nWVBnZGM1cXM2eXd6T3EzMWI0ZXdXcUdwUi1Gd1VYYTNoRVFOcFRzZU5neU0tWC0wUzhZZGp2amtnRzhQQUlaMlp4SVJ6QU1oMHRHdHc?oc=5",
-   "source": "みなと新聞",
-   "major": true,
-   "summary": "",
-   "published": "2026-11-26T06:00+09:00",
-   "via": [
-    "みなと新聞"
-   ],
-   "score": 4.5,
-   "areas": [
-    "tohoku"
-   ],
-   "categories": [],
-   "keywords": [
-    "福島"
-   ],
-   "first_seen": "2026-11-27T07:39+09:00"
-  },
-  {
-   "id": "6e73ff9ef2da2e68",
-   "title": "ＹＣＡＭシネマ/2026年11月26日～12月2日",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBGUVF2Z0VNVlpJeFN5VWtycFF4QXpVU3pvNmNoTG9vTFFYcjVoQTZhNjJDRGxtcHhVMHVSQWRONExFSXNJam5NMU50cUdJRzlmVjlTWkJfTEQ0QktydENJdk1oV0MtVU9UNFE?oc=5",
-   "source": "みなと新聞",
-   "major": true,
-   "summary": "",
-   "published": "2026-11-26T06:00+09:00",
-   "via": [
-    "みなと新聞"
-   ],
-   "score": 0.0,
-   "areas": [],
-   "categories": [],
-   "keywords": [],
-   "first_seen": "2026-11-27T07:39+09:00"
-  },
-  {
-   "id": "af6a87afff75e48b",
-   "title": "秋吉台山焼き ２０２７年の火入れ見送り/死亡事故受け美祢市対策協議会 「安全対策の構築に時間」",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1GSHBnN2Uta3lFY1g2cXN5TzNSTzhSSUs5ZXVjdEJmd3N1cjdNT2dtdkYyMkJqQ0sxU2xPVnBMdmhNU1MzaldINmUxLW1IVVcwM190ZFoybnF6d1NQSzl1aXFPeUJocUVjYlE?oc=5",
-   "source": "みなと新聞",
-   "major": true,
-   "summary": "",
-   "published": "2026-11-26T06:00+09:00",
-   "via": [
-    "みなと新聞"
-   ],
-   "score": 10.5,
-   "areas": [],
-   "categories": [
-    "safety"
-   ],
-   "keywords": [
-    "事故"
-   ],
-   "first_seen": "2026-11-27T07:39+09:00"
-  },
-  {
-   "id": "cd6aa87bd540194b",
-   "title": "「いいふくの日」特別御朱印/１１月２９日、下関市の亀山八幡宮 食と雑貨マルシェも",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBUT3QzSjRZN1hJZmdrMXc1TkhmcU1DSE5IRFducHJpN3dFc1pfLWRyczhGVzFFcDF3ZkJxbDk4T05FUXhUcW1LWEZOR3d6WDVXRjVUdjBLTWh6dVhXNE14cElSb01Yc0dXWGc?oc=5",
-   "source": "みなと新聞",
-   "major": true,
-   "summary": "",
-   "published": "2026-11-26T06:00+09:00",
-   "via": [
-    "みなと新聞"
-   ],
-   "score": 0.0,
-   "areas": [],
-   "categories": [],
-   "keywords": [],
-   "first_seen": "2026-11-27T07:39+09:00"
-  },
-  {
-   "id": "85adb63e244953bd",
-   "title": "岩国錦川クラブが初代王者/宇部市主会場に南日本古希軟式野球",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB0a291aktSTzZ6bURINkhnWFVEeFNMa3lkeWJmNnpzR2VEOFZZd2JLZ09rMXBzTFVQMmlROWlLdlozS2VPQXZrZ0NyelNnSVZmUmtxMHpFeTN3LXd0R0xJNTE2VGZLYWdhWnc?oc=5",
-   "source": "みなと新聞",
-   "major": true,
-   "summary": "",
-   "published": "2026-11-26T06:00+09:00",
-   "via": [
-    "みなと新聞"
-   ],
-   "score": 0.0,
-   "areas": [],
-   "categories": [],
-   "keywords": [],
-   "first_seen": "2026-11-27T07:39+09:00"
-  },
-  {
-   "id": "f9f9b79b58da470c",
-   "title": "【訃報】岸村敬士さん/元周南市議",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4yaEw2cTkyQ2pBVVN6UVNYanVaaFU2dEZWZ09XRFFKTXhkd2JaT2NKZlYzYmdwMnJlYzNwOUNSVFNvZXpPVmYxVXAzZnZWVkVCYjQxZ3lJcG5nWW5ZRWxUQkxjOXRYU1dFS1E?oc=5",
-   "source": "みなと新聞",
-   "major": true,
-   "summary": "",
-   "published": "2026-11-26T06:00+09:00",
-   "via": [
-    "みなと新聞"
-   ],
-   "score": 0.0,
-   "areas": [],
-   "categories": [],
-   "keywords": [],
-   "first_seen": "2026-11-27T07:39+09:00"
-  },
-  {
-   "id": "af6b8fd1313bcda0",
-   "title": "５０年後に残したい瀬戸内海の風景/「新・せとうち風景３０選」に山口県内から２カ所",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9lcV9vSzEzY3lDUmQxMW5OLXRHeUJMTXd6dUtuSGpiVDVHM2VrVkVoNmtZT0dqcVltYnh0SV9HcVdCOXp4NVdVcF9lY1Q5ZUR0QmhORGpzZVNiaTFxZGQwSGZHalFONGREbXc?oc=5",
-   "source": "みなと新聞",
-   "major": true,
-   "summary": "",
-   "published": "2026-11-26T06:00+09:00",
-   "via": [
-    "みなと新聞"
-   ],
-   "score": 0.0,
-   "areas": [],
-   "categories": [],
-   "keywords": [],
-   "first_seen": "2026-11-27T07:39+09:00"
-  },
-  {
-   "id": "7621fe7452f6ef2e",
-   "title": "周南市徳山動物園で「すみっコぐらし」スタンプラリー/１２月２日から",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBxQlZMWjg4aE9DNXRYVWQzZ2tNYVNUeUlicU40ZmpXRkJnWjczSEttZURCX1lNWnZNa19ESzIwM0FjTFEyQmFoaE55MHZHOVA0WndBXzQzUDhvbGdGMGwyc1RhemJqU3ZuSkE?oc=5",
-   "source": "みなと新聞",
-   "major": true,
-   "summary": "",
-   "published": "2026-11-26T06:00+09:00",
-   "via": [
-    "みなと新聞"
-   ],
-   "score": 0.0,
-   "areas": [],
-   "categories": [],
-   "keywords": [],
-   "first_seen": "2026-11-26T07:39+09:00"
-  },
-  {
-   "id": "69fefdd817165985",
-   "title": "【山口県】首長の予定/2026年11月26日",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9XMDdtcUlOZWFjTmlzNm92eEJRRnZNZm91d2FDdmFkNEZrVHkxRUszMnUtX2JDVkRPYkg1ZzJkWC0yczlqQU5UdG4wWjM0SERHdWMzbVlPY1ZzZ2k4MHBiSlFEcGhfUGU5M0E?oc=5",
-   "source": "みなと新聞",
-   "major": true,
-   "summary": "",
-   "published": "2026-11-26T06:00+09:00",
-   "via": [
-    "みなと新聞"
-   ],
-   "score": 0.0,
-   "areas": [],
-   "categories": [],
-   "keywords": [],
-   "first_seen": "2026-11-27T07:39+09:00"
-  },
-  {
-   "id": "22ffa4b34d30fffe",
-   "title": "一杯のコーヒー/東流西流 池田繁治さん",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9IT0psczR0enVBdE5aZFN0RTM5c1Fucmg0b3JGNnlUbGVJOUsyZV9LYXZ4YTVDdThIRFlUNGRsaktBaFBQSEZySFNZSzVzQlhqdkZQdlhnbF9BVVhuR3J4aHhwcFNDNGVzTUE?oc=5",
-   "source": "みなと新聞",
-   "major": true,
-   "summary": "",
-   "published": "2026-11-26T06:00+09:00",
-   "via": [
-    "みなと新聞"
-   ],
-   "score": 0.0,
-   "areas": [],
-   "categories": [],
-   "keywords": [],
-   "first_seen": "2026-11-26T07:39+09:00"
-  },
-  {
-   "id": "e99aff17b851b5d4",
-   "title": "稟議通らぬ銀行員/東流西流 森脇暉さん",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9aYkNGX2dOVWtFelJQdzlDU0tMVHpPU0NLSC0zM2MwWVlBMFhTbi01amhzcWtkMnFnVWVSRko4T3U3ZEJYTnFxbTJBbnVxNDhaU3ZtWkVNam9NdTBEY09vbXhVblJHbmNpb0E?oc=5",
-   "source": "みなと新聞",
-   "major": true,
-   "summary": "",
-   "published": "2026-11-26T06:00+09:00",
-   "via": [
-    "みなと新聞"
-   ],
-   "score": 0.0,
-   "areas": [],
-   "categories": [],
-   "keywords": [],
-   "first_seen": "2026-11-26T07:39+09:00"
-  },
-  {
-   "id": "c60476f7b9187ab3",
-   "title": "浜谷さん（宇部市立厚南中２年）最優秀賞受賞/全国中学生人権作文コン山口県大会",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1vbl80WXR3andLdDFNLVdwQ2RmNmZBdmZhYWU4V04xTWJ2Znp0eUJVQ1Y4Z25yRGkyYUNrZG56azBNX0I4VjBtU2lNeXhUSEZsOXNVbWlUcjFHRVFZS1FmakFqVzBvVTRUc1E?oc=5",
-   "source": "みなと新聞",
-   "major": true,
-   "summary": "",
-   "published": "2026-11-26T06:00+09:00",
-   "via": [
-    "みなと新聞"
-   ],
-   "score": 0.0,
-   "areas": [],
-   "categories": [],
-   "keywords": [],
-   "first_seen": "2026-11-27T07:39+09:00"
-  },
-  {
-   "id": "055d5e016ce084c0",
-   "title": "成田屋の「連獅子」の余韻/四季風（岩）",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE90T0VQR1lPNEpzdmJzTlBONkZnM2c0QkttSloxZnE3eTZkNnFDQXF5X1hjZ3puNV84OEtPdzhXQ1U5YU9WcE1PMEFGdmpkd2JibVc3cU95ajIya0xfTUQwWXVPZUg3Q0dtdnc?oc=5",
-   "source": "みなと新聞",
-   "major": true,
-   "summary": "",
-   "published": "2026-11-26T06:00+09:00",
-   "via": [
-    "みなと新聞"
-   ],
-   "score": 0.0,
-   "areas": [],
-   "categories": [],
-   "keywords": [],
-   "first_seen": "2026-11-26T07:39+09:00"
-  },
-  {
-   "id": "b29e4b2e1e38dd12",
-   "title": "防府市議会議長に藤村氏、副議長に上田氏",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE15LUFkVDQ1T2tvYmFGUGt5WkFweFFVR2NYOS1pVi11Xzh6Y1dUaFU4M0RvaG5KZ3I0dzNsb1BvcDJiZEZyd2Q2ZWluNkpJS0N5OXlfZUxXNEc2ZlFPV0tDMTgtaFhsQnNkQVE?oc=5",
-   "source": "みなと新聞",
-   "major": true,
-   "summary": "",
-   "published": "2026-11-26T06:00+09:00",
-   "via": [
-    "みなと新聞"
-   ],
-   "score": 0.0,
-   "areas": [],
-   "categories": [],
-   "keywords": [],
-   "first_seen": "2026-11-27T07:39+09:00"
-  },
-  {
-   "id": "1eba7a1ac4e052a7",
-   "title": "防府市議会が開会 １２月１６日まで",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBEQmM2cWczUm1TSjlDb3NJdERjM01uSEYtZjdDUUNKR216bkZVclI1ckJ5VDBzeWtITnE0bWFBcXlUY1daUzFOakdjUlItTmVqc0dWS1EwS1JjZndmU1BWT01KaHNveTJES2c?oc=5",
-   "source": "みなと新聞",
-   "major": true,
-   "summary": "",
-   "published": "2026-11-26T06:00+09:00",
-   "via": [
-    "みなと新聞"
-   ],
-   "score": 0.0,
-   "areas": [],
-   "categories": [],
-   "keywords": [],
-   "first_seen": "2026-11-27T07:39+09:00"
-  },
-  {
-   "id": "7031b00d3577d0f5",
-   "title": "薬物防止若者に焦点/山口市で国際フォーラム開幕",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9Pcmo4Sm12cXFSd1NUbnhPaWZ6YW5GSVd1UEVmVEpKOWFFc2dacFpndjZGU2IyVjRvVm5vUDcxWjVuVEdxVDZuM295VGhlbTQzUzVGM2hadHhKOXE3R3NkcTdLU19NRHNKQnc?oc=5",
-   "source": "みなと新聞",
-   "major": true,
-   "summary": "",
-   "published": "2026-11-26T06:00+09:00",
-   "via": [
-    "みなと新聞"
-   ],
-   "score": 0.0,
-   "areas": [],
-   "categories": [],
-   "keywords": [],
-   "first_seen": "2026-11-27T07:39+09:00"
-  },
-  {
-   "id": "4a83cd9ea98ec19e",
-   "title": "高川学園の初戦はノースアジア大明桜（秋田）/全日本高校女子サッカー",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBPUGdzZEZZeUptaDAwSjlrdm52eVpadkhMVzJiRVNjZVp2Qzg1NXQ4QmRSX1Vyc0VIUXd2azJhZVJYRHo5TTU0OUdna0ZKNmVya0dFTGhaWnd2Q2d3NXNKbXdITXpHaFdNRVE?oc=5",
-   "source": "みなと新聞",
-   "major": true,
-   "summary": "",
-   "published": "2026-11-26T06:00+09:00",
-   "via": [
-    "みなと新聞"
-   ],
-   "score": 0.0,
-   "areas": [],
-   "categories": [],
-   "keywords": [],
-   "first_seen": "2026-11-27T07:39+09:00"
-  },
-  {
-   "id": "1f5b225604e3eb4f",
-   "title": "【山口県】知事の予定 2026年11月26日",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE91NkU5MGs0dmRoYXpCT0tHYUktZkZmaV81d2hMSmxZRVBxRDl0U3VNMUJOUVExZGFHMzVuZTMwN2JSY19ySWZONmRQUzhPbTFPUU94bkxDTTBuRTVJb2xlR1BLOExhaG5scFE?oc=5",
-   "source": "みなと新聞",
-   "major": true,
-   "summary": "",
-   "published": "2026-11-26T06:00+09:00",
-   "via": [
-    "みなと新聞"
-   ],
-   "score": 7.5,
-   "areas": [],
-   "categories": [
-    "policy"
-   ],
-   "keywords": [
-    "知事"
-   ],
-   "first_seen": "2026-11-27T07:39+09:00"
-  },
-  {
-   "id": "ed27385ada54c6b1",
-   "title": "【事件】窃盗など疑いで３人目の男逮捕/山口署、匿流か",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9iMERoLUwyS1NVT2RzTmttbi05LVoxclAwdVpmZ1RHTlFsVDA2QUQybWpvOGd0S3F5YWFYNUZYQ1R2bVlJZmtzNGZRZGpBaWU3cUR2ZWgtSkhGMVFyaHNLM3lpdTlrSXBoNFE?oc=5",
-   "source": "みなと新聞",
-   "major": true,
-   "summary": "",
-   "published": "2026-11-26T06:00+09:00",
-   "via": [
-    "みなと新聞"
-   ],
-   "score": 10.5,
-   "areas": [],
-   "categories": [
-    "safety"
-   ],
-   "keywords": [
-    "逮捕"
-   ],
-   "first_seen": "2026-11-27T07:39+09:00"
-  },
-  {
-   "id": "86f4b63d6631fd6e",
-   "title": "山口県内インフル１医療機関当たり１１・２０人に増/１６～２２日、長門１８・００人",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE81TkZhMXZxZ2RlVS1SbkdGeGQwM2s2di1FMkpnN2M0dkJ4MmRPa0NQdDI1WGZFRnQtbHpqaFFTR1lmY1RiWHlsYjlQbElfNTV4Z1B0UXIxTHJOUnIya1BjZHM3UXoxbXdqUEE?oc=5",
-   "source": "みなと新聞",
-   "major": true,
-   "summary": "",
-   "published": "2026-11-26T06:00+09:00",
-   "via": [
-    "みなと新聞"
-   ],
-   "score": 0.0,
-   "areas": [],
-   "categories": [],
-   "keywords": [],
-   "first_seen": "2026-11-27T07:39+09:00"
-  },
-  {
-   "id": "2bf3c10f48f1280a",
-   "title": "防府市議会、正副委員長を互選",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBuOVlnekdIZ0xfQnlLUjlweHl0b0VUaWw4enY0QzNVQ3dwQlJoZlNUUmtiV0EweHk1bUFKNExpcm5jT25oTkVPUjNueDE4X1YtTFhVNVFrNFVJVk5oekQyWVpTYUs3UHZfR1E?oc=5",
-   "source": "みなと新聞",
-   "major": true,
-   "summary": "",
-   "published": "2026-11-26T06:00+09:00",
-   "via": [
-    "みなと新聞"
-   ],
-   "score": 0.0,
-   "areas": [],
-   "categories": [],
-   "keywords": [],
-   "first_seen": "2026-11-27T07:39+09:00"
-  },
-  {
-   "id": "b0f439eae780a3c0",
-   "title": "山口県内から２人受賞/栄養関係功労者厚生労働大臣表彰",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE05ZVJYS3ltbzN6TVAyLTFuXy12QmREejlNSDBYQlFnRUpPOGE5T1hBeDZHRE9nbG1TYk42SWFVbHlCVDFFZkJEVHB0bWNmWFl0cFhoZnRTSlhCSjFqSXhpTnAtVEYtOEhKZXc?oc=5",
-   "source": "みなと新聞",
-   "major": true,
-   "summary": "",
-   "published": "2026-11-26T06:00+09:00",
-   "via": [
-    "みなと新聞"
-   ],
-   "score": 0.0,
-   "areas": [],
-   "categories": [],
-   "keywords": [],
-   "first_seen": "2026-11-27T07:39+09:00"
-  },
-  {
-   "id": "a6928a3564e7ef83",
-   "title": "養殖カキ大量死 有識者会議 温暖化でエサ減少が原因か 広島",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5xU0lrNXBXaEc5b0ZUT2pUeWJKcW1aampoeHVSZUpyZkVmcTdHRE1hdzdlZVM5cGpVWjVUU1E2Ykd5UjJQY0tVMDlxVnJGazd5M1J3QXFiS3l0TDVGZzItMkVUNHdNQXJ4UGw1dWFuYTA3Zw?oc=5",
-   "source": "テレ朝NEWS",
-   "major": false,
-   "summary": "",
-   "published": "2026-11-26T05:53+09:00",
-   "via": [
-    "キーワード:養殖（ワカメ・カキ・ホタテ・サーモン）"
-   ],
-   "score": 18.0,
-   "areas": [],
-   "categories": [
-    "aquaculture",
-    "environment"
-   ],
-   "keywords": [
-    "養殖",
-    "カキ",
-    "温暖化"
-   ],
-   "first_seen": "2026-11-27T07:39+09:00"
-  },
-  {
-   "id": "4c5e78df0bd4b9e8",
-   "title": "宮城県と九州農水産物直販が包括連携協定 サツマイモなど輸出拡大へ",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5FRl90TXdETEtxVTRXSXJEUnA1SFNQWlUtLWpZR1habFI2ZHN6NTBYYnE0cjhLbWdTY1hqemY5cTkzcG5ENjR5SFNuR3l4dmxEaW5nQ3l5WkdhOUU?oc=5",
-   "source": "日本農業新聞",
-   "major": false,
-   "summary": "",
-   "published": "2026-11-26T05:05+09:00",
-   "via": [
-    "キーワード:処理水・輸出"
-   ],
-   "score": 12.0,
-   "areas": [
-    "tohoku"
-   ],
-   "categories": [
-    "market"
-   ],
-   "keywords": [
-    "宮城",
-    "輸出"
-   ],
-   "first_seen": "2026-11-26T07:39+09:00"
-  },
-  {
-   "id": "f3db940ef573cb5f",
-   "title": "最大産地・広島のカキ、2年連続大量死 夏場の高水温やエサ不足",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1vemk5NUNJVnU5Nmc1YVVHb1ItdURxUTZwWmhuT3pZUUdWUDhhS1FQQkt5SFhzSGozY1hzU1RhUGI5cEVtYVlpSWpYWnZHTFg0akNyTW9Fc216dzd2WEc0MF95ZkVtUW45VFF6Yg?oc=5",
-   "source": "日本経済新聞",
-   "major": false,
-   "summary": "",
-   "published": "2026-11-26T05:00+09:00",
-   "via": [
-    "キーワード:養殖（ワカメ・カキ・ホタテ・サーモン）"
-   ],
-   "score": 16.5,
-   "areas": [],
-   "categories": [
-    "aquaculture",
-    "environment"
-   ],
-   "keywords": [
-    "カキ",
-    "高水温"
-   ],
-   "first_seen": "2026-12-02T08:27+09:00"
-  },
-  {
-   "id": "3adf671f1d0cd46d",
-   "title": "宮城・南三陸でワカメ養殖体験 山形・庄内町の子どもら",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5JYlI2b1BCMlZvNFdpc1lDY3VvV2dhWTJfMm9qRG9ndnBuVTg0dXZpVDRFYng2dkR1NzJOdm5KS1RsZFhvdmpSQXZiVHJFbFEwb3NNM2NVVkFONjg?oc=5",
-   "source": "河北新報",
-   "major": false,
-   "summary": "",
-   "published": "2026-11-26T05:00+09:00",
-   "via": [
-    "キーワード:三陸 漁業",
-    "キーワード:養殖（ワカメ・カキ・ホタテ・サーモン）"
-   ],
-   "score": 40.0,
-   "areas": [
-    "iwate",
-    "tohoku"
-   ],
-   "categories": [
-    "aquaculture"
-   ],
-   "keywords": [
-    "三陸",
-    "宮城",
-    "養殖",
-    "ワカメ"
-   ],
-   "first_seen": "2026-11-26T07:39+09:00"
-  },
-  {
-   "id": "acf6c065e8a9fa47",
-   "title": "（料理メモ）サケの押しずし",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE43a295QU1tM3dhbktJcVhqRGhEWENLa0NnMUFXRzFpT3JfNGlrN29zaC04ZDlSR0diYTMzelREZEdlQW1mZ012amFsWE53bjBXc0w0V3dDVDU3NEVxUlNSM3JpcXB0NVhrVkV5RTJn?oc=5",
-   "source": "朝日新聞",
-   "major": true,
-   "summary": "",
-   "published": "2026-11-26T05:00+09:00",
-   "via": [
-    "朝日新聞（水産全般）"
-   ],
-   "score": 12.0,
-   "areas": [],
-   "categories": [
-    "salmon"
-   ],
-   "keywords": [
-    "サケ"
-   ],
-   "first_seen": "2026-11-29T07:27+09:00"
-  },
-  {
-   "id": "fa9e4c7c43c504da",
-   "title": "実証実験が行われているカキの養殖…生育は順調 ブランド化も視野に来年春ごろの出荷を目指す 秋田・男鹿市",
-   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9HMVV4RmpWUkVHYWEzcTJRclZwdXRYMHN0SGRDWGxtZjQzTm5oXzd5dXM3bGJQM0FHalZxcm1abExSQ2F0RUJRZHZUMA?oc=5",
-   "source": "TVer",
-   "major": false,
-   "summary": "",
-   "published": "2026-11-26T04:29+09:00",
-   "via": [
-    "キーワード:養殖（ワカメ・カキ・ホタテ・サーモン）"
-   ],
-   "score": 10.5,
-   "areas": [],
-   "categories": [
-    "aquaculture"
-   ],
-   "keywords": [
-    "養殖",
-    "カキ"
-   ],
-   "first_seen": "2026-11-26T07:39+09:00"
-  },
-  {
-   "id": "e159118e9c3c21a7",
-   "title": "大西洋メバチ漁獲枠13％拡大、資源管理で親魚増",
-   "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5oMVdkV1l5ZVhHYVB6eVpYZ1hTYUNubXAxUElsR1Z0M2tqdHZsanZrU2lUQWxQVlBCc0wyeWdpazh2d3ZtU0E?oc=5",
-   "source": "NNAアジア",
-   "major": false,
-   "summary": "",
-   "published": "2026-11-26T00:00+09:00",
-   "via": [
-    "キーワード:水産政策"
-   ],
-   "score": 15.0,
-   "areas": [],
-   "categories": [
-    "policy",
-    "environment"
-   ],
-   "keywords": [
-    "資源管理",
-    "資源"
-   ],
-   "first_seen": "2026-11-26T07:39+09:00"
-  },
-  {
-   "id": "f350216e9e699dd0",
-   "title": "ウナギの稚魚、今期は不漁か＝価格も低迷",
-   "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9xSGxhMzlhS0dtQm8wZUYxa0N4VV9KV3U5SWxhRkpBUVN5U1J0MmlYYy1RRGpjQkc1UFNSVF9aczVHVW1zbmc?oc=5",
-   "source": "NNAアジア",
-   "major": false,
-   "summary": "",
-   "published": "2026-11-26T00:00+09:00",
-   "via": [
-    "キーワード:サンマ・スルメイカ"
-   ],
-   "score": 27.0,
-   "areas": [],
-   "categories": [
-    "salmon",
-    "market",
-    "environment"
-   ],
-   "keywords": [
-    "稚魚",
-    "価格",
-    "不漁"
-   ],
-   "first_seen": "2026-11-26T07:39+09:00"
-  },
-  {
-   "id": "5112dd2c72e271ed",
-   "title": "元・農林水産省 輸出・国際局長の杉中淳氏がSTANDAGEの顧問に就任",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5xb1VVT1V3dFpsb0RvaFZ0VW13cGRac1pvRnRfM1pyZU14TlFVZ0xuNC1TZUtmd1hzeGJuSktmdm1wXzFKekgtZVBGalBUT3VacllvVGd3dFk1TE84UU1YLXhTRVMzY25pUUFyU3cyQjF0Zw?oc=5",
-   "source": "Infoseek",
-   "major": false,
-   "summary": "",
-   "published": "2026-11-25T23:10+09:00",
-   "via": [
-    "キーワード:処理水・輸出"
-   ],
-   "score": 15.0,
-   "areas": [],
-   "categories": [
-    "market",
-    "policy"
-   ],
-   "keywords": [
-    "輸出",
-    "農林水産省"
-   ],
-   "first_seen": "2026-11-27T07:39+09:00"
-  },
-  {
-   "id": "9c1d46fb62a1f277",
-   "title": "ホタテ貝殻配合のごみ袋 配布へ 貝殻残さの有効活用にも／むつ市（ABA青森朝日放送）",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5VbmxqeVJQSDVFcUl3M2JMSTBiVVVjbnI5NTNlMGJKemprSG1JeW5VUEdMUmZQMktyWWNTOG82UGUzS00yeW1aejFjeXA3Ynd0cnFMNjdsUTgzRTRqZlBuVzlZbllKX3AxX2h0NVdTNHVFNEkzTnNCY2pIQWpaT28?oc=5",
-   "source": "Yahoo!ニュース",
-   "major": true,
-   "summary": "",
-   "published": "2026-11-25T21:10+09:00",
-   "via": [
-    "Yahoo!ニュース（水産全般）"
-   ],
-   "score": 13.5,
-   "areas": [
-    "tohoku"
-   ],
-   "categories": [
-    "aquaculture"
-   ],
-   "keywords": [
-    "青森",
-    "ホタテ"
-   ],
-   "first_seen": "2026-11-28T07:42+09:00"
-  },
-  {
-   "id": "74d55cd76f1259a6",
-   "title": "「黒いダイヤ」に群がる暴力団と密漁シンジケート 死亡事故から発覚したナマコ密漁の闇と執念の捜査に密着 北海道",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0yXzBFc2JhVXZGWExUOFpWSDhHR0ZWdldvQWlWMjl3QWUyOE91RTgzeWlBOFdpVmhBNm5xV29CMXItbzZ0dWZfRjh4dF9aZTRXOV93WXJSSG1iajFBQ2w0?oc=5",
-   "source": "TBS NEWS DIG",
-   "major": false,
-   "summary": "",
-   "published": "2026-11-25T21:05+09:00",
-   "via": [
-    "キーワード:アワビ・ウニ・密漁"
-   ],
-   "score": 21.0,
-   "areas": [],
-   "categories": [
-    "isone",
-    "safety"
-   ],
-   "keywords": [
-    "ナマコ",
-    "密漁",
-    "事故"
-   ],
-   "first_seen": "2026-11-28T07:42+09:00"
-  },
-  {
-   "id": "d053fad98f5b45d6",
-   "title": "【速報】レノファ山口 福島に逆転負け/Ｊ３ １－２で",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBYRklFczVYdGtBRU5ncF9LS2hPb1k3Y21MVHVBblVJQnZsVTdpbmNELUZKSXducWREVjZDa25PcmJYRVktV3FWaEZMOUtSY0U0QWxONmJrOU1yb21zVkFtazAyMDczV2JxMGc?oc=5",
-   "source": "みなと新聞",
-   "major": true,
-   "summary": "",
-   "published": "2026-11-25T21:00+09:00",
-   "via": [
-    "みなと新聞"
-   ],
-   "score": 4.5,
-   "areas": [
-    "tohoku"
-   ],
-   "categories": [],
-   "keywords": [
-    "福島"
-   ],
-   "first_seen": "2026-11-26T07:39+09:00"
-  },
-  {
-   "id": "4c2fb6ce2dbf166b",
-   "title": "船橋港で大会記念リレー放流 湊町小児童がマダイ310尾放流（みんなの経済新聞ネットワーク）",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9aWk9KM1F3eWMtWGVXU0NTYTVVS2o3Um45UXFQbnFPVElHLW9YY3RnNDZMVG5sOGw0aWR1bVZsMHJ5MEFyZDg5dTJqcGVxUTFjN0NQNnJ0WDN0OUVRWW4zX0JjRUotS01MTlBvbVZ6NEZWVXVaNnAxc3lwd3YwV2c?oc=5",
-   "source": "Yahoo!ニュース",
-   "major": true,
-   "summary": "",
-   "published": "2026-11-25T20:53+09:00",
-   "via": [
-    "Yahoo!ニュース（水産全般）"
-   ],
-   "score": 0.0,
-   "areas": [],
-   "categories": [],
-   "keywords": [],
-   "first_seen": "2026-11-28T07:42+09:00"
-  },
-  {
-   "id": "106ddd9735f70e24",
-   "title": "秋サケ記録的不漁でふるさと納税イクラ発送不可 630件分の「大粒いくら」 仕入れ価格高騰で確保できず 別品か返金を案内 北海道浦幌町",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBGZW83dHdUSHY1dUFCTUJRdnUwUGMtY3RpZkEtUTRLTzlOLVdlXzBOOW9UdGdjOC1aX09xVldBdjBLU25yM2FwbktMTkFZVDBXdlVSMl9mWi03WWJCX2REejdVR2lZQUxIZmQ4THdJTFVrSzRLU0l4RXRodEJlams?oc=5",
-   "source": "Yahoo!ニュース",
-   "major": true,
-   "summary": "",
-   "published": "2026-11-25T20:45+09:00",
-   "via": [
-    "Yahoo!ニュース（水産全般）"
-   ],
-   "score": 30.0,
-   "areas": [],
-   "categories": [
-    "salmon",
-    "market",
-    "environment"
-   ],
-   "keywords": [
-    "秋サケ",
-    "サケ",
-    "価格",
-    "ふるさと納税",
-    "不漁"
-   ],
-   "first_seen": "2026-11-26T07:39+09:00"
-  },
-  {
-   "id": "3c241cd914e9d000",
-   "title": "ほっとニュース北海道【詳しく】秋サケ記録的不漁の陰で…クロマグロ急増 漁業者困惑 北海道オホーツク海 NHK ONE配信中12/02まで",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE55amJiZmRJWGhZM3pGbXl4NURvYjJ3VllYeHZFSEJsdWFsRER6QnFDWkhvUTJiTGJfRFRmcEE3aGdTSUhlNDdVMnRWQk1Od0FGLTM2amxRSnBhUV9wcm9GTjh5bnM4a3c?oc=5",
-   "source": "NHK",
-   "major": false,
-   "summary": "",
-   "published": "2026-11-25T19:53+09:00",
-   "via": [
-    "キーワード:処理水・輸出"
-   ],
-   "score": 30.0,
-   "areas": [],
-   "categories": [
-    "salmon",
-    "migratory",
-    "environment"
-   ],
-   "keywords": [
-    "秋サケ",
-    "サケ",
-    "マグロ",
-    "不漁"
-   ],
-   "first_seen": "2026-11-30T07:29+09:00"
-  },
-  {
-   "id": "b692f715ae0d49ff",
-   "title": "4年前に放流した350万匹はどこへ…木戸川のサケ漁で深刻な異変 全国的不漁の背景に海洋環境の変化（福島テレビ）",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE94NWxDQVAtNWN6b3BaSEc3bnlOaFltMXl5R3NQMEItYmd3aV8teFdiUmNNNDhFMWpXRFAtUmNSQ1ZPRGljb2ZkZHdoNjZLclBCTk45TTVaSWdmTmJaMk02NE9NOGlUR1NoYl9iSzZzQ0FybzA5UVk3ckN0VnlVZkU?oc=5",
-   "source": "Yahoo!ニュース",
-   "major": true,
-   "summary": "",
-   "published": "2026-11-25T19:31+09:00",
-   "via": [
-    "Yahoo!ニュース（水産全般）"
-   ],
-   "score": 24.0,
-   "areas": [
-    "tohoku"
-   ],
-   "categories": [
-    "salmon",
-    "environment"
-   ],
-   "keywords": [
-    "福島",
-    "サケ",
-    "不漁"
-   ],
-   "first_seen": "2026-11-26T07:39+09:00"
-  },
-  {
-   "id": "c56e8980c0b6787a",
-   "title": "4年前に放流した350万匹はどこへ…木戸川のサケ漁で深刻な異変　全国的不漁の背景に海洋環境の変化",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPMlBiTHU1eHdXbFVjSFBZUkZ5VE41Q2lHTkJ5bk04alZDNlN4ejlPWHd1azNkYnh6UUV5UzFyamdKTVllcktxY1NMUmkwa2VjSzRubVJQVmVvNlBhcWJienVrZnBqY0tmZzYxdEdMQ3UzUllKekQ5ZUh5MVFMcUozd3Jn0gGHAUFVX3lxTE5HRExVSkpsbnhCSWI4N2pwWHROMk1RbEZUTTlEVDJIMG1YekZpQzVld0RCMmQzRG54ZllaNC1rUWFvRnJjdG8xZlBseTByMHVpYlI4NDNhN0diREZULTVPN2F6TnU2TVNXZUFDT2VMNEJiWlltUFh5cXhQT29kUndfd2NSbkw2TQ?oc=5",
-   "source": "ｄメニューニュース",
-   "major": false,
-   "summary": "",
-   "published": "2026-11-25T19:30+09:00",
-   "via": [
-    "キーワード:秋サケ"
-   ],
-   "score": 19.5,
-   "areas": [],
-   "categories": [
-    "salmon",
-    "environment"
-   ],
-   "keywords": [
-    "サケ",
-    "不漁"
-   ],
-   "first_seen": "2026-11-26T07:39+09:00"
-  },
-  {
-   "id": "7ad977082fa6243f",
-   "title": "広島県の有識者会議 カキ被害の原因は“エサ不足”か",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8zZi1GNzFieEE3TklPWjBPZXEta05IVGFPS2xUcUFmVVpDLUx3ZmUwRzlWMC1Da3VjMDh2b0JXQzBkZHI5SGVEdElIZFRSTWJHWXUwejU4LXl1dFRSRHlvYUFMZTJDUzV2TnZCc1VvM3dzemdhMmlNMEhzVGJ1WHc?oc=5",
-   "source": "Yahoo!ニュース",
-   "major": true,
-   "summary": "",
-   "published": "2026-11-25T19:24+09:00",
-   "via": [
-    "Yahoo!ニュース（水産全般）"
-   ],
-   "score": 9.0,
-   "areas": [],
-   "categories": [
-    "aquaculture"
-   ],
-   "keywords": [
-    "カキ"
-   ],
-   "first_seen": "2026-11-27T07:39+09:00"
-  },
-  {
-   "id": "b9ce30bedf78e367",
-   "title": "高騰する船の燃料代を大幅に節約「魚群探知機」で漁師のスマホに魚の居場所が！北海道の海に“ＩＴの波”【STVみらいWEEK】",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1xRnRkNHFONFNvZlZNTkhPMmlPOXZZMlVxdFBGNFVpc0VvaUM3RGtnZWV0Vk1sWW04OC1BXzhRXy1uemhYM0lZOTJkOHIwc3ZHWUNfdG5aWEZSTUtJT2ItOXZuZ1Npa2stc3FTVEZIMmo5X0IzM2FQd1VlaTRBOEE?oc=5",
-   "source": "Yahoo!ニュース",
-   "major": true,
-   "summary": "",
-   "published": "2026-11-25T19:12+09:00",
-   "via": [
-    "Yahoo!ニュース（水産全般）"
-   ],
-   "score": 0.0,
-   "areas": [],
-   "categories": [],
-   "keywords": [],
-   "first_seen": "2026-11-26T07:39+09:00"
-  },
-  {
-   "id": "439a67c404985473",
-   "title": "悪天候の中…大量の“寒ブリ”水揚げ！大漁まつりに向け約4t確保「水産業が活気づくように」新潟・佐渡市",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1DX1hkYjl1blJWREdRREx5UlZJWC12YTNzbGo2VUxyNnNxcEdBSHF4UjFTbEt4dmliMVIwNG9zOTFmYnNQRGZldFBFR2dCTlV2c1pHcjVyQW9SVU9MY3BLeHZwa3BxUThNTzhTVXI2MDBDSWxHckU1aTVyWV83SHc?oc=5",
-   "source": "Yahoo!ニュース",
-   "major": true,
-   "summary": "",
-   "published": "2026-11-25T19:03+09:00",
-   "via": [
-    "Yahoo!ニュース（水産全般）"
-   ],
-   "score": 16.5,
-   "areas": [],
-   "categories": [
-    "migratory",
-    "market"
-   ],
-   "keywords": [
-    "ブリ",
-    "水揚げ"
-   ],
-   "first_seen": "2026-11-26T07:39+09:00"
-  },
-  {
-   "id": "b1f62ea4a8a489e3",
-   "title": "秋サケ不漁でイクラ高騰 悲鳴「高すぎる」返礼品もピンチ（テレビ朝日系（ANN））",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1RN3I2R0R3b1Bwcm9rTkY5X2lrNzZhb2JUZEVyeFJtWENSMURScGR4X3FQeEV2NS11TmxXSnpPWnN2X3hDeFllT3ViS1V3N25SOHJPVlJmX0JGeGJQaGxSaFFUOEt5dmFLNFB6Zy1FQjdZOEFNYkw1RmRsZG9xZzg?oc=5",
-   "source": "Yahoo!ニュース",
-   "major": true,
-   "summary": "",
-   "published": "2026-11-25T18:57+09:00",
-   "via": [
-    "Yahoo!ニュース（水産全般）"
-   ],
-   "score": 21.0,
-   "areas": [],
-   "categories": [
-    "salmon",
-    "environment"
-   ],
-   "keywords": [
-    "秋サケ",
-    "サケ",
-    "不漁"
-   ],
-   "first_seen": "2026-11-26T07:39+09:00"
-  },
-  {
-   "id": "147c463da2953fcc",
-   "title": "秋サケ不漁でイクラ高騰 悲鳴「高すぎる」返礼品もピンチ",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE04X2JlcmVGS21QUjlwR3dhMXFFaUJ3bU02ekQtNTVtbWpqcEUzODNhY3VpYlJ5bkVURzhDWHAzU3JxSWl5UHkyM2hoZGZZbWpZOVdCVzc2Unh6NDczWTU4emFGelA0ZTdUQ0tUckhHRkhrdw?oc=5",
-   "source": "テレ朝NEWS",
-   "major": false,
-   "summary": "",
-   "published": "2026-11-25T18:57+09:00",
-   "via": [
-    "キーワード:サンマ・スルメイカ"
-   ],
-   "score": 21.0,
-   "areas": [],
-   "categories": [
-    "salmon",
-    "environment"
-   ],
-   "keywords": [
-    "秋サケ",
-    "サケ",
-    "不漁"
-   ],
-   "first_seen": "2026-11-27T07:39+09:00"
-  },
-  {
-   "id": "73c21db90e9be1fb",
-   "title": "ふるさと納税「大粒いくら」確保できず発送不可に 秋サケの記録的不漁など「本当に申し訳ない」 別の品か返金で対応 北海道・浦幌町（FNNプライムオンライン（フジテレビ系））",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBtSm5Kak5fV3VHeDBtNE5MV2dVNnU3UTZ4V0dsUi1fZEZqQ2FFcDVGWVpITmdBbW82dVdjcmFZaElIQjBLUGE1eWRJZWE5TzRkazJkQXJVcVN4UXM4TUpBLUlFSmdsUXJuNWJfcndUbFRnWWRkMWlEbGJMbUVLbTg?oc=5",
-   "source": "Yahoo!ニュース",
-   "major": true,
-   "summary": "",
-   "published": "2026-11-25T18:42+09:00",
-   "via": [
-    "Yahoo!ニュース（水産全般）"
-   ],
-   "score": 28.5,
-   "areas": [],
-   "categories": [
-    "salmon",
-    "market",
-    "environment"
-   ],
-   "keywords": [
-    "秋サケ",
-    "サケ",
-    "ふるさと納税",
-    "不漁"
-   ],
-   "first_seen": "2026-11-26T07:39+09:00"
-  },
-  {
-   "id": "232dee69f18d1012",
-   "title": "ふるさと納税「大粒いくら」確保できず発送不可に 秋サケの記録的不漁など「本当に申し訳ない」 別の品か返金で対応 北海道・浦幌町",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE11bkZ3NWFoVXhGTGlKemRNVjJfX0ZVeFJJMHlHQTJaU3NBczZFTjNzVXlKZW5zOGFqVTJGdzRWc2hJdWhfYnZSMGlncFZMZw?oc=5",
-   "source": "FNNプライムオンライン",
-   "major": false,
-   "summary": "",
-   "published": "2026-11-25T18:41+09:00",
-   "via": [
-    "キーワード:秋サケ"
-   ],
-   "score": 28.5,
-   "areas": [],
-   "categories": [
-    "salmon",
-    "market",
-    "environment"
-   ],
-   "keywords": [
-    "秋サケ",
-    "サケ",
-    "ふるさと納税",
-    "不漁"
-   ],
-   "first_seen": "2026-11-26T07:39+09:00"
-  },
-  {
-   "id": "975b5a11a7fb362a",
-   "title": "九州農水産物直販と宮城県、県産品の輸出拡大へ協力",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1vdlZNOHhNRE9NVF9VcmZ1LWJFelIwZDQyOC1MZFY3U19pcWlHRHJkM3h3anRya3k5R0JrVEhfLUZoTncxTVZTQ0dJaGZuSDBKWHVqS0Y0amlqLXBiQkxCNW9Pd2VkWHpGNTh5Tw?oc=5",
-   "source": "日本経済新聞",
-   "major": false,
-   "summary": "",
-   "published": "2026-11-25T18:10+09:00",
-   "via": [
-    "キーワード:処理水・輸出"
-   ],
-   "score": 12.0,
-   "areas": [
-    "tohoku"
-   ],
-   "categories": [
-    "market"
-   ],
-   "keywords": [
-    "宮城",
-    "輸出"
-   ],
-   "first_seen": "2026-11-26T07:39+09:00"
-  },
-  {
-   "id": "170afb2d6c6edb71",
-   "title": "２０２６年版 スーパー・生協 おさかな販売最前線 首都圏 （デジタルグラビアポスター）",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9WeEhFTTZiV2VMRHEyVEZUMUY1dGgxU1VBcGJkTEtzSGtkaEluZ1dJNW4yOGVqdWNoREJBTTZfQjlCUXYwdDNGR1FITENmcGQtV2JURnk4MEYxdmZhSWZZMW94UG1mTk5UYmdFRWlEdldrSWx5?oc=5",
-   "source": "みなと新聞",
-   "major": true,
-   "summary": "",
-   "published": "2026-11-25T17:50+09:00",
-   "via": [
-    "みなと新聞"
-   ],
-   "score": 7.5,
-   "areas": [],
-   "categories": [
-    "market"
-   ],
-   "keywords": [
-    "販売"
-   ],
-   "first_seen": "2026-11-26T07:39+09:00"
-  },
-  {
-   "id": "118f7219956b3551",
-   "title": "水産庁案の漁獲枠に合理性/【連載】スルメ漁獲枠の論点整理〈４〉",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE0yYWxmRTFyX1NwYmdvQjExVUZDMFFFXzZMcHVVNE1LWTJUQVd4ZXVOQVRDbEZlcE81dENfWnI1VDFMaUY5V3M3ZmdxV3pPb3lNR0ExUW1Fb1F5Q0VEZFlKcGpqNFJjRURENDBsOXgyUE5ZRG9W?oc=5",
-   "source": "みなと新聞",
-   "major": true,
-   "summary": "",
-   "published": "2026-11-25T17:50+09:00",
-   "via": [
-    "みなと新聞"
-   ],
-   "score": 7.5,
-   "areas": [],
-   "categories": [
-    "policy"
-   ],
-   "keywords": [
-    "水産庁"
-   ],
-   "first_seen": "2026-11-27T07:39+09:00"
-  },
-  {
-   "id": "65b4e0a4a52c50bd",
-   "title": "ベトナムの水産業は成長を加速させ、輸出市場を拡大している。",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQMmVRRmtoazMxWExuN2N1Z0doZ3UweElRNWxsbmxjbEhsblBhcEVuSXJyWTNlUTRGTWR2dzNwXzRBZmVBMnNIZS00MkdWa3lOVWNXUWFYWDNBSVVhbmlOM1RGbm45Ym9sd3Bfbmw0UXZEVWExT1VlMjRIZjB6ZWFuMUNNYXVkNVV5?oc=5",
-   "source": "Vietnam.vn",
-   "major": false,
-   "summary": "",
-   "published": "2026-11-25T17:46+09:00",
-   "via": [
-    "キーワード:処理水・輸出"
-   ],
-   "score": 7.5,
-   "areas": [],
-   "categories": [
-    "market"
-   ],
-   "keywords": [
-    "輸出"
-   ],
-   "first_seen": "2026-11-26T07:39+09:00"
-  },
-  {
-   "id": "f005aec754b6ed6e",
-   "title": "正月食材の値上がり対策は早めの購入と冷凍保存 コンブ2倍やイクラ高騰 カニは割安に 切り餅は800グラムの買いやすい価格帯が主力 札幌市豊平区",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9KV3RyMkJzb0djQUdfb2ZEbUJ3bFN4ZHZYT2xlU1d2QldvMlFLc09aVWYxX05NLTAxSUtsczFiQ1NiWDFYRUluY3dJeUxmRm5WYXN3YjVLSXFjUFZ4TTYxbFJTX2pQZEJFZ1czNDZ5WEdjdWZ4SVpIX0pFd3F4RXc?oc=5",
-   "source": "Yahoo!ニュース",
-   "major": true,
-   "summary": "",
-   "published": "2026-11-25T17:45+09:00",
-   "via": [
-    "Yahoo!ニュース（水産全般）"
-   ],
-   "score": 16.5,
-   "areas": [],
-   "categories": [
-    "aquaculture",
-    "market"
-   ],
-   "keywords": [
-    "コンブ",
-    "価格"
-   ],
-   "first_seen": "2026-11-27T07:39+09:00"
-  },
-  {
-   "id": "429a5ecf1d693efb",
-   "title": "【広島・養殖カキ大量死】原因は生態系の変化か 温暖化でエサ生物が減少…「予想外のスピード」と専門家",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1xU0pFVTdyXy1xOU1LNUZfYmxyNW1hMXFRWU1keEpYWUhlS0ZTdFBSbElTOXdSWkh2SnpjZjhhdC1ZaFJob3lqdzRybWp1Zw?oc=5",
-   "source": "FNNプライムオンライン",
-   "major": false,
-   "summary": "",
-   "published": "2026-11-25T17:25+09:00",
-   "via": [
-    "キーワード:養殖（ワカメ・カキ・ホタテ・サーモン）"
-   ],
-   "score": 18.0,
-   "areas": [],
-   "categories": [
-    "aquaculture",
-    "environment"
-   ],
-   "keywords": [
-    "養殖",
-    "カキ",
-    "温暖化"
-   ],
-   "first_seen": "2026-11-26T07:39+09:00"
-  },
-  {
-   "id": "bd11f353e33fe6d1",
-   "title": "【国内初】高級食材にして“幻のカニ”ドウマンガニ完全養殖に県内の研究所が成功…開発経過と事業化への期待を取材（静岡）",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE15dzlGM1hDZC1wZEcyV1ZUbXB4WmJuaHBmb0JSeHNqREFDa3NpUVc1cms4bjVlVnRXYS1RSjJvQkt1VlJaOXdUdEMyTUlIQkduUDJoUlBNSXFrLWVfcUFrYmhtOGRCbTZ3RTNYbWM2eTN4RGJWdXNyOTJPOS1jSXc?oc=5",
-   "source": "Yahoo!ニュース",
-   "major": true,
-   "summary": "",
-   "published": "2026-11-25T17:22+09:00",
-   "via": [
-    "Yahoo!ニュース（水産全般）"
-   ],
-   "score": 9.0,
-   "areas": [],
-   "categories": [
-    "aquaculture"
-   ],
-   "keywords": [
-    "養殖"
-   ],
-   "first_seen": "2026-11-26T07:39+09:00"
-  },
-  {
-   "id": "bf0553628b5e8f49",
-   "title": "大西洋メバチマグロ 日本の漁獲枠が初めて拡大へ 2027年に13％増 回転寿司などの「マグロの赤身」価格動向に注目",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1RNTFzYlhFMG9ZaE95WnFSdHNfb2dyQkNoaXNkU09CLU1qNkJndlFjUWxla1pWemxrODU4UkJnaFlyaTBSeEtDVXFqOEwtREsybGpMTkFKS3phaFotWk9zc0F1QW4zNTFSazd6MFl5T2hOWmJWc1dGVXhlV3g5N2M?oc=5",
-   "source": "Yahoo!ニュース",
-   "major": true,
-   "summary": "",
-   "published": "2026-11-25T17:14+09:00",
-   "via": [
-    "Yahoo!ニュース（水産全般）",
-    "キーワード:サンマ・スルメイカ"
-   ],
-   "score": 16.5,
-   "areas": [],
-   "categories": [
-    "migratory",
-    "market"
-   ],
-   "keywords": [
-    "マグロ",
-    "価格"
-   ],
-   "first_seen": "2026-11-26T07:39+09:00"
-  },
-  {
-   "id": "330f682c091da410",
-   "title": "「待っている方が多くいる」 返礼品・イクラ発送取りやめ 不漁・高騰…再開めど立たず 北海道浦幌町",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0wcWhPMDVncmN1YkR1TG1yTFhUUFR5eWNiVEhVb0R5Vm16dE0tcjZTQU1BQWpMTEoyak9mOUd1bkNEbnlaY0pwVl81dDhPLWtwMDVIUTJmRGdCeEtTQnJZcWxka1hjZ0s2enZaUDVneXNaVmJIY3lKR3FrUWEtNWM?oc=5",
-   "source": "Yahoo!ニュース",
-   "major": true,
-   "summary": "",
-   "published": "2026-11-25T17:07+09:00",
-   "via": [
-    "Yahoo!ニュース（水産全般）"
-   ],
-   "score": 7.5,
-   "areas": [],
-   "categories": [
-    "environment"
-   ],
-   "keywords": [
-    "不漁"
-   ],
-   "first_seen": "2026-11-26T07:39+09:00"
-  },
-  {
-   "id": "4d540d0c708f8ca2",
-   "title": "東北などでトラフグ豊漁 漁師驚く 海水温の変化で移動 福島・相馬ではブランド化",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE04QTVLSlJhVUEtUldPRXlvVmpCM3lxQVdZTmhOLVU3eWdqUFFvbTFxS2lBVUZrRTRPeFRENFpja2E0UFVlTDlOOU5aby1BcVpIajdPak5jZERtOW8?oc=5",
-   "source": "ABEMA",
-   "major": false,
-   "summary": "",
-   "published": "2026-11-25T17:00+09:00",
-   "via": [
-    "キーワード:海洋環境・貝毒"
-   ],
-   "score": 15.0,
-   "areas": [
-    "tohoku"
-   ],
-   "categories": [
-    "environment"
-   ],
-   "keywords": [
-    "福島",
-    "東北",
-    "海水温",
-    "豊漁"
-   ],
-   "first_seen": "2026-11-25T07:42+09:00"
-  },
-  {
-   "id": "23589d3ed2e59ab5",
-   "title": "【先行】窃盗と住居侵入疑い３人目逮捕 山口署、匿流の犯行も視野に捜査へ",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB4LUxDMUh5MTlabWVKaE1xQWRSRVJYMGFsTzkwSWdpWGowMGVUXzFaMlRkOHBUXzFXWXYzOEpqYXhzVGt2d2R2Tm81eHl0ZlYyV3U4OE1qUUJXNF9EVlZOc1oyLVQ2MkhBZ0E?oc=5",
-   "source": "みなと新聞",
-   "major": true,
-   "summary": "",
-   "published": "2026-11-25T17:00+09:00",
-   "via": [
-    "みなと新聞"
-   ],
-   "score": 10.5,
-   "areas": [],
-   "categories": [
-    "safety"
-   ],
-   "keywords": [
-    "逮捕"
-   ],
-   "first_seen": "2026-11-26T07:39+09:00"
-  },
-  {
-   "id": "9cdc03c726ce3fd3",
-   "title": "TOKIWAファンタジア&ナイトミュージアム2026を開催",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1jQlBDVjBZS295Smo0bjN0RDlVZzNWVzltcTdyaEpFWlZwLXVUU29ndTlrOS0xRnk3ekZjWlJ5X1h3VzhGNGVJbWFPVEhfN2hFTEc5QnhlVUJSUHJnRUJaM2s4aXljcmVQTDlEbUxSYm5uQUY2LWpJ?oc=5",
-   "source": "みなと新聞",
-   "major": true,
-   "summary": "",
-   "published": "2026-11-25T17:00+09:00",
-   "via": [
-    "みなと新聞"
-   ],
-   "score": 0.0,
-   "areas": [],
-   "categories": [],
-   "keywords": [],
-   "first_seen": "2026-11-29T07:27+09:00"
-  },
-  {
-   "id": "e307c1b6a69b3cbe",
-   "title": "ウニコロッケを製造販売し、久慈の新たな名産品として育てたい",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE95aWR0SjRtcEJWajVpZENsckNCcDRPVWFOajNfb2U4NjhLMUJuLW9oeGF6cThMT2p5dFJKbVg1OGUxQVpIUmVTZHh6NXBfcDZpZmJF?oc=5",
-   "source": "CAMPFIRE (キャンプファイヤー)",
-   "major": false,
-   "summary": "",
-   "published": "2026-11-25T17:00+09:00",
-   "via": [
-    "キーワード:アワビ・ウニ・密漁"
-   ],
-   "score": 41.5,
-   "areas": [
-    "iwate"
-   ],
-   "categories": [
-    "isone",
-    "market"
-   ],
-   "keywords": [
-    "久慈",
-    "ウニ",
-    "販売"
-   ],
-   "first_seen": "2026-11-28T07:42+09:00"
-  },
-  {
-   "id": "5695466fa4e2d891",
-   "title": "ダクラク省：持続可能なマグロ輸出のために、生産の標準化とIUU（違法・無報告・無規制）漁業の取り締まりを強化する。",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZ0RaUy1ybnN2TkpHbHdXc1FoNGY5TEhFVHpWcElTVGdRQWZYbVBUcy1aZDIyUElFaldKQU1DQXZQT1JVdXVrYlUza3VmTFdZZ0VEb25UM2IwTVd6Z2tjZFdxckpDcHIzRllpRll6a0NZOFYtVXFyY2pmSlZrZXNEamFOWEZFRW9mODdQTVZoOHkyaVla?oc=5",
-   "source": "Vietnam.vn",
-   "major": false,
-   "summary": "",
-   "published": "2026-11-25T16:47+09:00",
-   "via": [
-    "キーワード:処理水・輸出"
-   ],
-   "score": 24.0,
-   "areas": [],
-   "categories": [
-    "migratory",
-    "market",
-    "policy"
-   ],
-   "keywords": [
-    "マグロ",
-    "輸出",
-    "規制"
-   ],
-   "first_seen": "2026-11-26T07:39+09:00"
-  },
-  {
-   "id": "6d4459b75c928393",
-   "title": "大雨被害の岸田木材（氷見市） 日本農林漁業振興会会長賞を受賞（北日本放送）",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9wWGRJdS1sSGE5aXg1dVdQUWlNdFRMbWNDc1Y3OGRycklYRlpaS2NZQXFqRm9hMWI2TjBEdjlfTmQ1UXpfd0JlcjBhWjZ1M2Ixb1JlaTVQXy1zVFMwV2Ftc1dNRjhqbVl1dktUZ2Z5LURxSEw0NEcyV3JtYnFuZGs?oc=5",
-   "source": "Yahoo!ニュース",
-   "major": true,
-   "summary": "",
-   "published": "2026-11-25T16:38+09:00",
-   "via": [
-    "Yahoo!ニュース（水産全般）"
-   ],
-   "score": 0.0,
-   "areas": [],
-   "categories": [],
-   "keywords": [],
-   "first_seen": "2026-11-26T07:39+09:00"
-  },
-  {
-   "id": "0399272e045bb6b3",
-   "title": "大雨被害の岸田木材（氷見市）　日本農林漁業振興会会長賞を受賞",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9YU2lxYldhRXg2ZEI5cUxPN0FmUTdrakIzNGhadGkzaWh6TURhRTdGRWtIZlJVWkZza3lCYkEwMFZJZDBSRHAyX3Nzclo3YVAzSGg3eXFBZ3h5SFBnRlNjOGxDbHJBUWhJ0gFuQVVfeXFMTlUzbjhRY25pcFFUV0FjOGFTVDdLci0wZ1NFTDBpY0tPejNjQjNqNHpNSzRyLTR6R2trcmJ2WkJaLWcxOWxxZ242R3VwcDlPT05UbjktcVM1bG1RTm5IZ09IOVpjOS1ZYlF6bXJXRGc?oc=5",
-   "source": "Infoseek",
-   "major": false,
-   "summary": "",
-   "published": "2026-11-25T16:38+09:00",
-   "via": [
-    "キーワード:岩手 漁業"
-   ],
-   "score": 0.0,
-   "areas": [],
-   "categories": [],
-   "keywords": [],
-   "first_seen": "2026-11-27T07:39+09:00"
-  },
-  {
-   "id": "098d6fb636b22dc5",
-   "title": "ふるさと納税返礼品のイクラ、不漁で確保できず 北海道浦幌町が発送取りやめ 昨年度の人気トップ",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1lUi0zb2JtUnQ4ck1xUzdHbFhVNUxHV0RnWEVxT2tHMExwX2ppcl94bmdyWXNPV1E3OFY1eWU1SXA0NkhTWGswdUlTNkhobzUyU2VfM2k0VS04S0ZfR3ZZZ0dUc1pFeXkwX2lLZ2pIX3N1SkFmZE9kMDlmM3hGcWs?oc=5",
-   "source": "Yahoo!ニュース",
-   "major": true,
-   "summary": "",
-   "published": "2026-11-25T16:08+09:00",
-   "via": [
-    "Yahoo!ニュース（水産全般）"
-   ],
-   "score": 15.0,
-   "areas": [],
-   "categories": [
-    "market",
-    "environment"
-   ],
-   "keywords": [
-    "ふるさと納税",
-    "不漁"
-   ],
-   "first_seen": "2026-11-26T07:39+09:00"
-  },
-  {
-   "id": "369cd578f176dad5",
-   "title": "プレスリリース：元・農林水産省 輸出・国際局長の杉中淳氏がSTANDAGEの顧問に就任（PR TIMES）",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE82c2xCZ2VLVS1kOE11RmFLSTNONi1yWTctQlJMWGthVFFSR2V2akJkWE12Zl83a200Mi1lY3dtMm5HT0JnZVF1SGNZMTA5OVlmWVNXWVBvZzNfalhmLXpod3YzbEJONlVv?oc=5",
-   "source": "毎日新聞",
-   "major": false,
-   "summary": "",
-   "published": "2026-11-25T14:23+09:00",
-   "via": [
-    "キーワード:処理水・輸出"
-   ],
-   "score": 15.0,
-   "areas": [],
-   "categories": [
-    "market",
-    "policy"
-   ],
-   "keywords": [
-    "輸出",
-    "農林水産省"
-   ],
-   "first_seen": "2026-11-26T07:39+09:00"
-  },
-  {
-   "id": "1fd4d0c7b21033b9",
-   "title": "釣り中に海に転落 74歳男性死亡 陸前高田市の漁港 岩手県",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE56ZnpVOHJXWlpyRVgtaVFPYmxsLTBucGpVZzBDR2JKMzRMX1pLUmJpTU1GWFZwRWZFSF9zOFk5WHRzdGpBMUZBXzlQNUVjUQ?oc=5",
-   "source": "FNNプライムオンライン",
-   "major": false,
-   "summary": "",
-   "published": "2026-11-25T12:25+09:00",
-   "via": [
-    "キーワード:岩手 漁業"
-   ],
-   "score": 26.5,
-   "areas": [
-    "iwate"
-   ],
-   "categories": [],
-   "keywords": [
-    "岩手",
-    "陸前高田"
-   ],
-   "first_seen": "2026-11-26T07:39+09:00"
-  },
-  {
-   "id": "088b42816acdcf83",
-   "title": "釣り中に海に転落 74歳男性死亡 陸前高田市の漁港 岩手県 (岩手めんこいテレビ)",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxObHhnRnZVLWVQeDRPSUtmMFdkbmtYcGIyODhaSFlpYVQwYWkxcHNlMU45WmpuWmhYeVN5eEx6MHN5MFI3T3N4U3hDWWtTSG5wYlZVaFcxSUg5cExtNEZkVHZ4TU1wYmVMQTg1TEdJZGdNWC1VdVg2ODBadnVvNVJVODRPVTFuN2RDZFI4T3ZB?oc=5",
-   "source": "Yahoo!ニュース",
-   "major": true,
-   "summary": "",
-   "published": "2026-11-25T12:25+09:00",
-   "via": [
-    "キーワード:岩手 漁業"
-   ],
-   "score": 26.5,
-   "areas": [
-    "iwate"
-   ],
-   "categories": [],
-   "keywords": [
-    "岩手",
-    "陸前高田"
-   ],
-   "first_seen": "2026-11-26T07:39+09:00"
-  },
-  {
-   "id": "cdba483c74936003",
-   "title": "静岡県立漁業高等学園と焼津水産高校の生徒が合同遠洋航海実習のためマリアナ海域に向け出港（静岡・焼津市）",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9ib3Ffb094U21KcUFOdjd1Y0NSSVE1MHNPVDZUdTFBT1NPbERQdmkxOTd2VTgwTl9DbHo4SE9kaU42dnIyWnV3d2ZkdVZoYXdIRXI0MGJEcEdyS3E3bjRWa1hWZC1JMXBkOVg0Y0xOZWVaUmhZeUVKV1FZWVk4azQ?oc=5",
-   "source": "Yahoo!ニュース",
-   "major": true,
-   "summary": "",
-   "published": "2026-11-25T12:21+09:00",
-   "via": [
-    "Yahoo!ニュース（水産全般）",
-    "キーワード:岩手 漁業"
-   ],
-   "score": 0.0,
-   "areas": [],
-   "categories": [],
-   "keywords": [],
-   "first_seen": "2026-11-26T07:39+09:00"
-  },
-  {
-   "id": "9a56bd97b3889fd4",
-   "title": "ふるさと納税返礼品の“イクラ”確保できず…『秋サケの記録的不漁』とイクラ高騰が原因～申し込み630件すべて発送断念→別の返礼品か返金で対応〈北海道浦幌町〉",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1zMWF4a0FNVGc4U3pSaU1OYUhRYUhURTB1UXRVem9DX0F2YzhNYTBsMW45Y1NyYW02LW8xOF9FT3lEcWRKTHdKMmdwd2lsd1ZDTGtzVC1nZFFFQ2wzU2lPYndhU1dOUXloQmtkTnVGYWthZE40N0phSEhJXzdMTEk?oc=5",
-   "source": "Yahoo!ニュース",
-   "major": true,
-   "summary": "",
-   "published": "2026-11-25T12:04+09:00",
-   "via": [
-    "Yahoo!ニュース（水産全般）"
-   ],
-   "score": 28.5,
-   "areas": [],
-   "categories": [
-    "salmon",
-    "market",
-    "environment"
-   ],
-   "keywords": [
-    "秋サケ",
-    "サケ",
-    "ふるさと納税",
-    "不漁"
-   ],
-   "first_seen": "2026-11-26T07:39+09:00"
-  },
-  {
-   "id": "06008ec732b663a4",
-   "title": "大西洋メバチマグロの漁獲枠が初拡大 日本枠は13％増に マグロ全体の国内供給量の3割占め価格動向に注目",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5xX21kVkVRLS0wRVpEOHZodHM5NGJ3ajI1NTQ0SkI4ZkxNQkFsMGdGQzc3WEUyeXJfM0hGbHMzS0p4ZVJUR2pFdkFKc1c1ZlV6Z1lPUjdTbkhJT0xONG1MR3RFTFItRTdRUXdUSmF1R3NBMGk3S29fb1MwTjhHY3M?oc=5",
-   "source": "Yahoo!ニュース",
-   "major": true,
-   "summary": "",
-   "published": "2026-11-25T11:35+09:00",
-   "via": [
-    "Yahoo!ニュース（水産全般）"
-   ],
-   "score": 16.5,
-   "areas": [],
-   "categories": [
-    "migratory",
-    "market"
-   ],
-   "keywords": [
-    "マグロ",
-    "価格"
-   ],
-   "first_seen": "2026-11-26T07:39+09:00"
-  },
-  {
-   "id": "5286a752ebd71f44",
-   "title": "カツオ漁獲量「黒潮大蛇行期」に増加、県水産試験場の調査…紀伊半島沖の冷水塊や暖水波及影響か （読売新聞オンライン）",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1YVDl6YkNsRUQtemNJblRRX21jRmxpNF9acEhJNGMtUmc4S3hQVTBxMUMxMk5iUEdkTEdwVVdIcVFmRVpsb3FibmhPMF82QlFCUlB3OGpNcGtBYnZHbHZrUV9HampubWwyZXZhMXRLZWZkdWg0c2ZSak84c3BhSDQ?oc=5",
-   "source": "Yahoo!ニュース",
-   "major": true,
-   "summary": "",
-   "published": "2026-11-25T11:25+09:00",
-   "via": [
-    "Yahoo!ニュース（水産全般）"
-   ],
-   "score": 18.0,
-   "areas": [],
-   "categories": [
-    "migratory",
-    "environment"
-   ],
-   "keywords": [
-    "カツオ",
-    "黒潮",
-    "漁獲量"
-   ],
-   "first_seen": "2026-11-26T07:39+09:00"
-  },
-  {
-   "id": "85b8cc41626a3913",
-   "title": "【海の異変】返礼品のイクラを発送中止 秋サケの不漁と価格高騰で ふるさと納税 北海道浦幌町",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1vUHRzbFFqQ3FyXzY0T25JQzNKUkw2SmVPYV9LZ1lfVEYzcGNFd1J5WUVpR3dhOUtONnk3NmZsZE4xZ1dBaU1NQXdXWXd4NlVPQmxxRW9IN3ZhT25FZXlWakMwR1I1VFhQZWYwQl9LRWZiU1F3b2Q4eDJxeXBDbG8?oc=5",
-   "source": "Yahoo!ニュース",
-   "major": true,
-   "summary": "",
-   "published": "2026-11-25T11:15+09:00",
-   "via": [
-    "Yahoo!ニュース（水産全般）"
-   ],
-   "score": 30.0,
-   "areas": [],
-   "categories": [
-    "salmon",
-    "market",
-    "environment"
-   ],
-   "keywords": [
-    "秋サケ",
-    "サケ",
-    "価格",
-    "ふるさと納税",
-    "不漁"
-   ],
-   "first_seen": "2026-11-26T07:39+09:00"
-  },
-  {
-   "id": "71d96309203fd19b",
-   "title": "くら寿司「まぐろ勉強会」で“漁場”と“熟成”のこだわりを聞いた！ 新商品「極上めばちまぐろ」もひと足先に味わってみた",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBuNmctUmx1UDBKUUJQdS1tdm9fVVdLQkMzZUd4ZkZOVnVoYWIxeWN2Q0QxOXpJWF9aZV9rczFYRFV0WGs0MFRuWVdtQ1V4TmZFRk5QY1cwSjR1dWY4UE9PYmpIVGVEb2wzWm1BbEU0c3hWOHlkNTlKVjFianBDclk?oc=5",
-   "source": "Yahoo!ニュース",
-   "major": true,
-   "summary": "",
-   "published": "2026-11-25T11:15+09:00",
-   "via": [
-    "Yahoo!ニュース（水産全般）"
-   ],
-   "score": 0.0,
-   "areas": [],
-   "categories": [],
-   "keywords": [],
    "first_seen": "2026-11-27T07:39+09:00"
   }
  ]
